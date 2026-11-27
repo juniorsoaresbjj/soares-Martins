@@ -8403,6 +8403,434 @@ export const editaisData: Record<string, Record<Language, EditalData>> = {
           { q: 'Why hire Soares Martins Advogados for this transaction?', a: 'We conduct full title examination on Title #28513, audit court dockets at TJRJ, guide auction bidding, and secure judicial possession.' }
         ]
       }
+    },
+    'copacabana-sa-ferreira-188-apto-804': {
+      pt: {
+        title: 'Leilão Judicial de Apartamento em Copacabana — Rua Sá Ferreira nº 188 — Apto 804',
+        subtitle: 'Rua Sá Ferreira, nº 188, Apartamento 804 — Copacabana, Rio de Janeiro/RJ | 225 m² • 8º Pavimento (Andar Alto) • 5º Ofício RGI Matrícula 96.055 • Inscrição Municipal IPTU: 0.572.923-1 • Avaliação Oficial: R$ 2.200.000,00 • 1º Leilão: 14/12/2026 às 12:20h por R$ 2.200.000,00 • 2º Leilão: 17/12/2026 às 12:20h com Lance Inicial de 50% por R$ 1.100.000,00 (~R$ 4.888,89/m² em Copacabana)',
+        address: 'Rua Sá Ferreira, nº 188, Apartamento 804 — Copacabana, Rio de Janeiro - RJ',
+        p1Date: '14/12/2026 às 12:20h',
+        p2Date: '17/12/2026 às 12:20h',
+        process: 'Execução Judicial / TJRJ',
+        court: 'Tribunal de Justiça do Estado do Rio de Janeiro / Comarca da Capital',
+        iptu: '0.572.923-1',
+        rgi: '5º Ofício de Registro de Imóveis do Rio de Janeiro (Matrícula nº 96.055)',
+        val: 'R$ 2.200.000,00',
+        p2Val: 'R$ 1.100.000,00 (Lance inicial 2ª Praça - 50%)',
+        description: 'Apartamento residencial amplo de 225 m² de área edificada correspondente à unidade 804 do edifício situado na valorizada Rua Sá Ferreira nº 188, em Copacabana, Zona Sul do Rio de Janeiro/RJ (eixo estratégico entre os Postos 5 e 6, próximo ao Metrô Cantagalo e à orla). Imóvel devidamente registrado, dimensionado e caracterizado no Cartório do 5º Ofício de Registro de Imóveis do Rio de Janeiro sob a Matrícula nº 96.055 e inscrição municipal de IPTU nº 0.572.923-1. Foi atribuído ao bem acima descrito o valor judicial de avaliação de R$ 2.200.000,00. O 1º Leilão será realizado em 14/12/2026 às 12:20h pelo valor da avaliação de R$ 2.200.000,00 e a segunda praça terá como início 50% do valor da avaliação em 17/12/2026 às 12:20h por R$ 1.100.000,00 (~R$ 4.888,89/m² em Copacabana).',
+        checklist: defaultChecklist.pt,
+        modal: {
+          title: 'Resumo Estruturado do Edital — Rua Sá Ferreira nº 188 / Apto 804 (Copacabana)',
+          sections: [
+            { title: '1. Identificação Registral e Cadastral', text: 'Apartamento nº 804 na Rua Sá Ferreira nº 188, Copacabana, Rio de Janeiro/RJ. Registrado no 5º Ofício do Registro de Imóveis da Capital sob Matrícula nº 96.055 e inscrição municipal IPTU nº 0.572.923-1.' },
+            { title: '2. Dimensão e Localização Privilegiada', text: 'Área edificada de 225 m² no 8º pavimento, situada no eixo nobre de Copacabana (Posto 5/6), ligando a orla da Avenida Atlântica à Lagoa e Ipanema, próxima ao Metrô Cantagalo e General Osório.' },
+            { title: '3. Avaliação Oficial Homologada', text: 'Foi atribuído ao imóvel pelo juízo da execução o valor oficial de avaliação de R$ 2.200.000,00.' },
+            { title: '4. Calendário das Praças e Lances Mínimos', text: '1º Leilão: 14/12/2026 às 12:20h por R$ 2.200.000,00 (100% da avaliação). 2º Leilão: 17/12/2026 às 12:20h com início a 50% do valor da avaliação por R$ 1.100.000,00.' },
+            { title: '5. Parcelamento Judicial (Art. 895 do CPC)', text: 'Possibilidade legal de arrematação parcelada mediante proposta escrita: sinal mínimo de 25% (R$ 275.000,00 na 2ª praça) e saldo em até 30 parcelas mensais corrigidas com hipoteca judicial na Matrícula nº 96.055.' },
+            { title: '6. Sub-rogação Fiscal (Art. 130 do CTN)', text: 'Débitos tributários municipais e de IPTU pretéritos sub-rogam-se sobre o preço obtido na arrematação judicial, resguardando o arrematante.' }
+          ]
+        },
+        faqs: [
+          { q: 'Quais são as datas das praças e os valores para o imóvel na Rua Sá Ferreira 188?', a: 'O 1º Leilão ocorre em 14/12/2026 às 12:20h pelo valor da avaliação de R$ 2.200.000,00. O 2º Leilão ocorre em 17/12/2026 às 12:20h com lance inicial de 50% por R$ 1.100.000,00 (~R$ 4.888,89/m²).' },
+          { q: 'Quais os dados registrais e cadastrais do apartamento 804?', a: 'Imóvel residencial de 225 m² situado no 8º pavimento da Rua Sá Ferreira nº 188, Copacabana/RJ, matriculado sob o nº 96.055 no 5º Ofício de Registro de Imóveis do Rio de Janeiro e inscrição municipal IPTU nº 0.572.923-1.' },
+          { q: 'Qual o valor atribuído na avaliação oficial do imóvel?', a: 'Foi atribuído ao bem o valor judicial de R$ 2.200.000,00, tendo a segunda praça início por 50% desse montante (R$ 1.100.000,00).' },
+          { q: 'Qual o contexto de mercado na Rua Sá Ferreira em Copacabana?', a: 'Apartamentos amplos de 225 m² no eixo nobre de Copacabana (Posto 5/6) costumam ser negociados entre R$ 12.000 e R$ 18.000/m². O lance inicial de 2ª praça a ~R$ 4.888,89/m² representa expressiva margem de segurança econômica mediante prévia auditoria dos autos.' },
+          { q: 'É permitido parcelar a arrematação judicial deste apartamento?', a: 'Sim. Conforme o Art. 895 do CPC e observadas as regras do edital, o interessado pode apresentar proposta escrita antes do leilão com entrada mínima de 25% e saldo em até 30 parcelas mensais corrigidas.' },
+          { q: 'Como ficam os débitos de IPTU anteriores à arrematação?', a: 'Nos termos do Art. 130, parágrafo único, do CTN, os créditos tributários relativos a impostos sobre o imóvel sub-rogam-se sobre o respectivo preço depositado em juízo.' },
+          { q: 'Como a Soares Martins Advogados atua nesta arrematação?', a: 'Realizamos auditoria integral da Matrícula nº 96.055 no 5º RGI, análise processual completa no TJRJ, orientação estratégica de lances ou parcelamento e condução pós-leilão até o registro da Carta de Arrematação e imissão na posse.' }
+        ]
+      },
+      es: {
+        title: 'Subasta Judicial de Apartamento en Copacabana — Rua Sá Ferreira nº 188 — Apto 804',
+        subtitle: 'Rua Sá Ferreira, nº 188, Apartamento 804 — Copacabana, Río de Janeiro/RJ | 225 m² • 8ª Planta • 5º Registro Matrícula 96.055 • IPTU: 0.572.923-1 • Tasación Oficial: R$ 2.200.000,00 • 1ª Subasta: 14/12/2026 a las 12:20h por R$ 2.200.000,00 • 2ª Subasta: 17/12/2026 a las 12:20h con Puja Inicial al 50% por R$ 1.100.000,00 (~R$ 4.888,89/m² en Copacabana)',
+        address: 'Rua Sá Ferreira, nº 188, Apartamento 804 — Copacabana, Río de Janeiro - RJ',
+        p1Date: '14/12/2026 a las 12:20h',
+        p2Date: '17/12/2026 a las 12:20h',
+        process: 'Ejecución Judicial / TJRJ',
+        court: 'Tribunal de Justicia del Estado de Río de Janeiro / Comarca de la Capital',
+        iptu: '0.572.923-1',
+        rgi: '5º Registro de la Propiedad Inmueble de Río de Janeiro (Matrícula nº 96.055)',
+        val: 'R$ 2.200.000,00',
+        p2Val: 'R$ 1.100.000,00 (Puja inicial 2ª Subasta - 50%)',
+        description: 'Amplio apartamento residencial de 225 m² en la unidad 804 de Rua Sá Ferreira nº 188, en Copacabana, Río de Janeiro/RJ (eje entre Posto 5 y Posto 6). Registrado en el 5º RGI bajo Matrícula nº 96.055 e IPTU nº 0.572.923-1. Tasación judicial oficial asignada de R$ 2.200.000,00. 1ª Subasta el 14/12/2026 a las 12:20h por R$ 2.200.000,00 y 2ª Subasta el 17/12/2026 a las 12:20h iniciando al 50% por R$ 1.100.000,00 (~R$ 4.888,89/m²).',
+        checklist: defaultChecklist.es,
+        modal: {
+          title: 'Resumen Estructurado del Edicto — Rua Sá Ferreira 188 / Apto 804 (Copacabana)',
+          sections: [
+            { title: '1. Identificación Registral', text: 'Apartamento 804 en Rua Sá Ferreira nº 188, Copacabana, Río de Janeiro/RJ. Matrícula nº 96.055 del 5º Registro e IPTU nº 0.572.923-1.' },
+            { title: '2. Superficie y Ubicación', text: '225 m² en 8ª planta, en ubicación estratégica de Copacabana junto a Av. Atlântica, Metro Cantagalo y Lagoa.' },
+            { title: '3. Tasación Judicial', text: 'Valor oficial asignado al inmueble de R$ 2.200.000,00.' },
+            { title: '4. Fechas y Precios de Salida', text: '1ª Subasta: 14/12/2026 a las 12:20h por R$ 2.200.000,00. 2ª Subasta: 17/12/2026 a las 12:20h a partir de R$ 1.100.000,00 (50% de la tasación).' },
+            { title: '5. Pago Fraccionado (Art. 895 CPC)', text: 'Posibilidad de pago aplazado judicial: 25% de anticipo y saldo en hasta 30 cuotas con hipoteca judicial.' },
+            { title: '6. Subrogación Fiscal (Art. 130 CTN)', text: 'Las deudas tributarias de IPTU anteriores se cancelan con el precio de remate.' }
+          ]
+        },
+        faqs: [
+          { q: '¿Cuáles son las fechas y precios de salida para Rua Sá Ferreira 188?', a: 'La 1ª Subasta es el 14/12/2026 a las 12:20h por R$ 2.200.000,00. La 2ª Subasta es el 17/12/2026 a las 12:20h a partir de R$ 1.100.000,00 (~R$ 4.888,89/m²).' },
+          { q: '¿Cuáles son los datos registrales del apartamento 804?', a: 'Cuenta con 225 m² en Rua Sá Ferreira nº 188, matriculado bajo el nº 96.055 en el 5º Registro e IPTU nº 0.572.923-1.' },
+          { q: '¿Cuál es el valor de tasación judicial?', a: 'La tasación oficial asignada es de R$ 2.200.000,00, con salida en 2ª subasta al 50% (R$ 1.100.000,00).' },
+          { q: '¿Cuál es el contexto de mercado en Copacabana?', a: 'Inmuebles amplios de 225 m² en la zona cotizan entre R$ 12.000 y R$ 18.000/m², frente a ~R$ 4.888,89/m² en 2ª subasta.' },
+          { q: '¿Se puede abonar a plazos judicialmente?', a: 'Sí, conforme al Art. 895 del CPC: 25% de entrada y saldo en hasta 30 cuotas mensuales ajustadas con garantía hipotecaria.' },
+          { q: '¿Qué ocurre con los impuestos atrasados?', a: 'En virtud del Art. 130 del CTN, las deudas fiscales anteriores se subrogan en el precio rematado.' },
+          { q: '¿Por qué contratar a Soares Martins Advogados?', a: 'Efectuamos el análisis técnico de la Matrícula nº 96.055, auditamos el proceso en el TJRJ y gestionamos la entrega judicial de llaves.' }
+        ]
+      },
+      en: {
+        title: 'Judicial Auction of Apartment in Copacabana — Rua Sá Ferreira #188 — Apt 804',
+        subtitle: 'Rua Sá Ferreira, #188, Apartment 804 — Copacabana, Rio de Janeiro/RJ | 225 sqm (2,422 sq ft) • 8th Floor • 5th Land Registry Title #96055 • Municipal Tax IPTU: 0.572.923-1 • Official Appraisal: R$ 2,200,000.00 • 1st Auction: 12/14/2026 at 12:20 PM at R$ 2,200,000.00 • 2nd Auction: 12/17/2026 at 12:20 PM starting at 50% for R$ 1,100,000.00 (~R$ 4,888.89/sqm in Copacabana)',
+        address: 'Rua Sá Ferreira, #188, Apt 804 — Copacabana, Rio de Janeiro - RJ',
+        p1Date: '12/14/2026 at 12:20 PM',
+        p2Date: '12/17/2026 at 12:20 PM',
+        process: 'Judicial Execution / TJRJ',
+        court: 'Court of Justice of the State of Rio de Janeiro / Capital District',
+        iptu: '0.572.923-1',
+        rgi: '5th Land Registry Office of Rio de Janeiro (Title #96055)',
+        val: 'R$ 2,200,000.00',
+        p2Val: 'R$ 1,100,000.00 (2nd Auction starting bid - 50%)',
+        description: 'Spacious 225 square meter (225 sqm / 2,422 sq ft) private residential apartment located on the 8th floor (Unit 804) on prestigious Rua Sá Ferreira #188, in prime Copacabana (Posto 5/6 axis), Rio de Janeiro South Zone. Duly registered and characterized before the 5th Real Estate Registry Office under Title #96055 and enrolled with municipal tax authority IPTU #0.572.923-1. Official court valuation assigned at R$ 2,200,000.00. 1st Auction on Dec 14, 2026 at 12:20 PM for R$ 2,200,000.00. 2nd Auction on Dec 17, 2026 at 12:20 PM starting at 50% of appraisal for R$ 1,100,000.00 (~R$ 4,888.89/sqm in Copacabana).',
+        checklist: defaultChecklist.en,
+        modal: {
+          title: 'Structured Notice Summary — Rua Sá Ferreira #188 / Apt 804 (Copacabana)',
+          sections: [
+            { title: '1. Title and Cadastral Details', text: 'Apartment 804 at Rua Sá Ferreira #188, Copacabana, Rio de Janeiro/RJ. 5th Land Registry Title #96055 and Municipal Tax IPTU #0.572.923-1.' },
+            { title: '2. Floor Area & Prime Copacabana Setting', text: '225 sqm private area on the 8th floor, ideally located between Posto 5 and Posto 6 near Cantagalo subway station, Lagoa, and Ipanema.' },
+            { title: '3. Official Court Valuation', text: 'Court appraisal assigned to the property at R$ 2,200,000.00.' },
+            { title: '4. Auction Dates and Starting Bids', text: '1st Auction: 12/14/2026 at 12:20 PM at R$ 2,200,000.00. 2nd Auction: 12/17/2026 at 12:20 PM starting at R$ 1,100,000.00 (50% reserve).' },
+            { title: '5. Court Financing Terms (CPC Art. 895)', text: 'Judicial installment proposal available: 25% down payment and balance in up to 30 monthly installments with judicial mortgage.' },
+            { title: '6. Tax Subrogation & Clear Title (CTN Art. 130)', text: 'Pre-existing property taxes subrogate into the auction proceeds under CTN Art. 130.' }
+          ]
+        },
+        faqs: [
+          { q: 'What are the auction dates and reserve prices for Rua Sá Ferreira #188?', a: 'The 1st Auction is on 12/14/2026 at 12:20 PM at R$ 2,200,000.00. The 2nd Auction is on 12/17/2026 at 12:20 PM starting at 50% for R$ 1,100,000.00 (~R$ 4,888.89/sqm).' },
+          { q: 'What are the legal title and cadastral numbers for this apartment?', a: 'Apartment 804 features 225 sqm on the 8th floor at Rua Sá Ferreira #188, Copacabana. Recorded at the 5th Land Registry under Title #96055 and IPTU #0.572.923-1.' },
+          { q: 'What is the official court appraisal value?', a: 'The property was appraised at R$ 2,200,000.00, with the 2nd Auction starting at 50% of appraisal (R$ 1,100,000.00).' },
+          { q: 'What is the market context for this property in Copacabana?', a: 'Large 225 sqm apartments in prime Copacabana trade between R$ 12,000 and R$ 18,000/sqm, compared to ~R$ 4,888.89/sqm at the 2nd Auction reserve.' },
+          { q: 'Can this apartment be purchased through court installment plans?', a: 'Yes. Under CPC Article 895, investors can propose a 25% down payment with the balance paid over up to 30 monthly installments secured by mortgage.' },
+          { q: 'How are past municipal taxes handled?', a: 'Under CTN Article 130, property taxes subrogate into the auction proceeds, delivering clear title to the purchaser.' },
+          { q: 'Why hire Soares Martins Advogados for this transaction?', a: 'We conduct full title examination on Title #96055, audit court dockets at TJRJ, guide auction bidding, and secure judicial possession.' }
+        ]
+      }
+    },
+    'flamengo-rui-barbosa-408-apto-201': {
+      pt: {
+        title: 'Leilão Judicial de Apartamento no Flamengo — Av. Rui Barbosa nº 408 — Apto 201',
+        subtitle: 'Av. Rui Barbosa, nº 408, Apartamento 201 — Flamengo, Rio de Janeiro/RJ | 246 m² • 01 Apartamento por Andar (11 Pavimentos) • Portaria 24h Antiga e 2 Elevadores • 9º Ofício RGI Matrícula 73604 • Inscrição Municipal IPTU: 2511079 • Avaliação Oficial: R$ 2.310.000,00 • 1º Leilão: 14/12/2026 às 12:00h por R$ 2.310.000,00 • 2º Leilão: 17/12/2026 às 12:00h com Lance Inicial de 50% por R$ 1.155.000,00 (~R$ 4.695,12/m² no Flamengo)',
+        address: 'Av. Rui Barbosa, nº 408, Apartamento 201 — Flamengo, Rio de Janeiro - RJ',
+        p1Date: '14/12/2026 às 12:00h',
+        p2Date: '17/12/2026 às 12:00h',
+        process: 'Execução Judicial / TJRJ',
+        court: 'Tribunal de Justiça do Estado do Rio de Janeiro / Comarca da Capital',
+        iptu: '2511079',
+        rgi: '9º Ofício de Registro de Imóveis do Rio de Janeiro (Matrícula nº 73604)',
+        val: 'R$ 2.310.000,00',
+        p2Val: 'R$ 1.155.000,00 (Lance inicial 2ª Praça - 50%)',
+        description: 'Unidade residencial ampla de 246 m² de área edificada correspondente ao apartamento 201 do clássico edifício situado na prestigiada Avenida Rui Barbosa nº 408, no Flamengo, Zona Sul do Rio de Janeiro/RJ. Imóvel devidamente registrado, dimensionado e caracterizado no Cartório do 9º Ofício de Registro de Imóveis do Rio de Janeiro sob a Matrícula nº 73604 e inscrição municipal de IPTU nº 2511079. O prédio é edificado em 11 pavimentos, contendo 01 apartamento por andar, dispondo de portaria 24h antiga e 2 elevadores. Foi atribuído ao bem acima descrito o valor judicial de avaliação de R$ 2.310.000,00. O 1º Leilão será realizado em 14/12/2026 às 12:00h pelo valor inicial de R$ 2.310.000,00 e a segunda praça terá como início 50% do valor da avaliação em 17/12/2026 às 12:00h por R$ 1.155.000,00 (~R$ 4.695,12/m² no Flamengo).',
+        checklist: defaultChecklist.pt,
+        modal: {
+          title: 'Resumo Estruturado do Edital — Av. Rui Barbosa nº 408 / Apto 201 (Flamengo)',
+          sections: [
+            { title: '1. Identificação Registral e Cadastral', text: 'Apartamento nº 201 na Av. Rui Barbosa nº 408, Flamengo, Rio de Janeiro - RJ. Registrado no 9º Ofício do Registro de Imóveis da Capital sob Matrícula nº 73604 e inscrição municipal IPTU nº 2511079.' },
+            { title: '2. Dimensão e Características do Prédio', text: 'Unidade residencial de 246 m². Prédio edificado em 11 pavimentos, contendo 01 apartamento por andar, portaria 24h antiga e 2 elevadores.' },
+            { title: '3. Avaliação Oficial Homologada', text: 'Foi atribuído ao imóvel pelo juízo da execução o valor oficial de avaliação de R$ 2.310.000,00.' },
+            { title: '4. Calendário das Praças e Lances Mínimos', text: '1º Leilão: 14/12/2026 às 12:00h com valor inicial de R$ 2.310.000,00 (100% da avaliação). 2º Leilão: 17/12/2026 às 12:00h com início a 50% do valor da avaliação por R$ 1.155.000,00.' },
+            { title: '5. Parcelamento Judicial (Art. 895 do CPC)', text: 'Possibilidade legal de arrematação parcelada mediante proposta escrita: sinal mínimo de 25% (R$ 288.750,00 na 2ª praça) e saldo em até 30 parcelas mensais corrigidas com hipoteca judicial na Matrícula nº 73604.' },
+            { title: '6. Sub-rogação Fiscal (Art. 130 do CTN)', text: 'Débitos tributários municipais e de IPTU pretéritos sub-rogam-se sobre o preço obtido na arrematação judicial, resguardando o arrematante.' }
+          ]
+        },
+        faqs: [
+          { q: 'Quais são as datas das praças e os valores para o imóvel na Av. Rui Barbosa 408?', a: 'O 1º Leilão ocorre em 14/12/2026 às 12:00h pelo valor inicial de R$ 2.310.000,00. O 2º Leilão ocorre em 17/12/2026 às 12:00h com início a 50% do valor da avaliação por R$ 1.155.000,00 (~R$ 4.695,12/m²).' },
+          { q: 'Quais os dados registrais e cadastrais do apartamento 201?', a: 'Unidade residencial de 246 m² situada na Av. Rui Barbosa nº 408, Flamengo/RJ, matriculada sob o nº 73604 no 9º Ofício de Registro de Imóveis do Rio de Janeiro e inscrição municipal IPTU nº 2511079.' },
+          { q: 'Quais as características do edifício na Av. Rui Barbosa 408?', a: 'O prédio é edificado em 11 pavimentos, contendo 01 apartamento por andar, portaria 24h antiga e 2 elevadores.' },
+          { q: 'Qual o contexto de mercado para 246 m² na Av. Rui Barbosa no Flamengo?', a: 'Apartamentos amplos exclusivos (um por andar) na Avenida Rui Barbosa costumam ser negociados entre R$ 11.000 e R$ 16.000/m². O lance inicial de 2ª praça a ~R$ 4.695,12/m² proporciona expressiva margem de segurança mediante prévia auditoria dos autos.' },
+          { q: 'É permitido parcelar a arrematação judicial deste apartamento?', a: 'Sim. Conforme o Art. 895 do CPC e observadas as regras do edital, o interessado pode apresentar proposta escrita antes do leilão com entrada mínima de 25% e saldo em até 30 parcelas mensais corrigidas.' },
+          { q: 'Como ficam os débitos de IPTU anteriores à arrematação?', a: 'Nos termos do Art. 130, parágrafo único, do CTN, os créditos tributários relativos a impostos sobre o imóvel sub-rogam-se sobre o respectivo preço depositado em juízo.' },
+          { q: 'Como a Soares Martins Advogados atua nesta arrematação?', a: 'Realizamos auditoria integral da Matrícula nº 73604 no 9º RGI, análise processual completa no TJRJ, orientação estratégica de lances ou parcelamento e condução pós-leilão até o registro da Carta de Arrematação e imissão na posse.' }
+        ]
+      },
+      es: {
+        title: 'Subasta Judicial de Apartamento en Flamengo — Av. Rui Barbosa nº 408 — Apto 201',
+        subtitle: 'Av. Rui Barbosa, nº 408, Apartamento 201 — Flamengo, Río de Janeiro/RJ | 246 m² • 1 Apartamento por Planta (11 Plantas) • Portería 24h Clásica y 2 Ascensores • 9º Registro Matrícula 73604 • IPTU: 2511079 • Tasación Oficial: R$ 2.310.000,00 • 1ª Subasta: 14/12/2026 a las 12:00h por R$ 2.310.000,00 • 2ª Subasta: 17/12/2026 a las 12:00h con Puja Inicial al 50% por R$ 1.155.000,00 (~R$ 4.695,12/m² en Flamengo)',
+        address: 'Av. Rui Barbosa, nº 408, Apartamento 201 — Flamengo, Río de Janeiro - RJ',
+        p1Date: '14/12/2026 a las 12:00h',
+        p2Date: '17/12/2026 a las 12:00h',
+        process: 'Ejecución Judicial / TJRJ',
+        court: 'Tribunal de Justicia del Estado de Río de Janeiro / Comarca de la Capital',
+        iptu: '2511079',
+        rgi: '9º Registro de la Propiedad Inmueble de Río de Janeiro (Matrícula nº 73604)',
+        val: 'R$ 2.310.000,00',
+        p2Val: 'R$ 1.155.000,00 (Puja inicial 2ª Subasta - 50%)',
+        description: 'Amplia unidad residencial de 246 m² en el apartamento 201 de la prestigiosa Av. Rui Barbosa nº 408, en Flamengo, Río de Janeiro/RJ. Registrado en el 9º RGI bajo Matrícula nº 73604 e IPTU nº 2511079. Edificio de 11 plantas con 1 apartamento por planta, portería 24h clásica y 2 ascensores. Tasación judicial oficial asignada de R$ 2.310.000,00. 1ª Subasta el 14/12/2026 a las 12:00h por R$ 2.310.000,00 y 2ª Subasta el 17/12/2026 a las 12:00h iniciando al 50% por R$ 1.155.000,00 (~R$ 4.695,12/m²).',
+        checklist: defaultChecklist.es,
+        modal: {
+          title: 'Resumen Estructurado del Edicto — Av. Rui Barbosa 408 / Apto 201 (Flamengo)',
+          sections: [
+            { title: '1. Identificación Registral', text: 'Apartamento 201 en Av. Rui Barbosa nº 408, Flamengo, Río de Janeiro/RJ. Matrícula nº 73604 del 9º Registro e IPTU nº 2511079.' },
+            { title: '2. Superficie y Edificio', text: '246 m² privativos. Edificio de 11 plantas con 1 apartamento por planta, portería 24h clásica y 2 ascensores.' },
+            { title: '3. Tasación Judicial', text: 'Valor oficial asignado al inmueble de R$ 2.310.000,00.' },
+            { title: '4. Fechas y Precios de Salida', text: '1ª Subasta: 14/12/2026 a las 12:00h por R$ 2.310.000,00. 2ª Subasta: 17/12/2026 a las 12:00h a partir de R$ 1.155.000,00 (50% de la tasación).' },
+            { title: '5. Pago Fraccionado (Art. 895 CPC)', text: 'Posibilidad de pago aplazado judicial: 25% de anticipo y saldo en hasta 30 cuotas con hipoteca judicial.' },
+            { title: '6. Subrogación Fiscal (Art. 130 CTN)', text: 'Las deudas tributarias de IPTU anteriores se cancelan con el precio de remate.' }
+          ]
+        },
+        faqs: [
+          { q: '¿Cuáles son las fechas y precios de salida para Av. Rui Barbosa 408?', a: 'La 1ª Subasta es el 14/12/2026 a las 12:00h por R$ 2.310.000,00. La 2ª Subasta es el 17/12/2026 a las 12:00h a partir de R$ 1.155.000,00 (~R$ 4.695,12/m²).' },
+          { q: '¿Cuáles son los datos registrales del apartamento 201?', a: 'Cuenta con 246 m² en Av. Rui Barbosa nº 408, matriculado bajo el nº 73604 en el 9º Registro e IPTU nº 2511079.' },
+          { q: '¿Qué características tiene el edificio?', a: 'Edificio de 11 plantas con 1 apartamento por planta, portería 24h clásica y 2 ascensores.' },
+          { q: '¿Cuál es el contexto de mercado en Flamengo?', a: 'Viviendas de 1 por planta en Av. Rui Barbosa cotizan entre R$ 11.000 y R$ 16.000/m², frente a ~R$ 4.695,12/m² en 2ª subasta.' },
+          { q: '¿Se puede abonar a plazos judicialmente?', a: 'Sí, conforme al Art. 895 del CPC: 25% de entrada y saldo en hasta 30 cuotas mensuales ajustadas con garantía hipotecaria.' },
+          { q: '¿Qué ocurre con los impuestos atrasados?', a: 'En virtud del Art. 130 del CTN, las deudas fiscales anteriores se subrogan en el precio rematado.' },
+          { q: '¿Por qué contratar a Soares Martins Advogados?', a: 'Efectuamos el análisis técnico de la Matrícula nº 73604, auditamos el proceso en el TJRJ y gestionamos la entrega judicial de llaves.' }
+        ]
+      },
+      en: {
+        title: 'Judicial Auction of Apartment in Flamengo — Av. Rui Barbosa #408 — Apt 201',
+        subtitle: 'Av. Rui Barbosa, #408, Apartment 201 — Flamengo, Rio de Janeiro/RJ | 246 sqm (2,648 sq ft) • 1 Apartment per Floor (11 Stories) • Classic 24/7 Concierge & 2 Elevators • 9th Land Registry Title #73604 • Municipal Tax IPTU: 2511079 • Official Appraisal: R$ 2,310,000.00 • 1st Auction: 12/14/2026 at 12:00 PM at R$ 2,310,000.00 • 2nd Auction: 12/17/2026 at 12:00 PM starting at 50% for R$ 1,155,000.00 (~R$ 4,695.12/sqm in Flamengo)',
+        address: 'Av. Rui Barbosa, #408, Apt 201 — Flamengo, Rio de Janeiro - RJ',
+        p1Date: '12/14/2026 at 12:00 PM',
+        p2Date: '12/17/2026 at 12:00 PM',
+        process: 'Judicial Execution / TJRJ',
+        court: 'Court of Justice of the State of Rio de Janeiro / Capital District',
+        iptu: '2511079',
+        rgi: '9th Land Registry Office of Rio de Janeiro (Title #73604)',
+        val: 'R$ 2,310,000.00',
+        p2Val: 'R$ 1,155,000.00 (2nd Auction starting bid - 50%)',
+        description: 'Expansive 246 square meter (246 sqm / 2,648 sq ft) private residential apartment located on the 2nd floor (Unit 201) on prestigious Avenida Rui Barbosa #408, in Flamengo, Rio de Janeiro South Zone. Duly registered and characterized before the 9th Real Estate Registry Office under Title #73604 and enrolled with municipal tax authority IPTU #2511079. Classic 11-story residential building featuring only 1 apartment per floor, traditional 24/7 concierge desk, and 2 elevators. Official court valuation assigned at R$ 2,310,000.00. 1st Auction on Dec 14, 2026 at 12:00 PM for R$ 2,310,000.00. 2nd Auction on Dec 17, 2026 at 12:00 PM starting at 50% of appraisal for R$ 1,155,000.00 (~R$ 4,695.12/sqm in Flamengo).',
+        checklist: defaultChecklist.en,
+        modal: {
+          title: 'Structured Notice Summary — Av. Rui Barbosa #408 / Apt 201 (Flamengo)',
+          sections: [
+            { title: '1. Title and Cadastral Details', text: 'Apartment 201 at Av. Rui Barbosa #408, Flamengo, Rio de Janeiro/RJ. 9th Land Registry Title #73604 and Municipal Tax IPTU #2511079.' },
+            { title: '2. Floor Area & Building Profile', text: '246 sqm private residence. 11-story classic building with 1 apartment per floor, traditional 24/7 concierge, and 2 elevators.' },
+            { title: '3. Official Court Valuation', text: 'Court appraisal assigned to the property at R$ 2,310,000.00.' },
+            { title: '4. Auction Dates and Starting Bids', text: '1st Auction: 12/14/2026 at 12:00 PM at R$ 2,310,000.00. 2nd Auction: 12/17/2026 at 12:00 PM starting at R$ 1,155,000.00 (50% reserve).' },
+            { title: '5. Court Financing Terms (CPC Art. 895)', text: 'Judicial installment proposal available: 25% down payment and balance in up to 30 monthly installments with judicial mortgage.' },
+            { title: '6. Tax Subrogation & Clear Title (CTN Art. 130)', text: 'Pre-existing property taxes subrogate into the auction proceeds under CTN Art. 130.' }
+          ]
+        },
+        faqs: [
+          { q: 'What are the auction dates and reserve prices for Av. Rui Barbosa #408?', a: 'The 1st Auction is on 12/14/2026 at 12:00 PM at R$ 2,310,000.00. The 2nd Auction is on 12/17/2026 at 12:00 PM starting at 50% for R$ 1,155,000.00 (~R$ 4,695.12/sqm).' },
+          { q: 'What are the legal title and cadastral numbers for this apartment?', a: 'Apartment 201 features 246 sqm at Av. Rui Barbosa #408, Flamengo. Recorded at the 9th Land Registry under Title #73604 and IPTU #2511079.' },
+          { q: 'What are the building features?', a: 'Classic 11-story building with 1 apartment per floor, traditional 24/7 concierge, and 2 elevators.' },
+          { q: 'What is the market context for this property in Flamengo?', a: 'Full-floor 246 sqm residences on Av. Rui Barbosa trade between R$ 11,000 and R$ 16,000/sqm, compared to ~R$ 4,695.12/sqm at the 2nd Auction reserve.' },
+          { q: 'Can this apartment be purchased through court installment plans?', a: 'Yes. Under CPC Article 895, investors can propose a 25% down payment with the balance paid over up to 30 monthly installments secured by mortgage.' },
+          { q: 'How are past municipal taxes handled?', a: 'Under CTN Article 130, property taxes subrogate into the auction proceeds, delivering clear title to the purchaser.' },
+          { q: 'Why hire Soares Martins Advogados for this transaction?', a: 'We conduct full title examination on Title #73604, audit court dockets at TJRJ, guide auction bidding, and secure judicial possession.' }
+        ]
+      }
+    },
+    'gavea-major-rubens-vaz-97-apto-201': {
+      pt: {
+        title: 'Leilão Judicial de Apartamento na Gávea — Rua Major Rubens Vaz nº 97 — Apto 201',
+        subtitle: 'Rua Major Rubens Vaz, nº 97, Apartamento 201 — Gávea, Rio de Janeiro/RJ | 45 m² • Posição Frente • Prédio de 1963 com Elevador e Garagem (Sem Porteiro) • 2º Ofício RGI Matrícula 06630 • Inscrição Municipal IPTU: 0.738.118-9 • Avaliação Oficial: R$ 783.089,12 • 1º Leilão: 07/12/2026 às 12:00h por R$ 783.089,12 • 2º Leilão: 09/12/2026 às 12:00h com Lance Inicial de 50% por R$ 391.544,56 (~R$ 8.700,99/m² na Gávea)',
+        address: 'Rua Major Rubens Vaz, nº 97, Apartamento 201 — Gávea, Rio de Janeiro - RJ',
+        p1Date: '07/12/2026 às 12:00h',
+        p2Date: '09/12/2026 às 12:00h',
+        process: 'Execução Judicial / TJRJ',
+        court: 'Tribunal de Justiça do Estado do Rio de Janeiro / Comarca da Capital',
+        iptu: '0.738.118-9',
+        rgi: '2º Ofício de Registro de Imóveis do Rio de Janeiro (Matrícula nº 06630)',
+        val: 'R$ 783.089,12',
+        p2Val: 'R$ 391.544,56 (Lance inicial 2ª Praça - 50%)',
+        description: 'Apartamento residencial com área oficialmente edificada de 45 m² e posição frente, correspondente à unidade 201 do edifício situado na valorizada Rua Major Rubens Vaz nº 97, na Gávea, Zona Sul do Rio de Janeiro/RJ. Imóvel devidamente registrado, dimensionado e caracterizado no Cartório do 2º Ofício de Registro de Imóveis do Rio de Janeiro sob a Matrícula nº 06630 e inscrição municipal de IPTU nº 0.738.118-9. O prédio tem data de construção de 1963, conta com elevador e garagem, e não tem porteiro. Foi atribuído ao bem acima descrito o valor judicial de R$ 783.089,12. O 1º Leilão será realizado em 07/12/2026 às 12:00h pelo valor inicial de R$ 783.089,12 e a segunda praça terá como início 50% do valor da avaliação em 09/12/2026 às 12:00h pelo valor inicial de R$ 391.544,56 (~R$ 8.700,99/m² na Gávea).',
+        checklist: defaultChecklist.pt,
+        modal: {
+          title: 'Resumo Estruturado do Edital — Rua Major Rubens Vaz nº 97 / Apto 201 (Gávea)',
+          sections: [
+            { title: '1. Identificação Registral e Cadastral', text: 'Apartamento nº 201 na Rua Major Rubens Vaz nº 97, Gávea, Rio de Janeiro - RJ. Registrado no 2º Ofício do Registro de Imóveis da Capital sob Matrícula nº 06630 e inscrição municipal IPTU nº 0.738.118-9.' },
+            { title: '2. Dimensão, Posição e Prédio (1963)', text: 'Área oficialmente edificada de 45 m², posição frente. Edifício construído em 1963 com elevador e garagem, sem porteiro.' },
+            { title: '3. Avaliação Oficial Homologada', text: 'Foi atribuído ao imóvel pelo juízo da execução o valor oficial de R$ 783.089,12.' },
+            { title: '4. Calendário das Praças e Lances Mínimos', text: '1º Leilão: 07/12/2026 às 12:00h com valor inicial de R$ 783.089,12 (100% da avaliação). 2º Leilão: 09/12/2026 às 12:00h com início a 50% do valor da avaliação por R$ 391.544,56.' },
+            { title: '5. Parcelamento Judicial (Art. 895 do CPC)', text: 'Possibilidade legal de arrematação parcelada mediante proposta escrita: sinal mínimo de 25% (R$ 97.886,14 na 2ª praça) e saldo em até 30 parcelas mensais corrigidas com hipoteca judicial na Matrícula nº 06630.' },
+            { title: '6. Sub-rogação Fiscal (Art. 130 do CTN)', text: 'Débitos tributários municipais e de IPTU pretéritos sub-rogam-se sobre o preço obtido na arrematação judicial, resguardando o arrematante.' }
+          ]
+        },
+        faqs: [
+          { q: 'Quais são as datas das praças e os valores para o imóvel na Rua Major Rubens Vaz 97?', a: 'O 1º Leilão ocorre em 07/12/2026 às 12:00h pelo valor inicial de R$ 783.089,12. O 2º Leilão ocorre em 09/12/2026 às 12:00h com início a 50% do valor da avaliação por R$ 391.544,56 (~R$ 8.700,99/m²).' },
+          { q: 'Quais os dados registrais e cadastrais do apartamento 201?', a: 'Imóvel de 45 m² (posição frente) situado na Rua Major Rubens Vaz nº 97, Gávea/RJ, matriculado sob o nº 06630 no 2º Ofício de Registro de Imóveis do Rio de Janeiro e inscrição municipal IPTU nº 0.738.118-9.' },
+          { q: 'Quais as características do edifício na Rua Major Rubens Vaz 97?', a: 'Prédio construído em 1963, equipado com elevador e vaga de garagem, sem porteiro.' },
+          { q: 'Qual o contexto de mercado na Rua Major Rubens Vaz na Gávea?', a: 'Apartamentos compactos com garagem na Gávea costumam ser negociados entre R$ 15.500 e R$ 21.000/m². O lance inicial de 2ª praça a ~R$ 8.700,99/m² oferece atrativa margem de segurança mediante prévia auditoria dos autos.' },
+          { q: 'É permitido parcelar a arrematação judicial deste apartamento?', a: 'Sim. Conforme o Art. 895 do CPC e observadas as regras do edital, o interessado pode apresentar proposta escrita antes do leilão com entrada mínima de 25% e saldo em até 30 parcelas mensais corrigidas.' },
+          { q: 'Como ficam os débitos de IPTU anteriores à arrematação?', a: 'Nos termos do Art. 130, parágrafo único, do CTN, os créditos tributários relativos a impostos sobre o imóvel sub-rogam-se sobre o respectivo preço depositado em juízo.' },
+          { q: 'Como a Soares Martins Advogados atua nesta arrematação?', a: 'Realizamos auditoria integral da Matrícula nº 06630 no 2º RGI, análise processual completa no TJRJ, orientação estratégica de lances ou parcelamento e condução pós-leilão até o registro da Carta de Arrematação e imissão na posse.' }
+        ]
+      },
+      es: {
+        title: 'Subasta Judicial de Apartamento en Gávea — Rua Major Rubens Vaz nº 97 — Apto 201',
+        subtitle: 'Rua Major Rubens Vaz, nº 97, Apartamento 201 — Gávea, Río de Janeiro/RJ | 45 m² • Orientación Frente • Edificio de 1963 con Ascensor y Garaje (Sin Portero) • 2º Registro Matrícula 06630 • IPTU: 0.738.118-9 • Tasación Oficial: R$ 783.089,12 • 1ª Subasta: 07/12/2026 a las 12:00h por R$ 783.089,12 • 2ª Subasta: 09/12/2026 a las 12:00h con Puja Inicial al 50% por R$ 391.544,56 (~R$ 8.700,99/m² en Gávea)',
+        address: 'Rua Major Rubens Vaz, nº 97, Apartamento 201 — Gávea, Río de Janeiro - RJ',
+        p1Date: '07/12/2026 a las 12:00h',
+        p2Date: '09/12/2026 a las 12:00h',
+        process: 'Ejecución Judicial / TJRJ',
+        court: 'Tribunal de Justicia del Estado de Río de Janeiro / Comarca de la Capital',
+        iptu: '0.738.118-9',
+        rgi: '2º Registro de la Propiedad Inmueble de Río de Janeiro (Matrícula nº 06630)',
+        val: 'R$ 783.089,12',
+        p2Val: 'R$ 391.544,56 (Puja inicial 2ª Subasta - 50%)',
+        description: 'Apartamento residencial de 45 m² oficialmente edificados con orientación al frente en la unidad 201 de Rua Major Rubens Vaz nº 97, en Gávea, Río de Janeiro/RJ. Registrado en el 2º RGI bajo Matrícula nº 06630 e IPTU nº 0.738.118-9. Edificio construido en 1963 con ascensor y garaje, sin conserje. Tasación judicial oficial asignada de R$ 783.089,12. 1ª Subasta el 07/12/2026 a las 12:00h por R$ 783.089,12 y 2ª Subasta el 09/12/2026 a las 12:00h iniciando al 50% por R$ 391.544,56 (~R$ 8.700,99/m²).',
+        checklist: defaultChecklist.es,
+        modal: {
+          title: 'Resumen Estructurado del Edicto — Rua Major Rubens Vaz 97 / Apto 201 (Gávea)',
+          sections: [
+            { title: '1. Identificación Registral', text: 'Apartamento 201 en Rua Major Rubens Vaz nº 97, Gávea, Río de Janeiro/RJ. Matrícula nº 06630 del 2º Registro e IPTU nº 0.738.118-9.' },
+            { title: '2. Superficie y Edificio (1963)', text: '45 m² edificados al frente. Edificio de 1963 con ascensor y garaje, sin portero.' },
+            { title: '3. Tasación Judicial', text: 'Valor oficial asignado al inmueble de R$ 783.089,12.' },
+            { title: '4. Fechas y Precios de Salida', text: '1ª Subasta: 07/12/2026 a las 12:00h por R$ 783.089,12. 2ª Subasta: 09/12/2026 a las 12:00h a partir de R$ 391.544,56 (50% de la tasación).' },
+            { title: '5. Pago Fraccionado (Art. 895 CPC)', text: 'Posibilidad de pago aplazado judicial: 25% de anticipo y saldo en hasta 30 cuotas con hipoteca judicial.' },
+            { title: '6. Subrogación Fiscal (Art. 130 CTN)', text: 'Las deudas tributarias de IPTU anteriores se cancelan con el precio de remate.' }
+          ]
+        },
+        faqs: [
+          { q: '¿Cuáles son las fechas y precios de salida para Rua Major Rubens Vaz 97?', a: 'La 1ª Subasta es el 07/12/2026 a las 12:00h por R$ 783.089,12. La 2ª Subasta es el 09/12/2026 a las 12:00h a partir de R$ 391.544,56 (~R$ 8.700,99/m²).' },
+          { q: '¿Cuáles son los datos registrales del apartamento 201?', a: 'Cuenta con 45 m² al frente en Rua Major Rubens Vaz nº 97, matriculado bajo el nº 06630 en el 2º Registro e IPTU nº 0.738.118-9.' },
+          { q: '¿Qué características tiene el edificio?', a: 'Edificio de 1963 con ascensor y plaza de garaje, sin portero.' },
+          { q: '¿Cuál es el contexto de mercado en Gávea?', a: 'Apartamentos compactos con garaje en Gávea cotizan entre R$ 15.500 y R$ 21.000/m², frente a ~R$ 8.700,99/m² en 2ª subasta.' },
+          { q: '¿Se puede abonar a plazos judicialmente?', a: 'Sí, conforme al Art. 895 del CPC: 25% de entrada y saldo en hasta 30 cuotas mensuales ajustadas con garantía hipotecaria.' },
+          { q: '¿Qué ocurre con los impuestos atrasados?', a: 'En virtud del Art. 130 del CTN, las deudas fiscales anteriores se subrogan en el precio rematado.' },
+          { q: '¿Por qué contratar a Soares Martins Advogados?', a: 'Efectuamos el análisis técnico de la Matrícula nº 06630, auditamos el proceso en el TJRJ y gestionamos la entrega judicial de llaves.' }
+        ]
+      },
+      en: {
+        title: 'Judicial Auction of Apartment in Gávea — Rua Major Rubens Vaz #97 — Apt 201',
+        subtitle: 'Rua Major Rubens Vaz, #97, Apartment 201 — Gávea, Rio de Janeiro/RJ | 45 sqm (484 sq ft) • Street-Facing • 1963 Building with Elevator & Garage (No Doorman) • 2nd Land Registry Title #06630 • Municipal Tax IPTU: 0.738.118-9 • Official Appraisal: R$ 783,089.12 • 1st Auction: 12/07/2026 at 12:00 PM at R$ 783,089.12 • 2nd Auction: 12/09/2026 at 12:00 PM starting at 50% for R$ 391,544.56 (~R$ 8,700.99/sqm in Gávea)',
+        address: 'Rua Major Rubens Vaz, #97, Apt 201 — Gávea, Rio de Janeiro - RJ',
+        p1Date: '12/07/2026 at 12:00 PM',
+        p2Date: '12/09/2026 at 12:00 PM',
+        process: 'Judicial Execution / TJRJ',
+        court: 'Court of Justice of the State of Rio de Janeiro / Capital District',
+        iptu: '0.738.118-9',
+        rgi: '2nd Land Registry Office of Rio de Janeiro (Title #06630)',
+        val: 'R$ 783,089.12',
+        p2Val: 'R$ 391,544.56 (2nd Auction starting bid - 50%)',
+        description: 'Street-facing residential apartment measuring 45 square meters (45 sqm / 484 sq ft) of officially built area, Unit 201 at Rua Major Rubens Vaz #97, in prestigious Gávea, Rio de Janeiro South Zone. Duly registered and characterized before the 2nd Real Estate Registry Office under Title #06630 and enrolled with municipal tax authority IPTU #0.738.118-9. Built in 1963, the building features an elevator and garage parking without a doorman. Official court valuation assigned at R$ 783,089.12. 1st Auction on Dec 07, 2026 at 12:00 PM for R$ 783,089.12. 2nd Auction on Dec 09, 2026 at 12:00 PM starting at 50% of appraisal for R$ 391,544.56 (~R$ 8,700.99/sqm in Gávea).',
+        checklist: defaultChecklist.en,
+        modal: {
+          title: 'Structured Notice Summary — Rua Major Rubens Vaz #97 / Apt 201 (Gávea)',
+          sections: [
+            { title: '1. Title and Cadastral Details', text: 'Apartment 201 at Rua Major Rubens Vaz #97, Gávea, Rio de Janeiro/RJ. 2nd Land Registry Title #06630 and Municipal Tax IPTU #0.738.118-9.' },
+            { title: '2. Floor Area & 1963 Building', text: '45 sqm street-facing unit. Classic 1963 building equipped with elevator and garage, no doorman.' },
+            { title: '3. Official Court Valuation', text: 'Court appraisal assigned to the property at R$ 783,089.12.' },
+            { title: '4. Auction Dates and Starting Bids', text: '1st Auction: 12/07/2026 at 12:00 PM at R$ 783,089.12. 2nd Auction: 12/09/2026 at 12:00 PM starting at R$ 391,544.56 (50% reserve).' },
+            { title: '5. Court Financing Terms (CPC Art. 895)', text: 'Judicial installment proposal available: 25% down payment and balance in up to 30 monthly installments with judicial mortgage.' },
+            { title: '6. Tax Subrogation & Clear Title (CTN Art. 130)', text: 'Pre-existing property taxes subrogate into the auction proceeds under CTN Art. 130.' }
+          ]
+        },
+        faqs: [
+          { q: 'What are the auction dates and reserve prices for Rua Major Rubens Vaz #97?', a: 'The 1st Auction is on 12/07/2026 at 12:00 PM at R$ 783,089.12. The 2nd Auction is on 12/09/2026 at 12:00 PM starting at 50% for R$ 391,544.56 (~R$ 8,700.99/sqm).' },
+          { q: 'What are the legal title and cadastral numbers for this apartment?', a: 'Apartment 201 features 45 sqm street-facing at Rua Major Rubens Vaz #97, Gávea. Recorded at the 2nd Land Registry under Title #06630 and IPTU #0.738.118-9.' },
+          { q: 'What are the building features?', a: 'Built in 1963 with elevator and garage space, without doorman.' },
+          { q: 'What is the market context for this property in Gávea?', a: 'Compact apartments with parking in Gávea trade between R$ 15,500 and R$ 21,000/sqm, compared to ~R$ 8,700.99/sqm at the 2nd Auction reserve.' },
+          { q: 'Can this apartment be purchased through court installment plans?', a: 'Yes. Under CPC Article 895, investors can propose a 25% down payment with the balance paid over up to 30 monthly installments secured by mortgage.' },
+          { q: 'How are past municipal taxes handled?', a: 'Under CTN Article 130, property taxes subrogate into the auction proceeds, delivering clear title to the purchaser.' },
+          { q: 'Why hire Soares Martins Advogados for this transaction?', a: 'We conduct full title examination on Title #06630, audit court dockets at TJRJ, guide auction bidding, and secure judicial possession.' }
+        ]
+      }
+    },
+    'jardim-botanico-euclides-figueiredo-91': {
+      pt: {
+        title: 'Leilão Judicial de Casa Residencial no Jardim Botânico — Rua Euclides Figueiredo nº 91',
+        subtitle: 'Rua Euclides Figueiredo, 91 — Jardim Botânico, Rio de Janeiro - RJ | 593 m² • Casa Unifamiliar em Alvenaria com Telhas Coloniais, Muro com Vegetação (Hera) e Portão em Madeira • 2º Ofício RGI Matrícula 10939 • Inscrição Municipal IPTU: 1223691-5 • Avaliação Oficial: R$ 6.000.000,00 • 1º Leilão: 14/12/2026 às 17:00h por R$ 6.000.000,00 • 2º Leilão: 17/12/2026 às 17:00h com Lance Inicial de 80% por R$ 4.800.000,00 (~R$ 8.094,44/m² no Jardim Botânico)',
+        address: 'Rua Euclides Figueiredo, 91 — Jardim Botânico, Rio de Janeiro - RJ',
+        p1Date: '14/12/2026 às 17:00h',
+        p2Date: '17/12/2026 às 17:00h',
+        process: 'Execução Judicial / TJRJ',
+        court: 'Tribunal de Justiça do Estado do Rio de Janeiro / Comarca da Capital',
+        iptu: '1223691-5',
+        rgi: '2º Ofício de Registro de Imóveis do Rio de Janeiro (Matrícula nº 10939)',
+        val: 'R$ 6.000.000,00',
+        p2Val: 'R$ 4.800.000,00 (Lance inicial 2ª Praça - 80%)',
+        description: 'Prédio residencial constituído por edificação residencial unifamiliar (casa) de 593 m² de área edificada, situada na cobiçada Rua Euclides Figueiredo nº 91, no Jardim Botânico, Zona Sul do Rio de Janeiro/RJ. Imóvel devidamente registrado, dimensionado e caracterizado no Cartório do 2º Ofício de Registro de Imóveis do Rio de Janeiro sob a Matrícula nº 10939 e inscrição municipal de IPTU nº 1223691-5. Construção em alvenaria com telhado em telhas coloniais, muro coberto de vegetação (hera) e dotado de portão em madeira. Foi atribuído ao bem acima descrito o valor judicial de R$ 6.000.000,00. O 1º Leilão será realizado em 14/12/2026 às 17:00h pelo valor inicial de R$ 6.000.000,00 e a segunda praça terá como início 80% do valor da avaliação em 17/12/2026 às 17:00h pelo valor inicial de R$ 4.800.000,00 (~R$ 8.094,44/m² no Jardim Botânico).',
+        checklist: defaultChecklist.pt,
+        modal: {
+          title: 'Resumo Estruturado do Edital — Rua Euclides Figueiredo nº 91 (Jardim Botânico)',
+          sections: [
+            { title: '1. Identificação Registral e Cadastral', text: 'Casa residencial na Rua Euclides Figueiredo, 91, Jardim Botânico, Rio de Janeiro - RJ. Registrada no 2º Ofício do Registro de Imóveis da Capital sob Matrícula nº 10939 e inscrição municipal IPTU nº 1223691-5.' },
+            { title: '2. Dimensão e Características Construtivas', text: 'Edificação residencial unifamiliar (casa) com 593 m² de área, construção em alvenaria, telhado em telhas coloniais, muro coberto de vegetação (hera) e portão em madeira.' },
+            { title: '3. Avaliação Oficial Homologada', text: 'Foi atribuído ao imóvel pelo juízo da execução o valor oficial de R$ 6.000.000,00.' },
+            { title: '4. Calendário das Praças e Lances Mínimos', text: '1º Leilão: 14/12/2026 às 17:00h com valor inicial de R$ 6.000.000,00 (100% da avaliação). 2º Leilão: 17/12/2026 às 17:00h com início a 80% do valor da avaliação por R$ 4.800.000,00.' },
+            { title: '5. Parcelamento Judicial (Art. 895 do CPC)', text: 'Possibilidade legal de arrematação parcelada mediante proposta escrita: sinal mínimo de 25% (R$ 1.200.000,00 na 2ª praça) e saldo em até 30 parcelas mensais corrigidas com hipoteca judicial na Matrícula nº 10939.' },
+            { title: '6. Sub-rogação Fiscal (Art. 130 do CTN)', text: 'Débitos tributários municipais e de IPTU pretéritos sub-rogam-se sobre o preço obtido na arrematação judicial, resguardando o arrematante.' }
+          ]
+        },
+        faqs: [
+          { q: 'Quais são as datas das praças e os valores para o imóvel na Rua Euclides Figueiredo 91?', a: 'O 1º Leilão ocorre em 14/12/2026 às 17:00h pelo valor inicial de R$ 6.000.000,00. O 2º Leilão ocorre em 17/12/2026 às 17:00h com início a 80% do valor da avaliação por R$ 4.800.000,00 (~R$ 8.094,44/m²).' },
+          { q: 'Quais os dados registrais e cadastrais da casa?', a: 'Edificação residencial unifamiliar de 593 m² situada na Rua Euclides Figueiredo, 91, Jardim Botânico/RJ, matriculada sob o nº 10939 no 2º Ofício de Registro de Imóveis do Rio de Janeiro e inscrição municipal IPTU nº 1223691-5.' },
+          { q: 'Quais as características arquitetônicas do imóvel?', a: 'Prédio residencial unifamiliar (casa) construído em alvenaria, com telhado em telhas coloniais, muro coberto de vegetação (hera) e portão em madeira.' },
+          { q: 'Qual o contexto de mercado no Jardim Botânico para casas de 593 m²?', a: 'Casas residenciais de alto porte no Jardim Botânico costumam ser negociadas entre R$ 14.000 e R$ 22.000/m². O lance inicial de 2ª praça a ~R$ 8.094,44/m² oferece atrativo potencial patrimonial mediante auditoria prévia dos autos.' },
+          { q: 'É permitido parcelar a arrematação judicial deste imóvel?', a: 'Sim. Conforme o Art. 895 do CPC e observadas as regras do edital, o interessado pode apresentar proposta escrita antes do leilão com entrada mínima de 25% e saldo em até 30 parcelas mensais corrigidas.' },
+          { q: 'Como ficam os débitos de IPTU anteriores à arrematação?', a: 'Nos termos do Art. 130, parágrafo único, do CTN, os créditos tributários relativos a impostos sobre o imóvel sub-rogam-se sobre o respectivo preço depositado em juízo.' },
+          { q: 'Como a Soares Martins Advogados atua nesta arrematação?', a: 'Realizamos auditoria integral da Matrícula nº 10939 no 2º RGI, análise processual completa no TJRJ, orientação estratégica de lances ou parcelamento e condução pós-leilão até o registro da Carta de Arrematação e imissão na posse.' }
+        ]
+      },
+      es: {
+        title: 'Subasta Judicial de Casa Residencial en Jardim Botânico — Rua Euclides Figueiredo nº 91',
+        subtitle: 'Rua Euclides Figueiredo, 91 — Jardim Botânico, Río de Janeiro - RJ | 593 m² • Vivienda Unifamiliar en Albañilería con Tejas Coloniales, Muro con Hiedra y Portón de Madera • 2º Registro Matrícula 10939 • IPTU: 1223691-5 • Tasación Oficial: R$ 6.000.000,00 • 1ª Subasta: 14/12/2026 a las 17:00h por R$ 6.000.000,00 • 2ª Subasta: 17/12/2026 a las 17:00h con Puja Inicial al 80% por R$ 4.800.000,00 (~R$ 8.094,44/m²)',
+        address: 'Rua Euclides Figueiredo, 91 — Jardim Botânico, Río de Janeiro - RJ',
+        p1Date: '14/12/2026 a las 17:00h',
+        p2Date: '17/12/2026 a las 17:00h',
+        process: 'Ejecución Judicial / TJRJ',
+        court: 'Tribunal de Justicia del Estado de Río de Janeiro / Comarca de la Capital',
+        iptu: '1223691-5',
+        rgi: '2º Registro de la Propiedad Inmueble de Río de Janeiro (Matrícula nº 10939)',
+        val: 'R$ 6.000.000,00',
+        p2Val: 'R$ 4.800.000,00 (Puja inicial 2ª Subasta - 80%)',
+        description: 'Vivienda residencial unifamiliar (casa) de 593 m² situada en la prestigiosa Rua Euclides Figueiredo nº 91, Jardim Botânico, Río de Janeiro/RJ. Inscrita en el 2º RGI bajo Matrícula nº 10939 e IPTU nº 1223691-5. Construcción en albañilería, techo de tejas coloniales, muro cubierto de vegetación (hiedra) y portón de madera. Tasación judicial oficial asignada de R$ 6.000.000,00. 1ª Subasta el 14/12/2026 a las 17:00h por R$ 6.000.000,00 y 2ª Subasta el 17/12/2026 a las 17:00h iniciando al 80% por R$ 4.800.000,00 (~R$ 8.094,44/m²).',
+        checklist: defaultChecklist.es,
+        modal: {
+          title: 'Resumen Estructurado del Edicto — Rua Euclides Figueiredo 91 (Jardim Botânico)',
+          sections: [
+            { title: '1. Identificación Registral', text: 'Casa residencial en Rua Euclides Figueiredo, 91, Jardim Botânico, Río de Janeiro - RJ. Matrícula nº 10939 del 2º Registro e IPTU nº 1223691-5.' },
+            { title: '2. Superficie y Características', text: '593 m² en edificación residencial unifamiliar de albañilería, techo colonial, muro con vegetación (hiedra) y portón de madera.' },
+            { title: '3. Tasación Judicial', text: 'Valor oficial asignado al inmueble de R$ 6.000.000,00.' },
+            { title: '4. Fechas y Precios de Salida', text: '1ª Subasta: 14/12/2026 a las 17:00h por R$ 6.000.000,00. 2ª Subasta: 17/12/2026 a las 17:00h a partir de R$ 4.800.000,00 (80% de la tasación).' },
+            { title: '5. Pago Fraccionado (Art. 895 CPC)', text: 'Posibilidad de pago aplazado judicial: 25% de anticipo y saldo en hasta 30 cuotas con hipoteca judicial.' },
+            { title: '6. Subrogación Fiscal (Art. 130 CTN)', text: 'Las deudas tributarias de IPTU anteriores se cancelan con el precio de remate.' }
+          ]
+        },
+        faqs: [
+          { q: '¿Cuáles son las fechas y precios de salida para Rua Euclides Figueiredo 91?', a: 'La 1ª Subasta es el 14/12/2026 a las 17:00h por R$ 6.000.000,00. La 2ª Subasta es el 17/12/2026 a las 17:00h a partir de R$ 4.800.000,00 (~R$ 8.094,44/m²).' },
+          { q: '¿Cuáles son los datos registrales del inmueble?', a: 'Cuenta con 593 m² en Rua Euclides Figueiredo, 91, matriculado bajo el nº 10939 en el 2º Registro e IPTU nº 1223691-5.' },
+          { q: '¿Qué características constructivas tiene la casa?', a: 'Edificación unifamiliar de albañilería con tejas coloniales, muro cubierto de vegetación (hiedra) y portón de madera.' },
+          { q: '¿Cuál es el contexto de mercado en Jardim Botânico?', a: 'Casas amplias en Jardim Botânico cotizan entre R$ 14.000 y R$ 22.000/m², frente a ~R$ 8.094,44/m² en 2ª subasta.' },
+          { q: '¿Se puede abonar a plazos judicialmente?', a: 'Sí, conforme al Art. 895 del CPC: 25% de entrada y saldo en hasta 30 cuotas mensuales ajustadas con garantía hipotecaria.' },
+          { q: '¿Qué ocurre con los impuestos atrasados?', a: 'En virtud del Art. 130 del CTN, las deudas fiscales anteriores se subrogan en el precio rematado.' },
+          { q: '¿Por qué contratar a Soares Martins Advogados?', a: 'Efectuamos el análisis técnico de la Matrícula nº 10939, auditamos el proceso en el TJRJ y gestionamos la entrega judicial de llaves.' }
+        ]
+      },
+      en: {
+        title: 'Judicial Auction of House in Jardim Botânico — Rua Euclides Figueiredo #91',
+        subtitle: 'Rua Euclides Figueiredo, #91 — Jardim Botânico, Rio de Janeiro - RJ | 593 sqm (6,383 sq ft) • Single-Family Masonry Residence with Colonial Clay-Tile Roof, Ivy Wall & Wooden Gate • 2nd Land Registry Title #10939 • Municipal Tax IPTU: 1223691-5 • Official Appraisal: R$ 6,000,000.00 • 1st Auction: 12/14/2026 at 5:00 PM at R$ 6,000,000.00 • 2nd Auction: 12/17/2026 at 5:00 PM starting at 80% for R$ 4,800,000.00 (~R$ 8,094.44/sqm)',
+        address: 'Rua Euclides Figueiredo, #91 — Jardim Botânico, Rio de Janeiro - RJ',
+        p1Date: '12/14/2026 at 5:00 PM',
+        p2Date: '12/17/2026 at 5:00 PM',
+        process: 'Judicial Execution / TJRJ',
+        court: 'Court of Justice of the State of Rio de Janeiro / Capital District',
+        iptu: '1223691-5',
+        rgi: '2nd Land Registry Office of Rio de Janeiro (Title #10939)',
+        val: 'R$ 6,000,000.00',
+        p2Val: 'R$ 4,800,000.00 (2nd Auction starting bid - 80%)',
+        description: 'Distinguished 593 square meter (593 sqm / 6,383 sq ft) single-family residential house situated on leafy Rua Euclides Figueiredo #91, in prestigious Jardim Botânico, Rio de Janeiro South Zone. Duly registered and characterized before the 2nd Real Estate Registry Office under Title #10939 and enrolled with municipal tax authority IPTU #1223691-5. Solid masonry construction featuring a colonial clay-tile roof, perimeter wall lushly covered in ivy vegetation, and wooden entrance gate. Official court valuation assigned at R$ 6,000,000.00. 1st Auction on Dec 14, 2026 at 5:00 PM for R$ 6,000,000.00. 2nd Auction on Dec 17, 2026 at 5:00 PM starting at 80% of appraisal for R$ 4,800,000.00 (~R$ 8,094.44/sqm).',
+        checklist: defaultChecklist.en,
+        modal: {
+          title: 'Structured Notice Summary — Rua Euclides Figueiredo #91 (Jardim Botânico)',
+          sections: [
+            { title: '1. Title and Cadastral Details', text: 'Single-family residence at Rua Euclides Figueiredo #91, Jardim Botânico, Rio de Janeiro - RJ. 2nd Land Registry Title #10939 and Municipal Tax IPTU #1223691-5.' },
+            { title: '2. Floor Area & Architectural Profile', text: '593 sqm single-family masonry home featuring colonial clay-tile roof, ivy-covered perimeter wall, and solid wooden gate.' },
+            { title: '3. Official Court Valuation', text: 'Court appraisal assigned to the property at R$ 6,000,000.00.' },
+            { title: '4. Auction Dates and Starting Bids', text: '1st Auction: 12/14/2026 at 5:00 PM at R$ 6,000,000.00. 2nd Auction: 12/17/2026 at 5:00 PM starting at R$ 4,800,000.00 (80% reserve).' },
+            { title: '5. Court Financing Terms (CPC Art. 895)', text: 'Judicial installment proposal available: 25% down payment and balance in up to 30 monthly installments with judicial mortgage.' },
+            { title: '6. Tax Subrogation & Clear Title (CTN Art. 130)', text: 'Pre-existing property taxes subrogate into the auction proceeds under CTN Art. 130.' }
+          ]
+        },
+        faqs: [
+          { q: 'What are the auction dates and reserve prices for Rua Euclides Figueiredo #91?', a: 'The 1st Auction is on 12/14/2026 at 5:00 PM at R$ 6,000,000.00. The 2nd Auction is on 12/17/2026 at 5:00 PM starting at 80% for R$ 4,800,000.00 (~R$ 8,094.44/sqm).' },
+          { q: 'What are the legal title and cadastral numbers for this house?', a: 'Single-family house featuring 593 sqm at Rua Euclides Figueiredo #91, Jardim Botânico. Recorded at the 2nd Land Registry under Title #10939 and IPTU #1223691-5.' },
+          { q: 'What are the architectural features?', a: 'Masonry residence with colonial clay-tile roof, ivy-covered wall, and wooden entrance gate.' },
+          { q: 'What is the market context for this property in Jardim Botânico?', a: 'Large luxury houses in Jardim Botânico trade between R$ 14,000 and R$ 22,000/sqm, compared to ~R$ 8,094.44/sqm at the 2nd Auction reserve.' },
+          { q: 'Can this property be purchased through court installment plans?', a: 'Yes. Under CPC Article 895, investors can propose a 25% down payment with the balance paid over up to 30 monthly installments secured by mortgage.' },
+          { q: 'How are past municipal taxes handled?', a: 'Under CTN Article 130, property taxes subrogate into the auction proceeds, delivering clear title to the purchaser.' },
+          { q: 'Why hire Soares Martins Advogados for this transaction?', a: 'We conduct full title examination on Title #10939, audit court dockets at TJRJ, guide auction bidding, and secure judicial possession.' }
+        ]
+      }
     }
   };
 

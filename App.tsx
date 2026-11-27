@@ -115,6 +115,10 @@ import LeblonGeneralUrquiza117AuctionPage from './components/LeblonGeneralUrquiz
 import TijucaBaraoDeItapagipe417AuctionPage from './components/TijucaBaraoDeItapagipe417AuctionPage';
 import JardimGuanabaraBrenoGuimaraes106AuctionPage from './components/JardimGuanabaraBrenoGuimaraes106AuctionPage';
 import IpanemaVinicius71AuctionPage from './components/IpanemaVinicius71AuctionPage';
+import CopacabanaSaFerreira188AuctionPage from './components/CopacabanaSaFerreira188AuctionPage';
+import FlamengoRuiBarbosa408AuctionPage from './components/FlamengoRuiBarbosa408AuctionPage';
+import GaveaMajorRubensVaz97AuctionPage from './components/GaveaMajorRubensVaz97AuctionPage';
+import JardimBotanicoEuclidesFigueiredo91AuctionPage from './components/JardimBotanicoEuclidesFigueiredo91AuctionPage';
 import SEO from './components/SEO';
 import ScrollReveal from './components/ScrollReveal';
 
@@ -835,6 +839,24 @@ const AppContent: React.FC = () => {
           <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/tijuca/apartamento/rua-enes-de-souza-45-apto-204" element={<TijucaEnesDeSouza45AuctionPage />} />
           <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/tijuca/apartamento/rua-enes-de-souza-45/" element={<TijucaEnesDeSouza45AuctionPage />} />
           <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/tijuca/apartamento/rua-enes-de-souza-45" element={<TijucaEnesDeSouza45AuctionPage />} />
+
+          <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/apartamento/rua-sa-ferreira-188-apto-804/" element={<CopacabanaSaFerreira188AuctionPage />} />
+          <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/apartamento/rua-sa-ferreira-188-apto-804" element={<CopacabanaSaFerreira188AuctionPage />} />
+          <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/apartamento/rua-sa-ferreira-188/" element={<CopacabanaSaFerreira188AuctionPage />} />
+          <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/apartamento/rua-sa-ferreira-188" element={<CopacabanaSaFerreira188AuctionPage />} />
+
+          <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/flamengo/apartamento/avenida-rui-barbosa-408-apto-201/" element={<FlamengoRuiBarbosa408AuctionPage />} />
+          <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/flamengo/apartamento/avenida-rui-barbosa-408-apto-201" element={<FlamengoRuiBarbosa408AuctionPage />} />
+          <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/flamengo/apartamento/avenida-rui-barbosa-408/" element={<FlamengoRuiBarbosa408AuctionPage />} />
+          <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/flamengo/apartamento/avenida-rui-barbosa-408" element={<FlamengoRuiBarbosa408AuctionPage />} />
+
+          <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/gavea/apartamento/rua-major-rubens-vaz-97-apto-201/" element={<GaveaMajorRubensVaz97AuctionPage />} />
+          <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/gavea/apartamento/rua-major-rubens-vaz-97-apto-201" element={<GaveaMajorRubensVaz97AuctionPage />} />
+          <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/gavea/apartamento/rua-major-rubens-vaz-97/" element={<GaveaMajorRubensVaz97AuctionPage />} />
+          <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/gavea/apartamento/rua-major-rubens-vaz-97" element={<GaveaMajorRubensVaz97AuctionPage />} />
+
+          <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/jardim-botanico/casa/rua-euclides-figueiredo-91/" element={<JardimBotanicoEuclidesFigueiredo91AuctionPage />} />
+          <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/jardim-botanico/casa/rua-euclides-figueiredo-91" element={<JardimBotanicoEuclidesFigueiredo91AuctionPage />} />
 
           {/* Alias da rota de assessoria em leilões */}
           <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/" element={<ServiceDetail />} />

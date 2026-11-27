@@ -178,6 +178,50 @@ const pageTranslations: Record<string, any> = {
     ctaFooterNote: 'Atendimento presencial em Ipanema/RJ e suporte jurídico virtual para todo o Brasil.',
     auctionItems: [
       {
+        tag: 'Residencial • Jardim Botânico (RJ)',
+        title: 'Leilão Judicial de Casa Residencial no Jardim Botânico — Rua Euclides Figueiredo nº 91',
+        desc: 'Prédio residencial constituído por edificação unifamiliar (casa) de 593 metros quadrados (593 m²) na Rua Euclides Figueiredo nº 91, Jardim Botânico, Zona Sul do Rio de Janeiro/RJ. Construção em alvenaria, telhado em telhas coloniais, muro coberto de vegetação (hera) e portão em madeira. Devidamente registrado, dimensionado e caracterizado no Cartório do 2º Ofício de Registro de Imóveis (2º RGI) sob a Matrícula nº 10939 e inscrição municipal IPTU nº 1223691-5. Avaliação judicial oficial atribuída de R$ 6.000.000,00. 1º Leilão em 14/12/2026 às 17:00h por R$ 6.000.000,00 e 2º Leilão em 17/12/2026 às 17:00h com início a 80% do valor da avaliação por R$ 4.800.000,00 (~R$ 8.094,44/m² no Jardim Botânico).',
+        p1Label: '1ª Praça (14/12/2026):',
+        p1Val: 'R$ 6.000.000,00',
+        p2Label: '2ª Praça (17/12/2026):',
+        p2Val: 'R$ 4.800.000,00 (80% da avaliação)',
+        link: '/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/jardim-botanico/casa/rua-euclides-figueiredo-91/',
+        waText: 'Ol%C3%A1,%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20o%20leil%C3%A3o%20da%20casa%20na%20Rua%20Euclides%20Figueiredo%2091%20no%20Jardim%20Bot%C3%A2nico%20-%20RJ.'
+      },
+      {
+        tag: 'Residencial • Gávea (RJ)',
+        title: 'Leilão Judicial de Apartamento na Gávea — Rua Major Rubens Vaz nº 97 — Apto 201',
+        desc: 'Apartamento residencial de 45 metros quadrados (45 m²) oficialmente edificados, posição frente, correspondente à unidade 201 na Rua Major Rubens Vaz nº 97, na Gávea, Zona Sul do Rio de Janeiro/RJ. Prédio com data de construção de 1963, equipado com elevador e garagem, sem porteiro. Devidamente registrado, dimensionado e caracterizado no Cartório do 2º Ofício de Registro de Imóveis (2º RGI) sob a Matrícula nº 06630 e inscrição municipal IPTU nº 0.738.118-9. Avaliação judicial oficial atribuída de R$ 783.089,12. 1º Leilão em 07/12/2026 às 12:00h por R$ 783.089,12 e 2º Leilão em 09/12/2026 às 12:00h com início a 50% do valor da avaliação por R$ 391.544,56 (~R$ 8.700,99/m² na Gávea).',
+        p1Label: '1ª Praça (07/12/2026):',
+        p1Val: 'R$ 783.089,12',
+        p2Label: '2ª Praça (09/12/2026):',
+        p2Val: 'R$ 391.544,56 (50% da avaliação)',
+        link: '/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/gavea/apartamento/rua-major-rubens-vaz-97-apto-201/',
+        waText: 'Ol%C3%A1,%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20o%20leil%C3%A3o%20do%20apartamento%20201%20na%20Rua%20Major%20Rubens%20Vaz%2097%20na%20G%C3%A1vea%20-%20RJ.'
+      },
+      {
+        tag: 'Residencial • Flamengo (RJ)',
+        title: 'Leilão Judicial de Apartamento no Flamengo — Av. Rui Barbosa nº 408 — Apto 201',
+        desc: 'Unidade residencial ampla de 246 metros quadrados (246 m²) correspondente ao apartamento 201 na prestigiada Av. Rui Barbosa nº 408, no Flamengo, Zona Sul do Rio de Janeiro/RJ. Prédio clássico edificado em 11 pavimentos contendo 01 apartamento por andar, portaria 24h antiga e 2 elevadores. Devidamente registrado, dimensionado e caracterizado no Cartório do 9º Ofício de Registro de Imóveis (9º RGI) sob a Matrícula nº 73604 e inscrição municipal IPTU nº 2511079. Avaliação judicial oficial atribuída de R$ 2.310.000,00. 1º Leilão em 14/12/2026 às 12:00h por R$ 2.310.000,00 e 2º Leilão em 17/12/2026 às 12:00h com início a 50% do valor da avaliação por R$ 1.155.000,00 (~R$ 4.695,12/m² no Flamengo).',
+        p1Label: '1ª Praça (14/12/2026):',
+        p1Val: 'R$ 2.310.000,00',
+        p2Label: '2ª Praça (17/12/2026):',
+        p2Val: 'R$ 1.155.000,00 (50% da avaliação)',
+        link: '/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/flamengo/apartamento/avenida-rui-barbosa-408-apto-201/',
+        waText: 'Ol%C3%A1,%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20o%20leil%C3%A3o%20do%20apartamento%20201%20na%20Av.%20Rui%20Barbosa%20408%20no%20Flamengo%20-%20RJ.'
+      },
+      {
+        tag: 'Residencial • Copacabana (RJ)',
+        title: 'Leilão Judicial de Apartamento em Copacabana — Rua Sá Ferreira nº 188 — Apto 804',
+        desc: 'Apartamento residencial amplo de 225 metros quadrados (225 m²) correspondente à unidade 804 na valorizada Rua Sá Ferreira nº 188, em Copacabana, Zona Sul do Rio de Janeiro/RJ (eixo estratégico entre os Postos 5 e 6). Devidamente registrado, dimensionado e caracterizado no Cartório do 5º Ofício de Registro de Imóveis (5º RGI) sob a Matrícula nº 96.055 e inscrição municipal IPTU nº 0.572.923-1. Avaliação judicial oficial atribuída de R$ 2.200.000,00. 1º Leilão em 14/12/2026 às 12:20h por R$ 2.200.000,00 e 2º Leilão em 17/12/2026 às 12:20h com início a 50% do valor da avaliação por R$ 1.100.000,00 (~R$ 4.888,89/m² em Copacabana).',
+        p1Label: '1ª Praça (14/12/2026):',
+        p1Val: 'R$ 2.200.000,00',
+        p2Label: '2ª Praça (17/12/2026):',
+        p2Val: 'R$ 1.100.000,00 (50% da avaliação)',
+        link: '/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/apartamento/rua-sa-ferreira-188-apto-804/',
+        waText: 'Ol%C3%A1,%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20o%20leil%C3%A3o%20do%20apartamento%20804%20na%20Rua%20S%C3%A1%20Ferreira%20188%20em%20Copacabana%20-%20RJ.'
+      },
+      {
         tag: 'Residencial • Urca (RJ)',
         title: 'Leilão Judicial de Apartamento na Urca — Rua Ramon Franco nº 120 — Apto 402',
         desc: 'Apartamento residencial de 207 metros quadrados (207 m²) fechado e vazio no 4º pavimento do nobre edifício situado na Rua Ramon Franco nº 120, na Urca, quase esquina com a Avenida Portugal, Zona Sul do Rio de Janeiro/RJ. Dividido em 4 quartos (1 suíte), banheiro social, lavabo, sala ampla, varandão de frente, cozinha e 2 quartos de empregada com banheiro. Prédio construído em 1986 todo em mármore branco bem conservado, com 5 andares (2 por andar), garagem, portaria 24 horas, elevadores e playground. Registrado no 3º Ofício de Registro de Imóveis (3º RGI) sob a Matrícula nº 28.513 e IPTU nº 00-9.009.974/2026-0. Avaliação judicial oficial de R$ 3.500.000,00. 1º Leilão em 01/12/2026 a partir das 12:00h por R$ 3.500.000,00 e 2º Leilão em 15/12/2026 a partir das 12:00h com lance inicial de 50% por R$ 1.750.000,00 (~R$ 8.454,10/m² na Urca).',
@@ -1352,6 +1396,50 @@ const pageTranslations: Record<string, any> = {
     ctaFooterNote: 'Atención presencial en Ipanema/RJ y soporte jurídico virtual para todo Brasil.',
     auctionItems: [
       {
+        tag: 'Residencial • Jardim Botânico (RJ)',
+        title: 'Subasta Judicial de Casa Residencial en Jardim Botânico — Rua Euclides Figueiredo nº 91',
+        desc: 'Vivienda unifamiliar (casa) de 593 metros cuadrados (593 m²) en Rua Euclides Figueiredo nº 91, Jardim Botânico, Zona Sur de Río de Janeiro/RJ. Construcción en albañilería, tejas coloniales, muro cubierto de vegetación (hiedra) y portón de madera. Inscrita en el 2º Registro (2º RGI) bajo Matrícula nº 10939 e IPTU nº 1223691-5. Tasación judicial oficial asignada de R$ 6.000.000,00. 1ª Subasta el 14/12/2026 a las 17:00h por R$ 6.000.000,00 y 2ª Subasta el 17/12/2026 a las 17:00h con salida al 80% por R$ 4.800.000,00 (~R$ 8.094,44/m²).',
+        p1Label: '1ª Subasta (14/12/2026):',
+        p1Val: 'R$ 6.000.000,00',
+        p2Label: '2ª Subasta (17/12/2026):',
+        p2Val: 'R$ 4.800.000,00 (80% de la tasación)',
+        link: '/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/jardim-botanico/casa/rua-euclides-figueiredo-91/',
+        waText: 'Hola,%20quisiera%20informaci%C3%B3n%20sobre%20la%20subasta%20de%20la%20casa%20en%20Rua%20Euclides%20Figueiredo%2091%20en%20Jardim%20Bot%C3%A2nico%20-%20R%C3%ADo%20de%20Janeiro.'
+      },
+      {
+        tag: 'Residencial • Gávea (RJ)',
+        title: 'Subasta Judicial de Apartamento en Gávea — Rua Major Rubens Vaz nº 97 — Apto 201',
+        desc: 'Apartamento residencial de 45 metros cuadrados (45 m²) oficialmente edificados al frente, unidad 201 en Rua Major Rubens Vaz nº 97, en Gávea, Zona Sur de Río de Janeiro/RJ. Edificio de 1963 con ascensor y garaje, sin portero. Inscrito en el 2º Registro (2º RGI) bajo Matrícula nº 06630 e IPTU nº 0.738.118-9. Tasación judicial oficial asignada de R$ 783.089,12. 1ª Subasta el 07/12/2026 a las 12:00h por R$ 783.089,12 y 2ª Subasta el 09/12/2026 a las 12:00h con salida al 50% por R$ 391.544,56 (~R$ 8.700,99/m² en Gávea).',
+        p1Label: '1ª Subasta (07/12/2026):',
+        p1Val: 'R$ 783.089,12',
+        p2Label: '2ª Subasta (09/12/2026):',
+        p2Val: 'R$ 391.544,56 (50% de la tasación)',
+        link: '/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/gavea/apartamento/rua-major-rubens-vaz-97-apto-201/',
+        waText: 'Hola,%20quisiera%20informaci%C3%B3n%20sobre%20la%20subasta%20del%20apartamento%20201%20en%20Rua%20Major%20Rubens%20Vaz%2097%20en%20G%C3%A1vea%20-%20R%C3%ADo%20de%20Janeiro.'
+      },
+      {
+        tag: 'Residencial • Flamengo (RJ)',
+        title: 'Subasta Judicial de Apartamento en Flamengo — Av. Rui Barbosa nº 408 — Apto 201',
+        desc: 'Amplia unidad residencial de 246 metros cuadrados (246 m²) en el apartamento 201 de Av. Rui Barbosa nº 408, en Flamengo, Zona Sur de Río de Janeiro/RJ. Edificio de 11 plantas con 1 apartamento por planta, portería 24h clásica y 2 ascensores. Inscrito en el 9º Registro (9º RGI) bajo Matrícula nº 73604 e IPTU nº 2511079. Tasación judicial oficial asignada de R$ 2.310.000,00. 1ª Subasta el 14/12/2026 a las 12:00h por R$ 2.310.000,00 y 2ª Subasta el 17/12/2026 a las 12:00h con salida al 50% por R$ 1.155.000,00 (~R$ 4.695,12/m² en Flamengo).',
+        p1Label: '1ª Subasta (14/12/2026):',
+        p1Val: 'R$ 2.310.000,00',
+        p2Label: '2ª Subasta (17/12/2026):',
+        p2Val: 'R$ 1.155.000,00 (50% de la tasación)',
+        link: '/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/flamengo/apartamento/avenida-rui-barbosa-408-apto-201/',
+        waText: 'Hola,%20quisiera%20informaci%C3%B3n%20sobre%20la%20subasta%20del%20apartamento%20201%20en%20Av.%20Rui%20Barbosa%20408%20en%20Flamengo%20-%20R%C3%ADo%20de%20Janeiro.'
+      },
+      {
+        tag: 'Residencial • Copacabana (RJ)',
+        title: 'Subasta Judicial de Apartamento en Copacabana — Rua Sá Ferreira nº 188 — Apto 804',
+        desc: 'Amplio apartamento residencial de 225 metros cuadrados (225 m²) en la unidad 804 en Rua Sá Ferreira nº 188, en Copacabana, Zona Sur de Río de Janeiro/RJ (entre Posto 5 y Posto 6). Inscrito en el 5º Registro (5º RGI) bajo Matrícula nº 96.055 e IPTU nº 0.572.923-1. Tasación judicial oficial asignada de R$ 2.200.000,00. 1ª Subasta el 14/12/2026 a las 12:20h por R$ 2.200.000,00 y 2ª Subasta el 17/12/2026 a las 12:20h con salida al 50% por R$ 1.100.000,00 (~R$ 4.888,89/m² en Copacabana).',
+        p1Label: '1ª Subasta (14/12/2026):',
+        p1Val: 'R$ 2.200.000,00',
+        p2Label: '2ª Subasta (17/12/2026):',
+        p2Val: 'R$ 1.100.000,00 (50% de la tasación)',
+        link: '/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/apartamento/rua-sa-ferreira-188-apto-804/',
+        waText: 'Hola,%20quisiera%20informaci%C3%B3n%20sobre%20la%20subasta%20del%20apartamento%20804%20en%20Rua%20S%C3%A1%20Ferreira%20188%20en%20Copacabana%20-%20R%C3%ADo%20de%20Janeiro.'
+      },
+      {
         tag: 'Residencial • Urca (RJ)',
         title: 'Subasta Judicial de Apartamento en Urca — Rua Ramon Franco nº 120 — Apto 402',
         desc: 'Apartamento residencial de 207 metros cuadrados (207 m²) cerrado y vacío en 4ª planta de distinguido edificio en Rua Ramon Franco nº 120, Urca, casi esquina con Avenida Portugal, Zona Sur de Río de Janeiro/RJ. Consta de 4 dormitorios (1 suite), baño social, aseo, salón amplio, gran terraza de frente, cocina y 2 dormitorios de servicio con baño. Edificio de 1986 revestido en mármol blanco, 5 plantas (2 por planta), garaje, portería 24h, ascensores y zona infantil. Inscrito en el 3º Registro (3º RGI) bajo Matrícula nº 28.513 e IPTU nº 00-9.009.974/2026-0. Tasación judicial oficial de R$ 3.500.000,00. 1ª Subasta el 01/12/2026 a partir de las 12:00h por R$ 3.500.000,00 y 2ª Subasta el 15/12/2026 a partir de las 12:00h con salida al 50% por R$ 1.750.000,00 (~R$ 8.454,10/m² en Urca).',
@@ -2503,6 +2591,50 @@ const pageTranslations: Record<string, any> = {
     ctaEmailButton: 'Send Corporate Email',
     ctaFooterNote: 'In-person consultation in Ipanema/RJ and virtual legal support throughout Brazil.',
     auctionItems: [
+      {
+        tag: 'Residential • Jardim Botânico (RJ)',
+        title: 'Judicial Auction of House in Jardim Botânico — Rua Euclides Figueiredo #91',
+        desc: 'Single-family residential house measuring 593 square meters (593 sqm / 6,383 sq ft) on Rua Euclides Figueiredo #91, in Jardim Botânico, Rio de Janeiro South Zone. Masonry construction with colonial clay-tile roof, ivy-covered perimeter wall, and wooden gate. Duly recorded at the 2nd Real Estate Registry (2nd RGI) under Title #10939 and Municipal Tax IPTU #1223691-5. Court appraisal of R$ 6,000,000.00. 1st Auction on 12/14/2026 at 5:00 PM at R$ 6,000,000.00 and 2nd Auction on 12/17/2026 at 5:00 PM starting at 80% for R$ 4,800,000.00 (~R$ 8,094.44/sqm).',
+        p1Label: '1st Auction (12/14/2026):',
+        p1Val: 'R$ 6,000,000.00',
+        p2Label: '2nd Auction (12/17/2026):',
+        p2Val: 'R$ 4,800,000.00 (80% reserve bid)',
+        link: '/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/jardim-botanico/casa/rua-euclides-figueiredo-91/',
+        waText: 'Hello,%20I%20would%20like%20information%20about%20the%20house%20auction%20at%20Rua%20Euclides%20Figueiredo%2091%20in%20Jardim%20Botanico%20-%20Rio%20de%20Janeiro.'
+      },
+      {
+        tag: 'Residential • Gávea (RJ)',
+        title: 'Judicial Auction of Apartment in Gávea — Rua Major Rubens Vaz #97 — Apt 201',
+        desc: 'Street-facing residential apartment measuring 45 square meters (45 sqm / 484 sq ft) of built area, Unit 201 at Rua Major Rubens Vaz #97, in Gávea, Rio de Janeiro South Zone. 1963 building with elevator and garage parking, no doorman. Duly recorded at the 2nd Real Estate Registry (2nd RGI) under Title #06630 and Municipal Tax IPTU #0.738.118-9. Court appraisal of R$ 783,089.12. 1st Auction on 12/07/2026 at 12:00 PM at R$ 783,089.12 and 2nd Auction on 12/09/2026 at 12:00 PM starting at 50% for R$ 391,544.56 (~R$ 8,700.99/sqm in Gávea).',
+        p1Label: '1st Auction (12/07/2026):',
+        p1Val: 'R$ 783,089.12',
+        p2Label: '2nd Auction (12/09/2026):',
+        p2Val: 'R$ 391,544.56 (50% reserve bid)',
+        link: '/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/gavea/apartamento/rua-major-rubens-vaz-97-apto-201/',
+        waText: 'Hello,%20I%20would%20like%20information%20about%20the%20apartment%20auction%20at%20Rua%20Major%20Rubens%20Vaz%2097%20Apt%20201%20in%20Gavea%20-%20Rio%20de%20Janeiro.'
+      },
+      {
+        tag: 'Residential • Flamengo (RJ)',
+        title: 'Judicial Auction of Apartment in Flamengo — Av. Rui Barbosa #408 — Apt 201',
+        desc: 'Expansive 246 square meter (246 sqm / 2,648 sq ft) residential apartment 201 on prestigious Av. Rui Barbosa #408, in Flamengo, Rio de Janeiro South Zone. Classic 11-story building with 1 apartment per floor, traditional 24/7 concierge, and 2 elevators. Duly recorded at the 9th Real Estate Registry (9th RGI) under Title #73604 and Municipal Tax IPTU #2511079. Court appraisal of R$ 2,310,000.00. 1st Auction on 12/14/2026 at 12:00 PM at R$ 2,310,000.00 and 2nd Auction on 12/17/2026 at 12:00 PM starting at 50% for R$ 1,155,000.00 (~R$ 4,695.12/sqm in Flamengo).',
+        p1Label: '1st Auction (12/14/2026):',
+        p1Val: 'R$ 2,310,000.00',
+        p2Label: '2nd Auction (12/17/2026):',
+        p2Val: 'R$ 1,155,000.00 (50% reserve bid)',
+        link: '/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/flamengo/apartamento/avenida-rui-barbosa-408-apto-201/',
+        waText: 'Hello,%20I%20would%20like%20information%20about%20the%20apartment%20auction%20at%20Av.%20Rui%20Barbosa%20408%20Apt%20201%20in%20Flamengo%20-%20Rio%20de%20Janeiro.'
+      },
+      {
+        tag: 'Residential • Copacabana (RJ)',
+        title: 'Judicial Auction of Apartment in Copacabana — Rua Sá Ferreira #188 — Apt 804',
+        desc: 'Spacious 225 square meter (225 sqm / 2,422 sq ft) residential apartment 804 on the 8th floor at Rua Sá Ferreira #188, in prime Copacabana (Posto 5/6), Rio de Janeiro South Zone. Duly recorded at the 5th Real Estate Registry (5th RGI) under Title #96055 and Municipal Tax IPTU #0.572.923-1. Court appraisal of R$ 2,200,000.00. 1st Auction on 12/14/2026 at 12:20 PM at R$ 2,200,000.00 and 2nd Auction on 12/17/2026 at 12:20 PM starting at 50% for R$ 1,100,000.00 (~R$ 4,888.89/sqm in Copacabana).',
+        p1Label: '1st Auction (12/14/2026):',
+        p1Val: 'R$ 2,200,000.00',
+        p2Label: '2nd Auction (12/17/2026):',
+        p2Val: 'R$ 1,100,000.00 (50% reserve bid)',
+        link: '/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/apartamento/rua-sa-ferreira-188-apto-804/',
+        waText: 'Hello,%20I%20would%20like%20information%20about%20the%20apartment%20auction%20at%20Rua%20Sa%20Ferreira%20188%20Apt%20804%20in%20Copacabana%20-%20Rio%20de%20Janeiro.'
+      },
       {
         tag: 'Residential • Urca (RJ)',
         title: 'Judicial Auction of Apartment in Urca — Rua Ramon Franco #120 — Apt 402',
