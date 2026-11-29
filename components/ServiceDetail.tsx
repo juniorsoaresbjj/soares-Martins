@@ -178,6 +178,39 @@ const pageTranslations: Record<string, any> = {
     ctaFooterNote: 'Atendimento presencial em Ipanema/RJ e suporte jurídico virtual para todo o Brasil.',
     auctionItems: [
       {
+        tag: 'Residencial • Copacabana (RJ)',
+        title: 'Leilão Judicial em Copacabana — Rua Figueiredo Magalhães nº 286 — Sala 612',
+        desc: 'Imóvel de 24 metros quadrados (24 m²) correspondente à Sala 612 situada na Rua Figueiredo Magalhães nº 286, em Copacabana, Zona Sul do Rio de Janeiro/RJ. A sala encontra-se vazia há cerca de cinco anos segundo o edital. Devidamente registrado, dimensionado e caracterizado no Cartório do 5º Ofício de Registro de Imóveis (5º RGI) sob Matrícula nº 64.195 e inscrição imobiliária municipal nº 0.906.106-0. Avaliação judicial oficial de R$ 120.240,00. 1º Leilão em 04/12/2026 às 11:30h por R$ 120.240,00 e 2º Leilão em 14/12/2026 às 11:30h com início a 50% do valor da avaliação por R$ 60.120,00 (R$ 2.505,00/m² em Copacabana).',
+        p1Label: '1ª Praça (04/12/2026):',
+        p1Val: 'R$ 120.240,00',
+        p2Label: '2ª Praça (14/12/2026):',
+        p2Val: 'R$ 60.120,00 (50% da avaliação)',
+        link: '/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/sala/rua-figueiredo-magalhaes-286-sala-612/',
+        waText: 'Ol%C3%A1,%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20o%20leil%C3%A3o%20da%20Sala%20612%20na%20Rua%20Figueiredo%20Magalh%C3%A3es%20286%20em%20Copacabana%20-%20RJ.'
+      },
+      {
+        tag: 'Residencial • Flamengo (RJ)',
+        title: 'Leilão Judicial de Apartamento no Flamengo — Praça José de Alencar nº 05 — Apto 215',
+        desc: 'Apartamento residencial de 72 metros quadrados (72 m²), posição de frente, correspondente à unidade 215 na Praça José de Alencar nº 05, no Flamengo, Zona Sul do Rio de Janeiro/RJ. Prédio comercial e residencial com lojas no pavimento térreo. Devidamente registrado, dimensionado e caracterizado no Cartório do 9º Ofício de Registro de Imóveis (9º RGI) sob Matrícula nº 3805 e inscrição imobiliária municipal nº 0683.143-2. Avaliação judicial oficial de R$ 688.747,05. 1º Leilão em 15/12/2026 às 12:20h por R$ 688.747,05 e 2º Leilão em 17/12/2026 às 12:20h com início a 50% do valor da avaliação por R$ 344.373,60 (~R$ 4.782,97/m² no Flamengo).',
+        p1Label: '1ª Praça (15/12/2026):',
+        p1Val: 'R$ 688.747,05',
+        p2Label: '2ª Praça (17/12/2026):',
+        p2Val: 'R$ 344.373,60 (50% da avaliação)',
+        link: '/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/flamengo/apartamento/praca-jose-de-alencar-5-apto-215/',
+        waText: 'Ol%C3%A1,%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20o%20leil%C3%A3o%20do%20apartamento%20215%20na%20Pra%C3%A7a%20Jos%C3%A9%20de%20Alencar%2005%20no%20Flamengo%20-%20RJ.'
+      },
+      {
+        tag: 'Residencial • Laranjeiras (RJ)',
+        title: 'Leilão Judicial de Imóvel Residencial em Laranjeiras — Rua Senador Correia nº 37',
+        desc: 'Amplo imóvel residencial térreo de 287 metros quadrados (287 m²), ao nível do calçamento, sem garagem, construído em 1938 e necessitando externamente de modernização, situado na Rua Senador Correia nº 37, em Laranjeiras, Zona Sul do Rio de Janeiro/RJ. Devidamente registrado, dimensionado e caracterizado no Cartório do 9º Ofício de Registro de Imóveis (9º RGI) sob Matrícula nº 485347 e inscrição imobiliária municipal nº 0.336.751-3. Avaliação judicial oficial de R$ 3.016.125,36. 1º Leilão em 30/11/2026 às 12:30h por R$ 3.016.125,36 e 2º Leilão em 02/12/2026 às 12:30h com início a 50% do valor da avaliação por R$ 1.508.062,68 (~R$ 5.254,57/m² em Laranjeiras).',
+        p1Label: '1ª Praça (30/11/2026):',
+        p1Val: 'R$ 3.016.125,36',
+        p2Label: '2ª Praça (02/12/2026):',
+        p2Val: 'R$ 1.508.062,68 (50% da avaliação)',
+        link: '/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/laranjeiras/casa/rua-senador-correia-37/',
+        waText: 'Ol%C3%A1,%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20o%20leil%C3%A3o%20do%20im%C3%B3vel%20na%20Rua%20Senador%20Correia%2037%20em%20Laranjeiras%20-%20RJ.'
+      },
+      {
         tag: 'Residencial • Humaitá (RJ)',
         title: 'Leilão Judicial de Apartamento no Humaitá — Rua Desembargador Burle nº 55 — Apto 302',
         desc: 'Amplo apartamento residencial de 150 metros quadrados (150 m²), posição de fundos, correspondente à unidade 302 na Rua Desembargador Burle nº 55, no Humaitá, Zona Sul do Rio de Janeiro/RJ. Edificação composta por três andares, sem estrutura de lazer ou garagem e sem serviço de portaria. Devidamente registrado, dimensionado e caracterizado no Cartório do 3º Ofício de Registro de Imóveis (3º RGI) sob Matrícula nº 64253 e inscrição imobiliária municipal nº 1.279116-6. Avaliação judicial oficial de R$ 1.600.000,00. 1º Leilão em 27/01/2026 às 11:30h por R$ 1.600.000,00 e 2º Leilão em 29/01/2026 às 11:30h com início a 50% do valor da avaliação por R$ 800.000,00 (~R$ 5.333,33/m² no Humaitá).',
@@ -1440,6 +1473,39 @@ const pageTranslations: Record<string, any> = {
     ctaFooterNote: 'Atención presencial en Ipanema/RJ y soporte jurídico virtual para todo Brasil.',
     auctionItems: [
       {
+        tag: 'Residencial • Copacabana (RJ)',
+        title: 'Subasta Judicial en Copacabana — Rua Figueiredo Magalhães nº 286 — Sala 612',
+        desc: 'Inmueble de 24 metros cuadrados (24 m²) correspondiente a la Sala 612 en Rua Figueiredo Magalhães nº 286, Copacabana, Río de Janeiro/RJ. La unidad está vacía desde hace cerca de cinco años. Inscrito en el 5º Registro bajo Matrícula nº 64.195 e IPTU nº 0.906.106-0. Tasación judicial de R$ 120.240,00. 1ª Subasta el 04/12/2026 a las 11:30h por R$ 120.240,00 y 2ª Subasta el 14/12/2026 a las 11:30h al 50% por R$ 60.120,00 (R$ 2.505,00/m²).',
+        p1Label: '1ª Subasta (04/12/2026):',
+        p1Val: 'R$ 120.240,00',
+        p2Label: '2ª Subasta (14/12/2026):',
+        p2Val: 'R$ 60.120,00 (50% de la tasación)',
+        link: '/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/sala/rua-figueiredo-magalhaes-286-sala-612/',
+        waText: 'Hola,%20quisiera%20informaci%C3%B3n%20sobre%20la%20subasta%20de%20la%20Sala%20612%20en%20Rua%20Figueiredo%20Magalh%C3%A3es%20286%20en%20Copacabana%20-%20R%C3%ADo%20de%20Janeiro.'
+      },
+      {
+        tag: 'Residencial • Flamengo (RJ)',
+        title: 'Subasta Judicial de Apartamento en Flamengo — Praça José de Alencar nº 05 — Apto 215',
+        desc: 'Apartamento residencial de 72 metros cuadrados (72 m²), orientación frontal, unidad 215 en Praça José de Alencar nº 05, Flamengo, Río de Janeiro/RJ. Edificio comercial y residencial con locales en planta baja. Inscrito en el 9º Registro bajo Matrícula nº 3805 e IPTU nº 0683.143-2. Tasación judicial de R$ 688.747,05. 1ª Subasta el 15/12/2026 a las 12:20h por R$ 688.747,05 y 2ª Subasta el 17/12/2026 a las 12:20h al 50% por R$ 344.373,60 (~R$ 4.782,97/m²).',
+        p1Label: '1ª Subasta (15/12/2026):',
+        p1Val: 'R$ 688.747,05',
+        p2Label: '2ª Subasta (17/12/2026):',
+        p2Val: 'R$ 344.373,60 (50% de la tasación)',
+        link: '/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/flamengo/apartamento/praca-jose-de-alencar-5-apto-215/',
+        waText: 'Hola,%20quisiera%20informaci%C3%B3n%20sobre%20la%20subasta%20del%20apartamento%20215%20en%20Pra%C3%A7a%20Jos%C3%A9%20de%20Alencar%2005%20en%20Flamengo%20-%20R%C3%ADo%20de%20Janeiro.'
+      },
+      {
+        tag: 'Residencial • Laranjeiras (RJ)',
+        title: 'Subasta Judicial de Inmueble Residencial en Laranjeiras — Rua Senador Correia nº 37',
+        desc: 'Amplio inmueble residencial en planta baja de 287 metros cuadrados (287 m²), a nivel de acera, sin garaje, construido en 1938 y con necesidad de modernización exterior, situado en Rua Senador Correia nº 37, Laranjeiras, Río de Janeiro/RJ. Inscrito en el 9º Registro bajo Matrícula nº 485347 e IPTU nº 0.336.751-3. Tasación judicial de R$ 3.016.125,36. 1ª Subasta el 30/11/2026 a las 12:30h por R$ 3.016.125,36 y 2ª Subasta el 02/12/2026 a las 12:30h al 50% por R$ 1.508.062,68 (~R$ 5.254,57/m²).',
+        p1Label: '1ª Subasta (30/11/2026):',
+        p1Val: 'R$ 3.016.125,36',
+        p2Label: '2ª Subasta (02/12/2026):',
+        p2Val: 'R$ 1.508.062,68 (50% de la tasación)',
+        link: '/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/laranjeiras/casa/rua-senador-correia-37/',
+        waText: 'Hola,%20quisiera%20informaci%C3%B3n%20sobre%20la%20subasta%20del%20inmueble%20en%20Rua%20Senador%20Correia%2037%20en%20Laranjeiras%20-%20R%C3%ADo%20de%20Janeiro.'
+      },
+      {
         tag: 'Residencial • Humaitá (RJ)',
         title: 'Subasta Judicial de Apartamento en Humaitá — Rua Desembargador Burle nº 55 — Apto 302',
         desc: 'Amplio apartamento residencial de 150 metros cuadrados (150 m²), orientación posterior, unidad 302 en Rua Desembargador Burle nº 55, Humaitá, Río de Janeiro/RJ. Edificio de tres plantas sin áreas de ocio, sin garaje y sin portería. Inscrito en el 3º Registro bajo Matrícula nº 64253 e IPTU nº 1.279116-6. Tasación judicial de R$ 1.600.000,00. 1ª Subasta el 27/01/2026 a las 11:30h por R$ 1.600.000,00 y 2ª Subasta el 29/01/2026 a las 11:30h al 50% por R$ 800.000,00 (~R$ 5.333,33/m²).',
@@ -2679,6 +2745,39 @@ const pageTranslations: Record<string, any> = {
     ctaEmailButton: 'Send Corporate Email',
     ctaFooterNote: 'In-person consultation in Ipanema/RJ and virtual legal support throughout Brazil.',
     auctionItems: [
+      {
+        tag: 'Residential • Copacabana (RJ)',
+        title: 'Judicial Auction in Copacabana — Rua Figueiredo Magalhães #286 — Room 612',
+        desc: '24 square meter (24 sqm / 258 sq ft) unit, Room 612 at Rua Figueiredo Magalhães #286, in Copacabana, Rio de Janeiro South Zone. Vacant for approximately five years according to court notice. Recorded at the 5th Real Estate Registry under Title #64.195 and IPTU #0.906.106-0. Court appraisal of R$ 120,240.00. 1st Auction on 12/04/2026 at 11:30 AM at R$ 120,240.00 and 2nd Auction on 12/14/2026 at 11:30 AM starting at 50% for R$ 60,120.00 (R$ 2,505.00/sqm).',
+        p1Label: '1st Auction (12/04/2026):',
+        p1Val: 'R$ 120,240.00',
+        p2Label: '2nd Auction (12/14/2026):',
+        p2Val: 'R$ 60,120.00 (50% reserve bid)',
+        link: '/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/sala/rua-figueiredo-magalhaes-286-sala-612/',
+        waText: 'Hello,%20I%20would%20like%20information%20about%20the%20auction%20of%20Room%20612%20at%20Rua%20Figueiredo%20Magalhaes%20286%20in%20Copacabana%20-%20Rio%20de%20Janeiro.'
+      },
+      {
+        tag: 'Residential • Flamengo (RJ)',
+        title: 'Judicial Auction of Apartment in Flamengo — Praça José de Alencar #05 — Apt 215',
+        desc: 'Front-facing 72 square meter (72 sqm / 775 sq ft) residential apartment, Unit 215 at Praça José de Alencar #05, in Flamengo, Rio de Janeiro South Zone. Mixed commercial and residential building with ground-floor shops. Recorded at the 9th Real Estate Registry under Title #3805 and IPTU #0683.143-2. Court appraisal of R$ 688,747.05. 1st Auction on 12/15/2026 at 12:20 PM at R$ 688,747.05 and 2nd Auction on 12/17/2026 at 12:20 PM starting at 50% for R$ 344,373.60 (~R$ 4,782.97/sqm).',
+        p1Label: '1st Auction (12/15/2026):',
+        p1Val: 'R$ 688,747.05',
+        p2Label: '2nd Auction (12/17/2026):',
+        p2Val: 'R$ 344,373.60 (50% reserve bid)',
+        link: '/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/flamengo/apartamento/praca-jose-de-alencar-5-apto-215/',
+        waText: 'Hello,%20I%20would%20like%20information%20about%20the%20apartment%20auction%20at%20Praca%20Jose%20de%20Alencar%2005%20Apt%20215%20in%20Flamengo%20-%20Rio%20de%20Janeiro.'
+      },
+      {
+        tag: 'Residential • Laranjeiras (RJ)',
+        title: 'Judicial Auction of Residential Property in Laranjeiras — Rua Senador Correia #37',
+        desc: 'Spacious 287 square meter (287 sqm / 3,089 sq ft) ground-level residential property built in 1938, street-level, without garage and needing exterior modernization, at Rua Senador Correia #37 in Laranjeiras, Rio de Janeiro South Zone. Recorded at the 9th Real Estate Registry under Title #485347 and IPTU #0.336.751-3. Court appraisal of R$ 3,016,125.36. 1st Auction on 11/30/2026 at 12:30 PM at R$ 3,016,125.36 and 2nd Auction on 12/02/2026 at 12:30 PM starting at 50% for R$ 1,508,062.68 (~R$ 5,254.57/sqm).',
+        p1Label: '1st Auction (11/30/2026):',
+        p1Val: 'R$ 3,016,125.36',
+        p2Label: '2nd Auction (12/02/2026):',
+        p2Val: 'R$ 1,508,062.68 (50% reserve bid)',
+        link: '/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/laranjeiras/casa/rua-senador-correia-37/',
+        waText: 'Hello,%20I%20would%20like%20information%20about%20the%20property%20auction%20at%20Rua%20Senador%20Correia%2037%20in%20Laranjeiras%20-%20Rio%20de%20Janeiro.'
+      },
       {
         tag: 'Residential • Humaitá (RJ)',
         title: 'Judicial Auction of Apartment in Humaitá — Rua Desembargador Burle #55 — Apt 302',

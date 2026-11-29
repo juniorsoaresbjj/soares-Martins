@@ -123,6 +123,9 @@ import BotafogoSaoClemente262AuctionPage from './components/BotafogoSaoClemente2
 import CopacabanaFranciscoSa38AuctionPage from './components/CopacabanaFranciscoSa38AuctionPage';
 import BotafogoMunizBarreto525AuctionPage from './components/BotafogoMunizBarreto525AuctionPage';
 import HumaitaDesembargadorBurle55AuctionPage from './components/HumaitaDesembargadorBurle55AuctionPage';
+import LaranjeirasSenadorCorreia37AuctionPage from './components/LaranjeirasSenadorCorreia37AuctionPage';
+import FlamengoPracaJoseDeAlencar5AuctionPage from './components/FlamengoPracaJoseDeAlencar5AuctionPage';
+import CopacabanaFigueiredoMagalhaes286AuctionPage from './components/CopacabanaFigueiredoMagalhaes286AuctionPage';
 import SEO from './components/SEO';
 import ScrollReveal from './components/ScrollReveal';
 
@@ -881,6 +884,21 @@ const AppContent: React.FC = () => {
           <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/humaita/apartamento/rua-desembargador-burle-55-apto-302" element={<HumaitaDesembargadorBurle55AuctionPage />} />
           <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/humaita/apartamento/rua-desembargador-burle-55/" element={<HumaitaDesembargadorBurle55AuctionPage />} />
           <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/humaita/apartamento/rua-desembargador-burle-55" element={<HumaitaDesembargadorBurle55AuctionPage />} />
+
+          <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/laranjeiras/casa/rua-senador-correia-37/" element={<LaranjeirasSenadorCorreia37AuctionPage />} />
+          <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/laranjeiras/casa/rua-senador-correia-37" element={<LaranjeirasSenadorCorreia37AuctionPage />} />
+
+          <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/flamengo/apartamento/praca-jose-de-alencar-5-apto-215/" element={<FlamengoPracaJoseDeAlencar5AuctionPage />} />
+          <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/flamengo/apartamento/praca-jose-de-alencar-5-apto-215" element={<FlamengoPracaJoseDeAlencar5AuctionPage />} />
+          <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/flamengo/apartamento/praca-jose-de-alencar-5/" element={<FlamengoPracaJoseDeAlencar5AuctionPage />} />
+          <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/flamengo/apartamento/praca-jose-de-alencar-5" element={<FlamengoPracaJoseDeAlencar5AuctionPage />} />
+
+          <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/sala/rua-figueiredo-magalhaes-286-sala-612/" element={<CopacabanaFigueiredoMagalhaes286AuctionPage />} />
+          <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/sala/rua-figueiredo-magalhaes-286-sala-612" element={<CopacabanaFigueiredoMagalhaes286AuctionPage />} />
+          <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/sala/rua-figueiredo-magalhaes-286/" element={<CopacabanaFigueiredoMagalhaes286AuctionPage />} />
+          <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/sala/rua-figueiredo-magalhaes-286" element={<CopacabanaFigueiredoMagalhaes286AuctionPage />} />
+          <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/apartamento/rua-figueiredo-magalhaes-286-sala-612/" element={<CopacabanaFigueiredoMagalhaes286AuctionPage />} />
+          <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/apartamento/rua-figueiredo-magalhaes-286-sala-612" element={<CopacabanaFigueiredoMagalhaes286AuctionPage />} />
 
           {/* Alias da rota de assessoria em leilões */}
           <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/" element={<ServiceDetail />} />

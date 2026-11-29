@@ -9259,6 +9259,327 @@ export const editaisData: Record<string, Record<Language, EditalData>> = {
           { q: 'Why hire Soares Martins Advogados for this transaction?', a: 'We conduct full title examination on Title #64253, audit court dockets at TJRJ, guide auction bidding, and secure judicial possession.' }
         ]
       }
+    },
+    'laranjeiras-senador-correia-37': {
+      pt: {
+        title: 'Leilão Judicial de Imóvel Residencial em Laranjeiras — Rua Senador Correia nº 37',
+        subtitle: 'Rua Senador Correia, nº 37 — Laranjeiras, Rio de Janeiro - RJ | 287 m² • Imóvel Térreo (Construído em 1938) • Sem Garagem • 9º Ofício RGI Matrícula 485347 • Inscrição Imobiliária 0.336.751-3 • Avaliação Oficial: R$ 3.016.125,36 • 1º Leilão: 30/11/2026 às 12:30h por R$ 3.016.125,36 • 2º Leilão: 02/12/2026 às 12:30h com Lance Inicial de 50% por R$ 1.508.062,68 (~R$ 5.254,57/m² em Laranjeiras)',
+        address: 'Rua Senador Correia, nº 37 — Laranjeiras, Rio de Janeiro - RJ',
+        p1Date: '30/11/2026 às 12:30h',
+        p2Date: '02/12/2026 às 12:30h',
+        process: 'Execução Judicial / TJRJ',
+        court: 'Tribunal de Justiça do Estado do Rio de Janeiro / Comarca da Capital',
+        iptu: '0.336.751-3',
+        rgi: '9º Ofício de Registro de Imóveis do Rio de Janeiro (Matrícula nº 485347)',
+        val: 'R$ 3.016.125,36',
+        p2Val: 'R$ 1.508.062,68 (Lance inicial 2ª Praça - 50%)',
+        description: 'Amplo imóvel residencial de 287 m² localizado na Rua Senador Correia nº 37, em Laranjeiras, Zona Sul do Rio de Janeiro - RJ. Devidamente registrado, dimensionado e caracterizado no Cartório do 9º Ofício de Registro de Imóveis do Rio de Janeiro sob a Matrícula nº 485347 e inscrição imobiliária municipal nº 0.336.751-3. Trata-se de imóvel térreo, ao nível do calçamento, sem garagem, construído em 1938, necessitando externamente de modernização. Foi atribuído ao bem o valor judicial de R$ 3.016.125,36. O 1º Leilão será realizado em 30/11/2026 às 12:30h pelo valor inicial de R$ 3.016.125,36 e a segunda praça terá como início 50% do valor da avaliação em 02/12/2026 às 12:30h pelo valor inicial de R$ 1.508.062,68 (~R$ 5.254,57/m²).',
+        checklist: defaultChecklist.pt,
+        modal: {
+          title: 'Resumo Estruturado do Edital — Rua Senador Correia nº 37 (Laranjeiras)',
+          sections: [
+            { title: '1. Identificação Registral e Cadastral', text: 'Imóvel situado na Rua Senador Correia nº 37, Laranjeiras, Rio de Janeiro - RJ. Registrado no 9º Ofício do Registro de Imóveis da Capital sob Matrícula nº 485347 e inscrição imobiliária IPTU nº 0.336.751-3.' },
+            { title: '2. Dimensão e Tipologia', text: 'Área ampla de 287 m², imóvel residencial térreo ao nível do calçamento, sem garagem.' },
+            { title: '3. Conservação e Ano de Construção', text: 'Edificação construída em 1938, necessitando, externamente, de modernização.' },
+            { title: '4. Calendário das Praças e Lances Mínimos', text: '1º Leilão: 30/11/2026 às 12:30h com valor inicial de R$ 3.016.125,36 (100% da avaliação). 2º Leilão: 02/12/2026 às 12:30h com início a 50% do valor da avaliação por R$ 1.508.062,68.' },
+            { title: '5. Parcelamento Judicial (Art. 895 do CPC)', text: 'Possibilidade legal de arrematação parcelada mediante proposta escrita: sinal mínimo de 25% (R$ 377.015,67 na 2ª praça) e saldo em até 30 parcelas mensais corrigidas com hipoteca judicial na Matrícula nº 485347.' },
+            { title: '6. Sub-rogação Fiscal (Art. 130 do CTN)', text: 'Débitos tributários municipais e de IPTU pretéritos sub-rogam-se sobre o preço obtido na arrematação judicial, resguardando o arrematante.' }
+          ]
+        },
+        faqs: [
+          { q: 'Quais são as datas das praças e os valores para o imóvel na Rua Senador Correia 37?', a: 'O 1º Leilão ocorre em 30/11/2026 às 12:30h pelo valor inicial de R$ 3.016.125,36. O 2º Leilão ocorre em 02/12/2026 às 12:30h com início a 50% do valor da avaliação por R$ 1.508.062,68 (~R$ 5.254,57/m²).' },
+          { q: 'Quais os dados registrais e fiscais do imóvel em Laranjeiras?', a: 'Imóvel de 287 m² situado na Rua Senador Correia nº 37, Laranjeiras/RJ, matriculado sob o nº 485347 no 9º Ofício de Registro de Imóveis (9º RGI) e cadastrado na Prefeitura sob a inscrição imobiliária nº 0.336.751-3.' },
+          { q: 'Quais são as características construtivas do imóvel?', a: 'Imóvel residencial térreo, ao nível do calçamento, sem garagem, construído em 1938, necessitando externamente de modernização.' },
+          { q: 'Qual o contexto de mercado para este imóvel em Laranjeiras?', a: 'Imóveis de grande porte em Laranjeiras costumam ser negociados entre R$ 9.000 e R$ 12.500/m². O lance inicial de 2ª praça a ~R$ 5.254,57/m² apresenta ampla margem para modernização mediante auditoria jurídica e urbanística prévia.' },
+          { q: 'É permitido parcelar a arrematação judicial deste imóvel?', a: 'Sim. Conforme o Art. 895 do CPC e observadas as regras do edital, o interessado pode apresentar proposta escrita antes do leilão com entrada mínima de 25% e saldo em até 30 parcelas mensais corrigidas.' },
+          { q: 'Como ficam os débitos de IPTU anteriores à arrematação?', a: 'Nos termos do Art. 130, parágrafo único, do CTN, os créditos tributários relativos a impostos sobre o imóvel (inscrição 0.336.751-3) sub-rogam-se sobre o respectivo preço depositado em juízo.' },
+          { q: 'Como a Soares Martins Advogados atua nesta arrematação?', a: 'Realizamos auditoria integral da Matrícula nº 485347 no 9º RGI, levantamento fiscal da inscrição 0.336.751-3, análise processual completa no TJRJ, orientação de lances e condução pós-leilão até a imissão na posse.' }
+        ]
+      },
+      es: {
+        title: 'Subasta Judicial de Inmueble Residencial en Laranjeiras — Rua Senador Correia nº 37',
+        subtitle: 'Rua Senador Correia, nº 37 — Laranjeiras, Río de Janeiro - RJ | 287 m² • Inmueble en Planta Baja (1938) • Sin Garaje • 9º Registro Matrícula 485347 • IPTU 0.336.751-3 • Tasación Oficial: R$ 3.016.125,36 • 1ª Subasta: 30/11/2026 a las 12:30h por R$ 3.016.125,36 • 2ª Subasta: 02/12/2026 a las 12:30h al 50% por R$ 1.508.062,68 (~R$ 5.254,57/m²)',
+        address: 'Rua Senador Correia, nº 37 — Laranjeiras, Río de Janeiro - RJ',
+        p1Date: '30/11/2026 a las 12:30h',
+        p2Date: '02/12/2026 a las 12:30h',
+        process: 'Ejecución Judicial / TJRJ',
+        court: 'Tribunal de Justicia del Estado de Río de Janeiro / Comarca de la Capital',
+        iptu: '0.336.751-3',
+        rgi: '9º Registro de la Propiedad Inmueble de Río de Janeiro (Matrícula nº 485347)',
+        val: 'R$ 3.016.125,36',
+        p2Val: 'R$ 1.508.062,68 (Puja inicial 2ª Subasta - 50%)',
+        description: 'Amplio inmueble residencial de 287 m² en Rua Senador Correia nº 37, Laranjeiras, Río de Janeiro/RJ. Inscrito en el 9º RGI bajo Matrícula nº 485347 e inscripción municipal nº 0.336.751-3. Inmueble de planta baja a nivel de calle, sin garaje, construido en 1938, con necesidad de modernización exterior. Tasación judicial oficial de R$ 3.016.125,36. 1ª Subasta el 30/11/2026 a las 12:30h por R$ 3.016.125,36 y 2ª Subasta el 02/12/2026 a las 12:30h al 50% por R$ 1.508.062,68 (~R$ 5.254,57/m²).',
+        checklist: defaultChecklist.es,
+        modal: {
+          title: 'Resumen Estructurado del Edicto — Rua Senador Correia nº 37 (Laranjeiras)',
+          sections: [
+            { title: '1. Identificación Registral', text: 'Rua Senador Correia nº 37, Laranjeiras, Río de Janeiro - RJ. Matrícula nº 485347 del 9º Registro e inscripción municipal 0.336.751-3.' },
+            { title: '2. Superficie y Tipología', text: '287 m² en planta baja a nivel de calzada, sin garaje.' },
+            { title: '3. Conservación', text: 'Construcción de 1938 que requiere modernización exterior.' },
+            { title: '4. Fechas y Precios de Salida', text: '1ª Subasta: 30/11/2026 a las 12:30h por R$ 3.016.125,36. 2ª Subasta: 02/12/2026 a las 12:30h desde R$ 1.508.062,68 (50% de la tasación).' },
+            { title: '5. Pago Fraccionado (Art. 895 CPC)', text: 'Posibilidad de pago aplazado judicial: 25% de anticipo y saldo en hasta 30 cuotas con hipoteca judicial.' },
+            { title: '6. Subrogación Fiscal (Art. 130 CTN)', text: 'Las deudas tributarias de IPTU anteriores se cancelan con el precio de remate.' }
+          ]
+        },
+        faqs: [
+          { q: '¿Cuáles son las fechas y precios de salida para Rua Senador Correia 37?', a: 'La 1ª Subasta es el 30/11/2026 a las 12:30h por R$ 3.016.125,36. La 2ª Subasta es el 02/12/2026 a las 12:30h a partir de R$ 1.508.062,68 (~R$ 5.254,57/m²).' },
+          { q: '¿Cuáles son los datos registrales y fiscales del inmueble?', a: 'Cuenta con 287 m² en Rua Senador Correia nº 37, matriculado bajo el nº 485347 en el 9º Registro con inscripción municipal nº 0.336.751-3.' },
+          { q: '¿Qué características constructivas presenta el inmueble?', a: 'Inmueble residencial en planta baja a nivel de acera, sin garaje, construido en 1938 y que necesita modernización exterior.' },
+          { q: '¿Cuál es el contexto de mercado en Laranjeiras?', a: 'Inmuebles amplios en Laranjeiras cotizan entre R$ 9.000 y R$ 12.500/m², frente a ~R$ 5.254,57/m² en 2ª subasta.' },
+          { q: '¿Se puede abonar a plazos judicialmente?', a: 'Sí, conforme al Art. 895 del CPC: 25% de entrada y saldo en hasta 30 cuotas mensuales ajustadas con garantía hipotecaria.' },
+          { q: '¿Qué ocurre con los impuestos atrasados?', a: 'En virtud del Art. 130 del CTN, las deudas fiscales anteriores se subrogan en el precio rematado.' },
+          { q: '¿Por qué contratar a Soares Martins Advogados?', a: 'Efectuamos el análisis técnico de la Matrícula nº 485347, auditamos el proceso en el TJRJ y gestionamos la entrega judicial de llaves.' }
+        ]
+      },
+      en: {
+        title: 'Judicial Auction of Residential Property in Laranjeiras — Rua Senador Correia #37',
+        subtitle: 'Rua Senador Correia, #37 — Laranjeiras, Rio de Janeiro - RJ | 287 sqm (3,089 sq ft) • Ground-Level House (Built 1938) • No Garage • 9th Land Registry Title #485347 • IPTU 0.336.751-3 • Official Appraisal: R$ 3,016,125.36 • 1st Auction: 11/30/2026 at 12:30 PM at R$ 3,016,125.36 • 2nd Auction: 12/02/2026 at 12:30 PM starting at 50% for R$ 1,508,062.68 (~R$ 5,254.57/sqm)',
+        address: 'Rua Senador Correia, #37 — Laranjeiras, Rio de Janeiro - RJ',
+        p1Date: '11/30/2026 at 12:30 PM',
+        p2Date: '12/02/2026 at 12:30 PM',
+        process: 'Judicial Execution / TJRJ',
+        court: 'Court of Justice of the State of Rio de Janeiro / Capital District',
+        iptu: '0.336.751-3',
+        rgi: '9th Land Registry Office of Rio de Janeiro (Title #485347)',
+        val: 'R$ 3,016,125.36',
+        p2Val: 'R$ 1,508,062.68 (2nd Auction starting bid - 50%)',
+        description: 'Spacious 287 square meter (287 sqm / 3,089 sq ft) ground-level residential property at Rua Senador Correia #37, in Laranjeiras, Rio de Janeiro South Zone. Duly recorded before the 9th Real Estate Registry Office under Title #485347 and municipal tax IPTU #0.336.751-3. Street-level property built in 1938 without garage, requiring exterior modernization. Official court appraisal assigned at R$ 3,016,125.36. 1st Auction on Nov 30, 2026 at 12:30 PM for R$ 3,016,125.36. 2nd Auction on Dec 02, 2026 at 12:30 PM starting at 50% for R$ 1,508,062.68 (~R$ 5,254.57/sqm).',
+        checklist: defaultChecklist.en,
+        modal: {
+          title: 'Structured Notice Summary — Rua Senador Correia #37 (Laranjeiras)',
+          sections: [
+            { title: '1. Title and Cadastral Details', text: 'Rua Senador Correia #37, Laranjeiras, Rio de Janeiro - RJ. 9th Land Registry Title #485347 and IPTU #0.336.751-3.' },
+            { title: '2. Floor Area & Typology', text: '287 sqm ground-level street-front residential property without garage.' },
+            { title: '3. Condition & Construction Year', text: 'Built in 1938, requiring exterior modernization.' },
+            { title: '4. Auction Dates and Starting Bids', text: '1st Auction: 11/30/2026 at 12:30 PM at R$ 3,016,125.36. 2nd Auction: 12/02/2026 at 12:30 PM starting at R$ 1,508,062.68 (50% reserve).' },
+            { title: '5. Court Financing Terms (CPC Art. 895)', text: 'Judicial installment proposal available: 25% down payment and balance in up to 30 monthly installments with judicial mortgage.' },
+            { title: '6. Tax Subrogation & Clear Title (CTN Art. 130)', text: 'Pre-existing property taxes subrogate into the auction proceeds under CTN Art. 130.' }
+          ]
+        },
+        faqs: [
+          { q: 'What are the auction dates and reserve prices for Rua Senador Correia #37?', a: 'The 1st Auction is on 11/30/2026 at 12:30 PM at R$ 3,016,125.36. The 2nd Auction is on 12/02/2026 at 12:30 PM starting at 50% for R$ 1,508,062.68 (~R$ 5,254.57/sqm).' },
+          { q: 'What are the legal title and tax details for this property?', a: '287 sqm property at Rua Senador Correia #37, Laranjeiras. Recorded at the 9th Land Registry under Title #485347 with IPTU #0.336.751-3.' },
+          { q: 'What are the building characteristics?', a: 'Ground-level residential property built in 1938, without garage, requiring exterior modernization.' },
+          { q: 'What is the market context for this property in Laranjeiras?', a: 'Large residential properties in Laranjeiras trade between R$ 9,000 and R$ 12,500/sqm, compared to ~R$ 5,254.57/sqm at the 2nd Auction reserve.' },
+          { q: 'Can this property be purchased through court installment plans?', a: 'Yes. Under CPC Article 895, investors can propose a 25% down payment with the balance paid over up to 30 monthly installments secured by mortgage.' },
+          { q: 'How are past municipal taxes handled?', a: 'Under CTN Article 130, property taxes (IPTU 0.336.751-3) subrogate into the auction proceeds, delivering clear title to the purchaser.' },
+          { q: 'Why hire Soares Martins Advogados for this transaction?', a: 'We conduct full title examination on Title #485347, audit court dockets at TJRJ, guide auction bidding, and secure judicial possession.' }
+        ]
+      }
+    },
+    'flamengo-praca-jose-de-alencar-5-apto-215': {
+      pt: {
+        title: 'Leilão Judicial de Apartamento no Flamengo — Praça José de Alencar nº 05 — Apto 215',
+        subtitle: 'Praça José de Alencar, nº 05, Apto 215 — Flamengo, Rio de Janeiro - RJ | 72 m² • Posição de Frente • Prédio Comercial e Residencial com Lojas no Térreo • 9º Ofício RGI Matrícula 3805 • Inscrição Imobiliária 0683.143-2 • Avaliação Oficial: R$ 688.747,05 • 1º Leilão: 15/12/2026 às 12:20h por R$ 688.747,05 • 2º Leilão: 17/12/2026 às 12:20h com Lance Inicial de 50% por R$ 344.373,60 (~R$ 4.782,97/m² no Flamengo)',
+        address: 'Praça José de Alencar, nº 05, Apto 215 — Flamengo, Rio de Janeiro - RJ',
+        p1Date: '15/12/2026 às 12:20h',
+        p2Date: '17/12/2026 às 12:20h',
+        process: 'Execução Judicial / TJRJ',
+        court: 'Tribunal de Justiça do Estado do Rio de Janeiro / Comarca da Capital',
+        iptu: '0683.143-2',
+        rgi: '9º Ofício de Registro de Imóveis do Rio de Janeiro (Matrícula nº 3805)',
+        val: 'R$ 688.747,05',
+        p2Val: 'R$ 344.373,60 (Lance inicial 2ª Praça - 50%)',
+        description: 'Apartamento residencial de 72 m², posição de frente, correspondente à unidade 215 na Praça José de Alencar nº 05, no Flamengo, Zona Sul do Rio de Janeiro - RJ. Devidamente registrado, dimensionado e caracterizado no Cartório do 9º Ofício de Registro de Imóveis do Rio de Janeiro sob a Matrícula nº 3805 e inscrição imobiliária municipal nº 0683.143-2. Integra prédio comercial e residencial com lojas no pavimento térreo. Foi atribuído ao bem o valor judicial de R$ 688.747,05. O 1º Leilão será realizado em 15/12/2026 às 12:20h pelo valor inicial de R$ 688.747,05 e a segunda praça terá como início 50% do valor da avaliação em 17/12/2026 às 12:20h pelo valor inicial de R$ 344.373,60 (~R$ 4.782,97/m²).',
+        checklist: defaultChecklist.pt,
+        modal: {
+          title: 'Resumo Estruturado do Edital — Praça José de Alencar nº 05, Apto 215 (Flamengo)',
+          sections: [
+            { title: '1. Identificação Registral e Cadastral', text: 'Apartamento 215 situado na Praça José de Alencar nº 05, Flamengo, Rio de Janeiro - RJ. Registrado no 9º Ofício do Registro de Imóveis da Capital sob Matrícula nº 3805 e inscrição imobiliária IPTU nº 0683.143-2.' },
+            { title: '2. Dimensão e Posição', text: 'Área de 72 m² em posição de frente.' },
+            { title: '3. Edificação', text: 'Prédio comercial e residencial com lojas no pavimento térreo, em ponto central do Flamengo próximo ao Metrô.' },
+            { title: '4. Calendário das Praças e Lances Mínimos', text: '1º Leilão: 15/12/2026 às 12:20h com valor inicial de R$ 688.747,05 (100% da avaliação). 2º Leilão: 17/12/2026 às 12:20h com início a 50% do valor da avaliação por R$ 344.373,60.' },
+            { title: '5. Parcelamento Judicial (Art. 895 do CPC)', text: 'Possibilidade legal de arrematação parcelada mediante proposta escrita: sinal mínimo de 25% (R$ 86.093,40 na 2ª praça) e saldo em até 30 parcelas mensais corrigidas com hipoteca judicial na Matrícula nº 3805.' },
+            { title: '6. Sub-rogação Fiscal (Art. 130 do CTN)', text: 'Débitos tributários municipais e de IPTU pretéritos sub-rogam-se sobre o preço obtido na arrematação judicial, resguardando o arrematante.' }
+          ]
+        },
+        faqs: [
+          { q: 'Quais são as datas das praças e os valores para o Apto 215 na Praça José de Alencar 05?', a: 'O 1º Leilão ocorre em 15/12/2026 às 12:20h pelo valor inicial de R$ 688.747,05. O 2º Leilão ocorre em 17/12/2026 às 12:20h com início a 50% do valor da avaliação por R$ 344.373,60 (~R$ 4.782,97/m²).' },
+          { q: 'Quais os dados registrais e fiscais do imóvel no Flamengo?', a: 'Apartamento 215 com 72 m², situado na Praça José de Alencar nº 05, Flamengo/RJ, matriculado sob o nº 3805 no 9º Ofício de Registro de Imóveis (9º RGI) e cadastrado na Prefeitura sob a inscrição imobiliária nº 0683.143-2.' },
+          { q: 'Quais são as características do edifício e da unidade?', a: 'Apartamento residencial em posição de frente com 72 m², situado em prédio comercial e residencial com lojas no pavimento térreo.' },
+          { q: 'Qual o contexto de mercado para este apartamento no Flamengo?', a: 'Apartamentos de 72 m² na região da Praça José de Alencar e Flamengo costumam ser negociados entre R$ 9.000 e R$ 11.500/m². O lance inicial de 2ª praça a ~R$ 4.782,97/m² representa expressiva margem frente ao mercado local mediante auditoria jurídica prévia.' },
+          { q: 'É permitido parcelar a arrematação judicial deste apartamento?', a: 'Sim. Conforme o Art. 895 do CPC e observadas as regras do edital, o interessado pode apresentar proposta escrita antes do leilão com entrada mínima de 25% e saldo em até 30 parcelas mensais corrigidas.' },
+          { q: 'Como ficam os débitos de IPTU anteriores à arrematação?', a: 'Nos termos do Art. 130, parágrafo único, do CTN, os créditos tributários relativos a impostos sobre o imóvel (inscrição 0683.143-2) sub-rogam-se sobre o respectivo preço depositado em juízo.' },
+          { q: 'Como a Soares Martins Advogados atua nesta arrematação?', a: 'Realizamos auditoria integral da Matrícula nº 3805 no 9º RGI, levantamento fiscal da inscrição 0683.143-2 e de eventuais cotas condominiais, análise processual no TJRJ, orientação de lances e condução pós-leilão até a imissão na posse.' }
+        ]
+      },
+      es: {
+        title: 'Subasta Judicial de Apartamento en Flamengo — Praça José de Alencar nº 05 — Apto 215',
+        subtitle: 'Praça José de Alencar, nº 05, Apto 215 — Flamengo, Río de Janeiro - RJ | 72 m² • Frente • Edificio Comercial y Residencial con Locales en Planta Baja • 9º Registro Matrícula 3805 • IPTU 0683.143-2 • Tasación Oficial: R$ 688.747,05 • 1ª Subasta: 15/12/2026 a las 12:20h por R$ 688.747,05 • 2ª Subasta: 17/12/2026 a las 12:20h al 50% por R$ 344.373,60 (~R$ 4.782,97/m²)',
+        address: 'Praça José de Alencar, nº 05, Apto 215 — Flamengo, Río de Janeiro - RJ',
+        p1Date: '15/12/2026 a las 12:20h',
+        p2Date: '17/12/2026 a las 12:20h',
+        process: 'Ejecución Judicial / TJRJ',
+        court: 'Tribunal de Justicia del Estado de Río de Janeiro / Comarca de la Capital',
+        iptu: '0683.143-2',
+        rgi: '9º Registro de la Propiedad Inmueble de Río de Janeiro (Matrícula nº 3805)',
+        val: 'R$ 688.747,05',
+        p2Val: 'R$ 344.373,60 (Puja inicial 2ª Subasta - 50%)',
+        description: 'Apartamento residencial de 72 m², orientación frontal, unidad 215 en Praça José de Alencar nº 05, Flamengo, Río de Janeiro/RJ. Inscrito en el 9º RGI bajo Matrícula nº 3805 e inscripción municipal nº 0683.143-2. Edificio comercial y residencial con locales comerciales en planta baja. Tasación judicial oficial de R$ 688.747,05. 1ª Subasta el 15/12/2026 a las 12:20h por R$ 688.747,05 y 2ª Subasta el 17/12/2026 a las 12:20h al 50% por R$ 344.373,60 (~R$ 4.782,97/m²).',
+        checklist: defaultChecklist.es,
+        modal: {
+          title: 'Resumen Estructurado del Edicto — Praça José de Alencar nº 05, Apto 215 (Flamengo)',
+          sections: [
+            { title: '1. Identificación Registral', text: 'Praça José de Alencar nº 05, Apto 215, Flamengo, Río de Janeiro - RJ. Matrícula nº 3805 del 9º Registro e inscripción municipal 0683.143-2.' },
+            { title: '2. Superficie y Orientación', text: '72 m² en posición de frente.' },
+            { title: '3. Edificación', text: 'Edificio de uso mixto comercial y residencial con tiendas en la planta baja.' },
+            { title: '4. Fechas y Precios de Salida', text: '1ª Subasta: 15/12/2026 a las 12:20h por R$ 688.747,05. 2ª Subasta: 17/12/2026 a las 12:20h desde R$ 344.373,60 (50% de la tasación).' },
+            { title: '5. Pago Fraccionado (Art. 895 CPC)', text: 'Posibilidad de pago aplazado judicial: 25% de anticipo y saldo en hasta 30 cuotas con hipoteca judicial.' },
+            { title: '6. Subrogación Fiscal (Art. 130 CTN)', text: 'Las deudas tributarias de IPTU anteriores se cancelan con el precio de remate.' }
+          ]
+        },
+        faqs: [
+          { q: '¿Cuáles son las fechas y precios de salida para el Apto 215 en Praça José de Alencar 05?', a: 'La 1ª Subasta es el 15/12/2026 a las 12:20h por R$ 688.747,05. La 2ª Subasta es el 17/12/2026 a las 12:20h a partir de R$ 344.373,60 (~R$ 4.782,97/m²).' },
+          { q: '¿Cuáles son los datos registrales y fiscales del apartamento?', a: 'Cuenta con 72 m² en Praça José de Alencar nº 05, Apto 215, matriculado bajo el nº 3805 en el 9º Registro con inscripción municipal nº 0683.143-2.' },
+          { q: '¿Qué características presenta el edificio y la unidad?', a: 'Apartamento frontal residencial de 72 m² en edificio comercial y residencial con tiendas en planta baja.' },
+          { q: '¿Cuál es el contexto de mercado en Flamengo?', a: 'Apartamentos en Flamengo cotizan entre R$ 9.000 y R$ 11.500/m², frente a ~R$ 4.782,97/m² en 2ª subasta.' },
+          { q: '¿Se puede abonar a plazos judicialmente?', a: 'Sí, conforme al Art. 895 del CPC: 25% de entrada y saldo en hasta 30 cuotas mensuales ajustadas con garantía hipotecaria.' },
+          { q: '¿Qué ocurre con los impuestos atrasados?', a: 'En virtud del Art. 130 del CTN, las deudas fiscales anteriores se subrogan en el precio rematado.' },
+          { q: '¿Por qué contratar a Soares Martins Advogados?', a: 'Efectuamos el análisis técnico de la Matrícula nº 3805, auditamos el proceso en el TJRJ y gestionamos la entrega judicial de llaves.' }
+        ]
+      },
+      en: {
+        title: 'Judicial Auction of Apartment in Flamengo — Praça José de Alencar #05 — Apt 215',
+        subtitle: 'Praça José de Alencar, #05, Apt 215 — Flamengo, Rio de Janeiro - RJ | 72 sqm (775 sq ft) • Front-Facing • Mixed Commercial & Residential Building with Ground-Floor Shops • 9th Land Registry Title #3805 • IPTU 0683.143-2 • Official Appraisal: R$ 688,747.05 • 1st Auction: 12/15/2026 at 12:20 PM at R$ 688,747.05 • 2nd Auction: 12/17/2026 at 12:20 PM starting at 50% for R$ 344,373.60 (~R$ 4,782.97/sqm)',
+        address: 'Praça José de Alencar, #05, Apt 215 — Flamengo, Rio de Janeiro - RJ',
+        p1Date: '12/15/2026 at 12:20 PM',
+        p2Date: '12/17/2026 at 12:20 PM',
+        process: 'Judicial Execution / TJRJ',
+        court: 'Court of Justice of the State of Rio de Janeiro / Capital District',
+        iptu: '0683.143-2',
+        rgi: '9th Land Registry Office of Rio de Janeiro (Title #3805)',
+        val: 'R$ 688,747.05',
+        p2Val: 'R$ 344,373.60 (2nd Auction starting bid - 50%)',
+        description: 'Front-facing 72 square meter (72 sqm / 775 sq ft) residential apartment, Unit 215 at Praça José de Alencar #05, in Flamengo, Rio de Janeiro South Zone. Duly recorded before the 9th Real Estate Registry Office under Title #3805 and municipal tax IPTU #0683.143-2. Mixed-use commercial and residential building featuring ground-floor retail stores. Official court appraisal assigned at R$ 688,747.05. 1st Auction on Dec 15, 2026 at 12:20 PM for R$ 688,747.05. 2nd Auction on Dec 17, 2026 at 12:20 PM starting at 50% for R$ 344,373.60 (~R$ 4,782.97/sqm).',
+        checklist: defaultChecklist.en,
+        modal: {
+          title: 'Structured Notice Summary — Praça José de Alencar #05, Apt 215 (Flamengo)',
+          sections: [
+            { title: '1. Title and Cadastral Details', text: 'Praça José de Alencar #05, Apt 215, Flamengo, Rio de Janeiro - RJ. 9th Land Registry Title #3805 and IPTU #0683.143-2.' },
+            { title: '2. Floor Area & Orientation', text: '72 sqm front-facing residential apartment.' },
+            { title: '3. Building Profile', text: 'Commercial and residential building with street-level stores on the ground floor.' },
+            { title: '4. Auction Dates and Starting Bids', text: '1st Auction: 12/15/2026 at 12:20 PM at R$ 688,747.05. 2nd Auction: 12/17/2026 at 12:20 PM starting at R$ 344,373.60 (50% reserve).' },
+            { title: '5. Court Financing Terms (CPC Art. 895)', text: 'Judicial installment proposal available: 25% down payment and balance in up to 30 monthly installments with judicial mortgage.' },
+            { title: '6. Tax Subrogation & Clear Title (CTN Art. 130)', text: 'Pre-existing property taxes subrogate into the auction proceeds under CTN Art. 130.' }
+          ]
+        },
+        faqs: [
+          { q: 'What are the auction dates and reserve prices for Apt 215 at Praça José de Alencar #05?', a: 'The 1st Auction is on 12/15/2026 at 12:20 PM at R$ 688,747.05. The 2nd Auction is on 12/17/2026 at 12:20 PM starting at 50% for R$ 344,373.60 (~R$ 4,782.97/sqm).' },
+          { q: 'What are the legal title and tax details for this property?', a: '72 sqm unit, Apt 215 at Praça José de Alencar #05, Flamengo. Recorded at the 9th Land Registry under Title #3805 with IPTU #0683.143-2.' },
+          { q: 'What are the building and apartment characteristics?', a: 'Front-facing residential apartment in a commercial and residential building with ground-floor storefronts.' },
+          { q: 'What is the market context for this apartment in Flamengo?', a: 'Comparable units in Flamengo trade between R$ 9,000 and R$ 11,500/sqm, compared to ~R$ 4,782.97/sqm at the 2nd Auction reserve.' },
+          { q: 'Can this apartment be purchased through court installment plans?', a: 'Yes. Under CPC Article 895, investors can propose a 25% down payment with the balance paid over up to 30 monthly installments secured by mortgage.' },
+          { q: 'How are past municipal taxes handled?', a: 'Under CTN Article 130, property taxes (IPTU 0683.143-2) subrogate into the auction proceeds, delivering clear title to the purchaser.' },
+          { q: 'Why hire Soares Martins Advogados for this transaction?', a: 'We conduct full title examination on Title #3805, audit court dockets at TJRJ, guide auction bidding, and secure judicial possession.' }
+        ]
+      }
+    },
+    'copacabana-figueiredo-magalhaes-286-sala-612': {
+      pt: {
+        title: 'Leilão Judicial em Copacabana — Rua Figueiredo Magalhães nº 286 — Sala 612',
+        subtitle: 'Rua Figueiredo Magalhães, nº 286 - Sala 612 — Copacabana, Rio de Janeiro - RJ | 24 m² • Sala Vazia há Cerca de Cinco Anos • 5º Ofício RGI Matrícula 64.195 • Inscrição Imobiliária 0.906.106-0 • Avaliação Oficial: R$ 120.240,00 • 1º Leilão: 04/12/2026 às 11:30h por R$ 120.240,00 • 2º Leilão: 14/12/2026 às 11:30h com Lance Inicial de 50% por R$ 60.120,00 (R$ 2.505,00/m² em Copacabana)',
+        address: 'Rua Figueiredo Magalhães, nº 286 - Sala 612 — Copacabana, Rio de Janeiro - RJ',
+        p1Date: '04/12/2026 às 11:30h',
+        p2Date: '14/12/2026 às 11:30h',
+        process: 'Execução Judicial / TJRJ',
+        court: 'Tribunal de Justiça do Estado do Rio de Janeiro / Comarca da Capital',
+        iptu: '0.906.106-0',
+        rgi: '5º Ofício de Registro de Imóveis do Rio de Janeiro (Matrícula nº 64.195)',
+        val: 'R$ 120.240,00',
+        p2Val: 'R$ 60.120,00 (Lance inicial 2ª Praça - 50%)',
+        description: 'Imóvel de 24 m² correspondente à Sala 612 situada na Rua Figueiredo Magalhães nº 286, em Copacabana, Zona Sul do Rio de Janeiro - RJ. Devidamente registrado, dimensionado e caracterizado no Cartório do 5º Ofício de Registro de Imóveis do Rio de Janeiro sob a Matrícula nº 64.195 e inscrição imobiliária municipal nº 0.906.106-0. Segundo consta dos autos, a sala encontra-se vazia há cerca de cinco anos. Foi atribuído ao bem o valor judicial de R$ 120.240,00. O 1º Leilão será realizado em 04/12/2026 às 11:30h pelo valor inicial de R$ 120.240,00 e a segunda praça terá como início 50% do valor da avaliação em 14/12/2026 às 11:30h pelo valor inicial de R$ 60.120,00 (R$ 2.505,00/m²).',
+        checklist: defaultChecklist.pt,
+        modal: {
+          title: 'Resumo Estruturado do Edital — Rua Figueiredo Magalhães nº 286, Sala 612 (Copacabana)',
+          sections: [
+            { title: '1. Identificação Registral e Cadastral', text: 'Sala 612 situada na Rua Figueiredo Magalhães nº 286, Copacabana, Rio de Janeiro - RJ. Registrada no 5º Ofício do Registro de Imóveis da Capital sob Matrícula nº 64.195 e inscrição imobiliária IPTU nº 0.906.106-0.' },
+            { title: '2. Dimensão e Ocupação', text: 'Área de 24 m². De acordo com o edital, a sala está vazia há cerca de cinco anos.' },
+            { title: '3. Localização Estratégica', text: 'Eixo central de Copacabana na Rua Figueiredo Magalhães, próximo à Estação de Metrô Siqueira Campos.' },
+            { title: '4. Calendário das Praças e Lances Mínimos', text: '1º Leilão: 04/12/2026 às 11:30h com valor inicial de R$ 120.240,00 (100% da avaliação). 2º Leilão: 14/12/2026 às 11:30h com início a 50% do valor da avaliação por R$ 60.120,00.' },
+            { title: '5. Parcelamento Judicial (Art. 895 do CPC)', text: 'Possibilidade legal de arrematação parcelada mediante proposta escrita: sinal mínimo de 25% (R$ 15.030,00 na 2ª praça) e saldo em até 30 parcelas mensais corrigidas com hipoteca judicial na Matrícula nº 64.195.' },
+            { title: '6. Sub-rogação Fiscal (Art. 130 do CTN)', text: 'Débitos tributários municipais e de IPTU pretéritos sub-rogam-se sobre o preço obtido na arrematação judicial, resguardando o arrematante.' }
+          ]
+        },
+        faqs: [
+          { q: 'Quais são as datas das praças e os valores para a Sala 612 na Rua Figueiredo Magalhães 286?', a: 'O 1º Leilão ocorre em 04/12/2026 às 11:30h pelo valor inicial de R$ 120.240,00. O 2º Leilão ocorre em 14/12/2026 às 11:30h com início a 50% do valor da avaliação por R$ 60.120,00 (R$ 2.505,00/m²).' },
+          { q: 'Quais os dados registrais e fiscais do imóvel em Copacabana?', a: 'Sala 612 com 24 m², situada na Rua Figueiredo Magalhães nº 286, Copacabana/RJ, matriculada sob o nº 64.195 no 5º Ofício de Registro de Imóveis (5º RGI) e cadastrada na Prefeitura sob a inscrição imobiliária nº 0.906.106-0.' },
+          { q: 'Qual é a situação atual de ocupação da Sala 612?', a: 'Conforme informação constante do edital, a sala está vazia há cerca de cinco anos.' },
+          { q: 'Qual o contexto de mercado e cuidados condominiais para este imóvel?', a: 'Unidades na Rua Figueiredo Magalhães cotam entre R$ 5.000 e R$ 7.500/m², frente a R$ 2.505,00/m² na 2ª praça. Por estar vazia há cerca de cinco anos, é indispensável auditar previamente eventuais débitos condominiais junto ao processo e ao condomínio.' },
+          { q: 'É permitido parcelar a arrematação judicial deste imóvel?', a: 'Sim. Conforme o Art. 895 do CPC e observadas as regras do edital, o interessado pode apresentar proposta escrita antes do leilão com entrada mínima de 25% e saldo em até 30 parcelas mensais corrigidas.' },
+          { q: 'Como ficam os débitos de IPTU anteriores à arrematação?', a: 'Nos termos do Art. 130, parágrafo único, do CTN, os créditos tributários relativos a impostos sobre o imóvel (inscrição 0.906.106-0) sub-rogam-se sobre o respectivo preço depositado em juízo.' },
+          { q: 'Como a Soares Martins Advogados atua nesta arrematação?', a: 'Realizamos auditoria integral da Matrícula nº 64.195 no 5º RGI, levantamento fiscal da inscrição 0.906.106-0 e de eventual passivo condominial, análise processual no TJRJ, orientação de lances e condução pós-leilão até a imissão na posse.' }
+        ]
+      },
+      es: {
+        title: 'Subasta Judicial en Copacabana — Rua Figueiredo Magalhães nº 286 — Sala 612',
+        subtitle: 'Rua Figueiredo Magalhães, nº 286 - Sala 612 — Copacabana, Río de Janeiro - RJ | 24 m² • Desocupada hace ~5 años • 5º Registro Matrícula 64.195 • IPTU 0.906.106-0 • Tasación Oficial: R$ 120.240,00 • 1ª Subasta: 04/12/2026 a las 11:30h por R$ 120.240,00 • 2ª Subasta: 14/12/2026 a las 11:30h al 50% por R$ 60.120,00 (R$ 2.505,00/m²)',
+        address: 'Rua Figueiredo Magalhães, nº 286 - Sala 612 — Copacabana, Río de Janeiro - RJ',
+        p1Date: '04/12/2026 a las 11:30h',
+        p2Date: '14/12/2026 a las 11:30h',
+        process: 'Ejecución Judicial / TJRJ',
+        court: 'Tribunal de Justicia del Estado de Río de Janeiro / Comarca de la Capital',
+        iptu: '0.906.106-0',
+        rgi: '5º Registro de la Propiedad Inmueble de Río de Janeiro (Matrícula nº 64.195)',
+        val: 'R$ 120.240,00',
+        p2Val: 'R$ 60.120,00 (Puja inicial 2ª Subasta - 50%)',
+        description: 'Inmueble de 24 m² correspondiente a la Sala 612 en Rua Figueiredo Magalhães nº 286, Copacabana, Río de Janeiro/RJ. Inscrito en el 5º RGI bajo Matrícula nº 64.195 e inscripción municipal nº 0.906.106-0. La unidad se encuentra vacía desde hace unos cinco años. Tasación judicial oficial de R$ 120.240,00. 1ª Subasta el 04/12/2026 a las 11:30h por R$ 120.240,00 y 2ª Subasta el 14/12/2026 a las 11:30h al 50% por R$ 60.120,00 (R$ 2.505,00/m²).',
+        checklist: defaultChecklist.es,
+        modal: {
+          title: 'Resumen Estructurado del Edicto — Rua Figueiredo Magalhães nº 286, Sala 612 (Copacabana)',
+          sections: [
+            { title: '1. Identificación Registral', text: 'Rua Figueiredo Magalhães nº 286, Sala 612, Copacabana, Río de Janeiro - RJ. Matrícula nº 64.195 del 5º Registro e inscripción municipal 0.906.106-0.' },
+            { title: '2. Superficie y Estado', text: '24 m²; unidad vacía desde hace aproximadamente cinco años.' },
+            { title: '3. Ubicación', text: 'Rua Figueiredo Magalhães, junto a la estación de metro Siqueira Campos en Copacabana.' },
+            { title: '4. Fechas y Precios de Salida', text: '1ª Subasta: 04/12/2026 a las 11:30h por R$ 120.240,00. 2ª Subasta: 14/12/2026 a las 11:30h desde R$ 60.120,00 (50% de la tasación).' },
+            { title: '5. Pago Fraccionado (Art. 895 CPC)', text: 'Posibilidad de pago aplazado judicial: 25% de anticipo y saldo en hasta 30 cuotas con hipoteca judicial.' },
+            { title: '6. Subrogación Fiscal (Art. 130 CTN)', text: 'Las deudas tributarias de IPTU anteriores se cancelan con el precio de remate.' }
+          ]
+        },
+        faqs: [
+          { q: '¿Cuáles son las fechas y precios de salida para la Sala 612 en Rua Figueiredo Magalhães 286?', a: 'La 1ª Subasta es el 04/12/2026 a las 11:30h por R$ 120.240,00. La 2ª Subasta es el 14/12/2026 a las 11:30h a partir de R$ 60.120,00 (R$ 2.505,00/m²).' },
+          { q: '¿Cuáles son los datos registrales y fiscales del inmueble?', a: 'Cuenta con 24 m² en Rua Figueiredo Magalhães nº 286, Sala 612, matriculado bajo el nº 64.195 en el 5º Registro con inscripción municipal nº 0.906.106-0.' },
+          { q: '¿Cuál es el estado de ocupación de la unidad?', a: 'El inmueble se encuentra vacío desde hace cerca de cinco años.' },
+          { q: '¿Cuál es el contexto de mercado en Copacabana?', a: 'Unidades equivalentes en Copacabana cotizan entre R$ 5.000 y R$ 7.500/m², frente a R$ 2.505,00/m² en 2ª subasta.' },
+          { q: '¿Se puede abonar a plazos judicialmente?', a: 'Sí, conforme al Art. 895 del CPC: 25% de entrada y saldo en hasta 30 cuotas mensuales ajustadas con garantía hipotecaria.' },
+          { q: '¿Qué ocurre con los impuestos atrasados?', a: 'En virtud del Art. 130 del CTN, las deudas fiscales anteriores se subrogan en el precio rematado.' },
+          { q: '¿Por qué contratar a Soares Martins Advogados?', a: 'Efectuamos el análisis técnico de la Matrícula nº 64.195, auditamos el proceso en el TJRJ y gestionamos la entrega judicial de llaves.' }
+        ]
+      },
+      en: {
+        title: 'Judicial Auction in Copacabana — Rua Figueiredo Magalhães #286 — Room 612',
+        subtitle: 'Rua Figueiredo Magalhães, #286 - Room 612 — Copacabana, Rio de Janeiro - RJ | 24 sqm (258 sq ft) • Vacant for ~5 Years • 5th Land Registry Title #64.195 • IPTU 0.906.106-0 • Official Appraisal: R$ 120,240.00 • 1st Auction: 12/04/2026 at 11:30 AM at R$ 120,240.00 • 2nd Auction: 12/14/2026 at 11:30 AM starting at 50% for R$ 60,120.00 (R$ 2,505.00/sqm)',
+        address: 'Rua Figueiredo Magalhães, #286 - Room 612 — Copacabana, Rio de Janeiro - RJ',
+        p1Date: '12/04/2026 at 11:30 AM',
+        p2Date: '12/14/2026 at 11:30 AM',
+        process: 'Judicial Execution / TJRJ',
+        court: 'Court of Justice of the State of Rio de Janeiro / Capital District',
+        iptu: '0.906.106-0',
+        rgi: '5th Land Registry Office of Rio de Janeiro (Title #64.195)',
+        val: 'R$ 120,240.00',
+        p2Val: 'R$ 60,120.00 (2nd Auction starting bid - 50%)',
+        description: '24 square meter (24 sqm / 258 sq ft) unit corresponding to Room 612 at Rua Figueiredo Magalhães #286, in Copacabana, Rio de Janeiro South Zone. Duly recorded before the 5th Real Estate Registry Office under Title #64.195 and municipal tax IPTU #0.906.106-0. The unit has been vacant for approximately five years. Official court appraisal assigned at R$ 120,240.00. 1st Auction on Dec 04, 2026 at 11:30 AM for R$ 120,240.00. 2nd Auction on Dec 14, 2026 at 11:30 AM starting at 50% for R$ 60,120.00 (R$ 2,505.00/sqm).',
+        checklist: defaultChecklist.en,
+        modal: {
+          title: 'Structured Notice Summary — Rua Figueiredo Magalhães #286, Room 612 (Copacabana)',
+          sections: [
+            { title: '1. Title and Cadastral Details', text: 'Rua Figueiredo Magalhães #286, Room 612, Copacabana, Rio de Janeiro - RJ. 5th Land Registry Title #64.195 and IPTU #0.906.106-0.' },
+            { title: '2. Floor Area & Occupancy', text: '24 sqm unit; vacant for approximately five years according to court records.' },
+            { title: '3. Location', text: 'Central Copacabana corridor on Rua Figueiredo Magalhães near Siqueira Campos Subway Station.' },
+            { title: '4. Auction Dates and Starting Bids', text: '1st Auction: 12/04/2026 at 11:30 AM at R$ 120,240.00. 2nd Auction: 12/14/2026 at 11:30 AM starting at R$ 60,120.00 (50% reserve).' },
+            { title: '5. Court Financing Terms (CPC Art. 895)', text: 'Judicial installment proposal available: 25% down payment and balance in up to 30 monthly installments with judicial mortgage.' },
+            { title: '6. Tax Subrogation & Clear Title (CTN Art. 130)', text: 'Pre-existing property taxes subrogate into the auction proceeds under CTN Art. 130.' }
+          ]
+        },
+        faqs: [
+          { q: 'What are the auction dates and reserve prices for Room 612 at Rua Figueiredo Magalhães #286?', a: 'The 1st Auction is on 12/04/2026 at 11:30 AM at R$ 120,240.00. The 2nd Auction is on 12/14/2026 at 11:30 AM starting at 50% for R$ 60,120.00 (R$ 2,505.00/sqm).' },
+          { q: 'What are the legal title and tax details for this property?', a: '24 sqm unit, Room 612 at Rua Figueiredo Magalhães #286, Copacabana. Recorded at the 5th Land Registry under Title #64.195 with IPTU #0.906.106-0.' },
+          { q: 'What is the occupancy status of Room 612?', a: 'According to court records, the unit has been vacant for approximately five years.' },
+          { q: 'What is the market context for this unit in Copacabana?', a: 'Comparable units along Rua Figueiredo Magalhães trade between R$ 5,000 and R$ 7,500/sqm, compared to R$ 2,505.00/sqm at the 2nd Auction reserve.' },
+          { q: 'Can this unit be purchased through court installment plans?', a: 'Yes. Under CPC Article 895, investors can propose a 25% down payment with the balance paid over up to 30 monthly installments secured by mortgage.' },
+          { q: 'How are past municipal taxes handled?', a: 'Under CTN Article 130, property taxes (IPTU 0.906.106-0) subrogate into the auction proceeds, delivering clear title to the purchaser.' },
+          { q: 'Why hire Soares Martins Advogados for this transaction?', a: 'We conduct full title examination on Title #64.195, audit court dockets at TJRJ, review potential condo fee balances, guide auction bidding, and secure judicial possession.' }
+        ]
+      }
     }
   };
 
