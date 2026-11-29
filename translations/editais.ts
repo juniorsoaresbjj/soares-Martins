@@ -9580,6 +9580,113 @@ export const editaisData: Record<string, Record<Language, EditalData>> = {
           { q: 'Why hire Soares Martins Advogados for this transaction?', a: 'We conduct full title examination on Title #64.195, audit court dockets at TJRJ, review potential condo fee balances, guide auction bidding, and secure judicial possession.' }
         ]
       }
+    },
+    'tijuca-sao-miguel-335-bloco-2-apto-205': {
+      pt: {
+        title: 'Leilão Judicial de Apartamento na Tijuca — Rua São Miguel nº 335 — Bloco 2, Apto 205',
+        subtitle: 'Rua São Miguel, nº 335 - Apartamento 205, Bloco 2 — Tijuca, Rio de Janeiro - RJ | 65 m² • Posição Frente • 1 Vaga de Garagem • Ano 1981 • Condomínio Village São Miguel (Portaria 24h, Piscina, Academia, Playground, Salão de Festas) • 11º Ofício RGI Matrícula 37.466 • IPTU 1.505.692-2 • Avaliação: R$ 250.000,00 • 1º Leilão: 15/12/2026 às 17:00h por R$ 250.000,00 • 2º Leilão: 17/12/2026 às 17:00h com Lance Inicial de 50% por R$ 125.000,00 (~R$ 1.923,08/m² na Tijuca)',
+        address: 'Rua São Miguel, nº 335 - Apartamento 205, Bloco 2 — Tijuca, Rio de Janeiro - RJ',
+        p1Date: '15/12/2026 às 17:00h',
+        p2Date: '17/12/2026 às 17:00h',
+        process: 'Execução Judicial / TJRJ',
+        court: 'Tribunal de Justiça do Estado do Rio de Janeiro / Comarca da Capital',
+        iptu: '1.505.692-2',
+        rgi: '11º Ofício de Registro de Imóveis do Rio de Janeiro (Matrícula nº 37.466)',
+        val: 'R$ 250.000,00',
+        p2Val: 'R$ 125.000,00 (Lance inicial 2ª Praça - 50%)',
+        description: 'Apartamento residencial de 65 m², posição frente, com direito a 1 vaga de garagem, correspondente à unidade 205 do Bloco 2 do Condomínio Village São Miguel (construído em 1981), situado na Rua São Miguel nº 335, na Tijuca, Zona Norte do Rio de Janeiro - RJ. Devidamente registrado, dimensionado e caracterizado no Cartório do 11º Ofício de Registro de Imóveis do Rio de Janeiro sob a Matrícula nº 37.466 e inscrição imobiliária municipal nº 1.505.692-2. O Condomínio Village São Miguel dispõe de portaria 24h, elevador, academia, piscina, playground e salão de festas. Foi atribuído ao bem o valor judicial de R$ 250.000,00. O 1º Leilão será realizado em 15/12/2026 às 17:00h pelo valor inicial de R$ 250.000,00 e a segunda praça terá como início 50% do valor da avaliação em 17/12/2026 às 17:00h pelo valor inicial de R$ 125.000,00 (~R$ 1.923,08/m²).',
+        checklist: defaultChecklist.pt,
+        modal: {
+          title: 'Resumo Estruturado do Edital — Rua São Miguel nº 335, Bloco 2, Apto 205 (Tijuca)',
+          sections: [
+            { title: '1. Identificação Registral e Cadastral', text: 'Apartamento 205 do Bloco 2 situado na Rua São Miguel nº 335, Tijuca, Rio de Janeiro - RJ. Registrado no 11º Ofício do Registro de Imóveis da Capital sob Matrícula nº 37.466 e inscrição imobiliária IPTU nº 1.505.692-2.' },
+            { title: '2. Dimensão, Posição e Vaga', text: 'Área de 65 m², posição frente, 1 vaga de garagem e prédio construído em 1981.' },
+            { title: '3. Condomínio Village São Miguel', text: 'Portaria 24h, elevador, academia, piscina, playground e salão de festas.' },
+            { title: '4. Calendário das Praças e Lances Mínimos', text: '1º Leilão: 15/12/2026 às 17:00h com valor inicial de R$ 250.000,00 (100% da avaliação). 2º Leilão: 17/12/2026 às 17:00h com início a 50% do valor da avaliação por R$ 125.000,00.' },
+            { title: '5. Parcelamento Judicial (Art. 895 do CPC)', text: 'Possibilidade legal de arrematação parcelada mediante proposta escrita: sinal mínimo de 25% (R$ 31.250,00 na 2ª praça) e saldo em até 30 parcelas mensais corrigidas com hipoteca judicial na Matrícula nº 37.466.' },
+            { title: '6. Sub-rogação Fiscal (Art. 130 do CTN)', text: 'Débitos tributários municipais e de IPTU pretéritos sub-rogam-se sobre o preço obtido na arrematação judicial, resguardando o arrematante.' }
+          ]
+        },
+        faqs: [
+          { q: 'Quais são as datas das praças e os valores para o Apto 205, Bloco 2 na Rua São Miguel 335?', a: 'O 1º Leilão ocorre em 15/12/2026 às 17:00h pelo valor inicial de R$ 250.000,00. O 2º Leilão ocorre em 17/12/2026 às 17:00h com início a 50% do valor da avaliação por R$ 125.000,00 (~R$ 1.923,08/m²).' },
+          { q: 'Quais os dados registrais e fiscais do imóvel na Tijuca?', a: 'Apartamento 205 do Bloco 2 com 65 m², situado na Rua São Miguel nº 335, Tijuca/RJ, matriculado sob o nº 37.466 no 11º Ofício de Registro de Imóveis (11º RGI) e cadastrado na Prefeitura sob a inscrição imobiliária nº 1.505.692-2.' },
+          { q: 'Quais são as características e a infraestrutura do Condomínio Village São Miguel?', a: 'Unidade de posição frente com 1 vaga de garagem em prédio de 1981. O Condomínio Village São Miguel oferece portaria 24h, elevador, academia, piscina, playground e salão de festas.' },
+          { q: 'Qual o contexto de mercado para este imóvel na Tijuca?', a: 'Apartamentos de 65 m² com vaga e lazer completo na Tijuca costumam ser avaliados entre R$ 4.500 e R$ 6.500/m², frente a ~R$ 1.923,08/m² na 2ª praça, proporcionando expressiva margem mediante auditoria jurídica prévia.' },
+          { q: 'É permitido parcelar a arrematação judicial deste apartamento?', a: 'Sim. Conforme o Art. 895 do CPC e observadas as regras do edital, o interessado pode apresentar proposta escrita antes do leilão com entrada mínima de 25% e saldo em até 30 parcelas mensais corrigidas.' },
+          { q: 'Como ficam os débitos de IPTU anteriores à arrematação?', a: 'Nos termos do Art. 130, parágrafo único, do CTN, os créditos tributários relativos a impostos sobre o imóvel (inscrição 1.505.692-2) sub-rogam-se sobre o respectivo preço depositado em juízo.' },
+          { q: 'Como a Soares Martins Advogados atua nesta arrematação?', a: 'Realizamos auditoria integral da Matrícula nº 37.466 no 11º RGI, levantamento fiscal da inscrição 1.505.692-2 e de eventuais cotas condominiais do Condomínio Village São Miguel, análise processual no TJRJ, orientação de lances e condução até a imissão na posse.' }
+        ]
+      },
+      es: {
+        title: 'Subasta Judicial de Apartamento en Tijuca — Rua São Miguel nº 335 — Bloque 2, Apto 205',
+        subtitle: 'Rua São Miguel, nº 335 - Apartamento 205, Bloco 2 — Tijuca, Río de Janeiro - RJ | 65 m² • Frente • 1 Plaza de Garaje • Año 1981 • Condominio Village São Miguel (Portería 24h, Piscina, Gimnasio, Parque, Salón) • 11º Registro Matrícula 37.466 • IPTU 1.505.692-2 • Tasación: R$ 250.000,00 • 1ª Subasta: 15/12/2026 a las 17:00h por R$ 250.000,00 • 2ª Subasta: 17/12/2026 a las 17:00h al 50% por R$ 125.000,00 (~R$ 1.923,08/m²)',
+        address: 'Rua São Miguel, nº 335 - Apartamento 205, Bloco 2 — Tijuca, Río de Janeiro - RJ',
+        p1Date: '15/12/2026 a las 17:00h',
+        p2Date: '17/12/2026 a las 17:00h',
+        process: 'Ejecución Judicial / TJRJ',
+        court: 'Tribunal de Justicia del Estado de Río de Janeiro / Comarca de la Capital',
+        iptu: '1.505.692-2',
+        rgi: '11º Registro de la Propiedad Inmueble de Río de Janeiro (Matrícula nº 37.466)',
+        val: 'R$ 250.000,00',
+        p2Val: 'R$ 125.000,00 (Puja inicial 2ª Subasta - 50%)',
+        description: 'Apartamento residencial de 65 m², orientación frontal, con 1 plaza de garaje, unidad 205 del Bloque 2 del Condominio Village São Miguel (construido en 1981), situado en Rua São Miguel nº 335, Tijuca, Río de Janeiro/RJ. Inscrito en el 11º RGI bajo Matrícula nº 37.466 e inscripción municipal nº 1.505.692-2. Cuenta con portería 24h, ascensor, gimnasio, piscina, zona infantil y salón de fiestas. Tasación judicial oficial de R$ 250.000,00. 1ª Subasta el 15/12/2026 a las 17:00h por R$ 250.000,00 y 2ª Subasta el 17/12/2026 a las 17:00h al 50% por R$ 125.000,00 (~R$ 1.923,08/m²).',
+        checklist: defaultChecklist.es,
+        modal: {
+          title: 'Resumen Estructurado del Edicto — Rua São Miguel nº 335, Bloque 2, Apto 205 (Tijuca)',
+          sections: [
+            { title: '1. Identificación Registral', text: 'Rua São Miguel nº 335, Apto 205, Bloco 2, Tijuca, Río de Janeiro - RJ. Matrícula nº 37.466 del 11º Registro e inscripción municipal 1.505.692-2.' },
+            { title: '2. Superficie, Orientación y Garaje', text: '65 m² de frente con 1 plaza de garaje, edificio construido en 1981.' },
+            { title: '3. Infraestructura del Condominio', text: 'Condominio Village São Miguel con portería 24h, ascensor, gimnasio, piscina, parque infantil y salón de fiestas.' },
+            { title: '4. Fechas y Precios de Salida', text: '1ª Subasta: 15/12/2026 a las 17:00h por R$ 250.000,00. 2ª Subasta: 17/12/2026 a las 17:00h desde R$ 125.000,00 (50% de la tasación).' },
+            { title: '5. Pago Fraccionado (Art. 895 CPC)', text: 'Posibilidad de pago aplazado judicial: 25% de anticipo y saldo en hasta 30 cuotas con hipoteca judicial.' },
+            { title: '6. Subrogación Fiscal (Art. 130 CTN)', text: 'Las deudas tributarias de IPTU anteriores se cancelan con el precio de remate.' }
+          ]
+        },
+        faqs: [
+          { q: '¿Cuáles son las fechas y precios de salida para Rua São Miguel 335, Bloque 2, Apto 205?', a: 'La 1ª Subasta es el 15/12/2026 a las 17:00h por R$ 250.000,00. La 2ª Subasta es el 17/12/2026 a las 17:00h a partir de R$ 125.000,00 (~R$ 1.923,08/m²).' },
+          { q: '¿Cuáles son los datos registrales y fiscales del apartamento?', a: 'Cuenta con 65 m² en Rua São Miguel nº 335, Bloco 2, Apto 205, matriculado bajo el nº 37.466 en el 11º Registro con inscripción municipal nº 1.505.692-2.' },
+          { q: '¿Qué características ofrece el Condominio Village São Miguel?', a: 'Unidad frontal con 1 plaza de garaje en edificio de 1981, equipado con portería 24h, ascensor, gimnasio, piscina, parque infantil y salón de fiestas.' },
+          { q: '¿Cuál es el contexto de mercado en Tijuca?', a: 'Unidades equivalentes en Tijuca cotizan entre R$ 4.500 y R$ 6.500/m², frente a ~R$ 1.923,08/m² en 2ª subasta.' },
+          { q: '¿Se puede abonar a plazos judicialmente?', a: 'Sí, conforme al Art. 895 del CPC: 25% de entrada y saldo en hasta 30 cuotas mensuales ajustadas con garantía hipotecaria.' },
+          { q: '¿Qué ocurre con los impuestos atrasados?', a: 'En virtud del Art. 130 del CTN, las deudas fiscales anteriores se subrogan en el precio rematado.' },
+          { q: '¿Por qué contratar a Soares Martins Advogados?', a: 'Efectuamos el análisis técnico de la Matrícula nº 37.466, auditamos el proceso en el TJRJ y gestionamos la entrega judicial de llaves.' }
+        ]
+      },
+      en: {
+        title: 'Judicial Auction of Apartment in Tijuca — Rua São Miguel #335 — Block 2, Apt 205',
+        subtitle: 'Rua São Miguel, #335 - Apartment 205, Block 2 — Tijuca, Rio de Janeiro - RJ | 65 sqm (700 sq ft) • Front-Facing • 1 Parking Space • Built 1981 • Condomínio Village São Miguel (24h Concierge, Pool, Gym, Playground, Party Room) • 11th Land Registry Title #37.466 • IPTU 1.505.692-2 • Appraisal: R$ 250,000.00 • 1st Auction: 12/15/2026 at 5:00 PM at R$ 250,000.00 • 2nd Auction: 12/17/2026 at 5:00 PM starting at 50% for R$ 125,000.00 (~R$ 1,923.08/sqm)',
+        address: 'Rua São Miguel, #335 - Apartment 205, Block 2 — Tijuca, Rio de Janeiro - RJ',
+        p1Date: '12/15/2026 at 5:00 PM',
+        p2Date: '12/17/2026 at 5:00 PM',
+        process: 'Judicial Execution / TJRJ',
+        court: 'Court of Justice of the State of Rio de Janeiro / Capital District',
+        iptu: '1.505.692-2',
+        rgi: '11th Land Registry Office of Rio de Janeiro (Title #37.466)',
+        val: 'R$ 250,000.00',
+        p2Val: 'R$ 125,000.00 (2nd Auction starting bid - 50%)',
+        description: 'Front-facing 65 square meter (65 sqm / 700 sq ft) residential apartment with 1 parking space, Unit 205 in Block 2 of Condomínio Village São Miguel (built in 1981) at Rua São Miguel #335, in Tijuca, Rio de Janeiro. Duly recorded before the 11th Real Estate Registry Office under Title #37.466 and municipal tax IPTU #1.505.692-2. Full condominium amenities include 24-hour concierge, elevator, fitness center, swimming pool, playground, and party hall. Official court appraisal assigned at R$ 250,000.00. 1st Auction on Dec 15, 2026 at 5:00 PM for R$ 250,000.00. 2nd Auction on Dec 17, 2026 at 5:00 PM starting at 50% for R$ 125,000.00 (~R$ 1,923.08/sqm).',
+        checklist: defaultChecklist.en,
+        modal: {
+          title: 'Structured Notice Summary — Rua São Miguel #335, Block 2, Apt 205 (Tijuca)',
+          sections: [
+            { title: '1. Title and Cadastral Details', text: 'Rua São Miguel #335, Apt 205, Block 2, Tijuca, Rio de Janeiro - RJ. 11th Land Registry Title #37.466 and IPTU #1.505.692-2.' },
+            { title: '2. Floor Area, Orientation & Parking', text: '65 sqm front-facing unit with 1 parking space in a 1981 building.' },
+            { title: '3. Condomínio Village São Miguel Amenities', text: '24-hour concierge, elevator, gym, pool, playground, and party hall.' },
+            { title: '4. Auction Dates and Starting Bids', text: '1st Auction: 12/15/2026 at 5:00 PM at R$ 250,000.00. 2nd Auction: 12/17/2026 at 5:00 PM starting at R$ 125,000.00 (50% reserve).' },
+            { title: '5. Court Financing Terms (CPC Art. 895)', text: 'Judicial installment proposal available: 25% down payment and balance in up to 30 monthly installments with judicial mortgage.' },
+            { title: '6. Tax Subrogation & Clear Title (CTN Art. 130)', text: 'Pre-existing property taxes subrogate into the auction proceeds under CTN Art. 130.' }
+          ]
+        },
+        faqs: [
+          { q: 'What are the auction dates and reserve prices for Rua São Miguel #335, Block 2, Apt 205?', a: 'The 1st Auction is on 12/15/2026 at 5:00 PM at R$ 250,000.00. The 2nd Auction is on 12/17/2026 at 5:00 PM starting at 50% for R$ 125,000.00 (~R$ 1,923.08/sqm).' },
+          { q: 'What are the legal title and tax details for this property?', a: '65 sqm unit, Apt 205 Block 2 at Rua São Miguel #335, Tijuca. Recorded at the 11th Land Registry under Title #37.466 with IPTU #1.505.692-2.' },
+          { q: 'What amenities does Condomínio Village São Miguel offer?', a: 'Built in 1981 with 24h concierge, elevator, gym, pool, playground, party room, and 1 parking space for the front-facing unit.' },
+          { q: 'What is the market context for this apartment in Tijuca?', a: 'Comparable units with parking and leisure amenities in Tijuca trade between R$ 4,500 and R$ 6,500/sqm, compared to ~R$ 1,923.08/sqm at the 2nd Auction reserve.' },
+          { q: 'Can this apartment be purchased through court installment plans?', a: 'Yes. Under CPC Article 895, investors can propose a 25% down payment with the balance paid over up to 30 monthly installments secured by mortgage.' },
+          { q: 'How are past municipal taxes handled?', a: 'Under CTN Article 130, property taxes (IPTU 1.505.692-2) subrogate into the auction proceeds, delivering clear title to the purchaser.' },
+          { q: 'Why hire Soares Martins Advogados for this transaction?', a: 'We conduct full title examination on Title #37.466, audit court dockets at TJRJ, guide auction bidding, and secure judicial possession.' }
+        ]
+      }
     }
   };
 

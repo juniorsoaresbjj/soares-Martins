@@ -126,6 +126,7 @@ import HumaitaDesembargadorBurle55AuctionPage from './components/HumaitaDesembar
 import LaranjeirasSenadorCorreia37AuctionPage from './components/LaranjeirasSenadorCorreia37AuctionPage';
 import FlamengoPracaJoseDeAlencar5AuctionPage from './components/FlamengoPracaJoseDeAlencar5AuctionPage';
 import CopacabanaFigueiredoMagalhaes286AuctionPage from './components/CopacabanaFigueiredoMagalhaes286AuctionPage';
+import TijucaSaoMiguel335AuctionPage from './components/TijucaSaoMiguel335AuctionPage';
 import SEO from './components/SEO';
 import ScrollReveal from './components/ScrollReveal';
 
@@ -899,6 +900,11 @@ const AppContent: React.FC = () => {
           <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/sala/rua-figueiredo-magalhaes-286" element={<CopacabanaFigueiredoMagalhaes286AuctionPage />} />
           <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/apartamento/rua-figueiredo-magalhaes-286-sala-612/" element={<CopacabanaFigueiredoMagalhaes286AuctionPage />} />
           <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/apartamento/rua-figueiredo-magalhaes-286-sala-612" element={<CopacabanaFigueiredoMagalhaes286AuctionPage />} />
+
+          <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/tijuca/apartamento/rua-sao-miguel-335-bloco-2-apto-205/" element={<TijucaSaoMiguel335AuctionPage />} />
+          <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/tijuca/apartamento/rua-sao-miguel-335-bloco-2-apto-205" element={<TijucaSaoMiguel335AuctionPage />} />
+          <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/tijuca/apartamento/rua-sao-miguel-335/" element={<TijucaSaoMiguel335AuctionPage />} />
+          <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/tijuca/apartamento/rua-sao-miguel-335" element={<TijucaSaoMiguel335AuctionPage />} />
 
           {/* Alias da rota de assessoria em leilões */}
           <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/" element={<ServiceDetail />} />

@@ -178,6 +178,17 @@ const pageTranslations: Record<string, any> = {
     ctaFooterNote: 'Atendimento presencial em Ipanema/RJ e suporte jurídico virtual para todo o Brasil.',
     auctionItems: [
       {
+        tag: 'Residencial • Tijuca (RJ)',
+        title: 'Leilão Judicial de Apartamento na Tijuca — Rua São Miguel nº 335 — Bloco 2, Apto 205',
+        desc: 'Apartamento residencial de 65 metros quadrados (65 m²), posição frente, com 1 vaga de garagem, correspondente à unidade 205 do Bloco 2 do Condomínio Village São Miguel (ano 1981), na Rua São Miguel nº 335, Tijuca, Zona Norte do Rio de Janeiro/RJ. Condomínio com portaria 24h, elevador, academia, piscina, playground e salão de festas. Registrado no Cartório do 11º Ofício de Registro de Imóveis (11º RGI) sob Matrícula nº 37.466 e inscrição imobiliária municipal nº 1.505.692-2. Avaliação judicial oficial de R$ 250.000,00. 1º Leilão em 15/12/2026 às 17:00h por R$ 250.000,00 e 2º Leilão em 17/12/2026 às 17:00h com início a 50% do valor da avaliação por R$ 125.000,00 (~R$ 1.923,08/m² na Tijuca).',
+        p1Label: '1ª Praça (15/12/2026):',
+        p1Val: 'R$ 250.000,00',
+        p2Label: '2ª Praça (17/12/2026):',
+        p2Val: 'R$ 125.000,00 (50% da avaliação)',
+        link: '/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/tijuca/apartamento/rua-sao-miguel-335-bloco-2-apto-205/',
+        waText: 'Ol%C3%A1,%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20o%20leil%C3%A3o%20do%20apartamento%20205%20Bloco%202%20na%20Rua%20S%C3%A3o%20Miguel%20335%20na%20Tijuca%20-%20RJ.'
+      },
+      {
         tag: 'Residencial • Copacabana (RJ)',
         title: 'Leilão Judicial em Copacabana — Rua Figueiredo Magalhães nº 286 — Sala 612',
         desc: 'Imóvel de 24 metros quadrados (24 m²) correspondente à Sala 612 situada na Rua Figueiredo Magalhães nº 286, em Copacabana, Zona Sul do Rio de Janeiro/RJ. A sala encontra-se vazia há cerca de cinco anos segundo o edital. Devidamente registrado, dimensionado e caracterizado no Cartório do 5º Ofício de Registro de Imóveis (5º RGI) sob Matrícula nº 64.195 e inscrição imobiliária municipal nº 0.906.106-0. Avaliação judicial oficial de R$ 120.240,00. 1º Leilão em 04/12/2026 às 11:30h por R$ 120.240,00 e 2º Leilão em 14/12/2026 às 11:30h com início a 50% do valor da avaliação por R$ 60.120,00 (R$ 2.505,00/m² em Copacabana).',
@@ -1473,6 +1484,17 @@ const pageTranslations: Record<string, any> = {
     ctaFooterNote: 'Atención presencial en Ipanema/RJ y soporte jurídico virtual para todo Brasil.',
     auctionItems: [
       {
+        tag: 'Residencial • Tijuca (RJ)',
+        title: 'Subasta Judicial de Apartamento en Tijuca — Rua São Miguel nº 335 — Bloque 2, Apto 205',
+        desc: 'Apartamento residencial de 65 metros cuadrados (65 m²), orientación frontal, con 1 plaza de garaje, unidad 205 del Bloque 2 en Condominio Village São Miguel (1981), Rua São Miguel nº 335, Tijuca, Río de Janeiro/RJ. Cuenta con portería 24h, ascensor, gimnasio, piscina, parque infantil y salón de fiestas. Inscrito en el 11º Registro bajo Matrícula nº 37.466 e IPTU nº 1.505.692-2. Tasación judicial de R$ 250.000,00. 1ª Subasta el 15/12/2026 a las 17:00h por R$ 250.000,00 y 2ª Subasta el 17/12/2026 a las 17:00h al 50% por R$ 125.000,00 (~R$ 1.923,08/m²).',
+        p1Label: '1ª Subasta (15/12/2026):',
+        p1Val: 'R$ 250.000,00',
+        p2Label: '2ª Subasta (17/12/2026):',
+        p2Val: 'R$ 125.000,00 (50% de la tasación)',
+        link: '/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/tijuca/apartamento/rua-sao-miguel-335-bloco-2-apto-205/',
+        waText: 'Hola,%20quisiera%20informaci%C3%B3n%20sobre%20la%20subasta%20del%20apartamento%20205%20Bloque%202%20en%20Rua%20S%C3%A3o%20Miguel%20335%20en%20Tijuca%20-%20R%C3%ADo%20de%20Janeiro.'
+      },
+      {
         tag: 'Residencial • Copacabana (RJ)',
         title: 'Subasta Judicial en Copacabana — Rua Figueiredo Magalhães nº 286 — Sala 612',
         desc: 'Inmueble de 24 metros cuadrados (24 m²) correspondiente a la Sala 612 en Rua Figueiredo Magalhães nº 286, Copacabana, Río de Janeiro/RJ. La unidad está vacía desde hace cerca de cinco años. Inscrito en el 5º Registro bajo Matrícula nº 64.195 e IPTU nº 0.906.106-0. Tasación judicial de R$ 120.240,00. 1ª Subasta el 04/12/2026 a las 11:30h por R$ 120.240,00 y 2ª Subasta el 14/12/2026 a las 11:30h al 50% por R$ 60.120,00 (R$ 2.505,00/m²).',
@@ -2745,6 +2767,17 @@ const pageTranslations: Record<string, any> = {
     ctaEmailButton: 'Send Corporate Email',
     ctaFooterNote: 'In-person consultation in Ipanema/RJ and virtual legal support throughout Brazil.',
     auctionItems: [
+      {
+        tag: 'Residential • Tijuca (RJ)',
+        title: 'Judicial Auction of Apartment in Tijuca — Rua São Miguel #335 — Block 2, Apt 205',
+        desc: 'Front-facing 65 square meter (65 sqm / 700 sq ft) residential apartment with 1 parking space, Unit 205 in Block 2 at Condomínio Village São Miguel (built 1981), Rua São Miguel #335, Tijuca, Rio de Janeiro. Amenities include 24h concierge, elevator, gym, pool, playground, and party hall. Recorded at the 11th Real Estate Registry under Title #37.466 and IPTU #1.505.692-2. Court appraisal of R$ 250,000.00. 1st Auction on 12/15/2026 at 5:00 PM at R$ 250,000.00 and 2nd Auction on 12/17/2026 at 5:00 PM starting at 50% for R$ 125,000.00 (~R$ 1,923.08/sqm).',
+        p1Label: '1st Auction (12/15/2026):',
+        p1Val: 'R$ 250,000.00',
+        p2Label: '2nd Auction (12/17/2026):',
+        p2Val: 'R$ 125,000.00 (50% reserve bid)',
+        link: '/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/tijuca/apartamento/rua-sao-miguel-335-bloco-2-apto-205/',
+        waText: 'Hello,%20I%20would%20like%20information%20about%20the%20apartment%20auction%20at%20Rua%20Sao%20Miguel%20335%20Block%202%20Apt%20205%20in%20Tijuca%20-%20Rio%20de%20Janeiro.'
+      },
       {
         tag: 'Residential • Copacabana (RJ)',
         title: 'Judicial Auction in Copacabana — Rua Figueiredo Magalhães #286 — Room 612',
