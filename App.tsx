@@ -119,6 +119,10 @@ import CopacabanaSaFerreira188AuctionPage from './components/CopacabanaSaFerreir
 import FlamengoRuiBarbosa408AuctionPage from './components/FlamengoRuiBarbosa408AuctionPage';
 import GaveaMajorRubensVaz97AuctionPage from './components/GaveaMajorRubensVaz97AuctionPage';
 import JardimBotanicoEuclidesFigueiredo91AuctionPage from './components/JardimBotanicoEuclidesFigueiredo91AuctionPage';
+import BotafogoSaoClemente262AuctionPage from './components/BotafogoSaoClemente262AuctionPage';
+import CopacabanaFranciscoSa38AuctionPage from './components/CopacabanaFranciscoSa38AuctionPage';
+import BotafogoMunizBarreto525AuctionPage from './components/BotafogoMunizBarreto525AuctionPage';
+import HumaitaDesembargadorBurle55AuctionPage from './components/HumaitaDesembargadorBurle55AuctionPage';
 import SEO from './components/SEO';
 import ScrollReveal from './components/ScrollReveal';
 
@@ -857,6 +861,26 @@ const AppContent: React.FC = () => {
 
           <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/jardim-botanico/casa/rua-euclides-figueiredo-91/" element={<JardimBotanicoEuclidesFigueiredo91AuctionPage />} />
           <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/jardim-botanico/casa/rua-euclides-figueiredo-91" element={<JardimBotanicoEuclidesFigueiredo91AuctionPage />} />
+
+          <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/botafogo/apartamento/rua-sao-clemente-262-bloco-2-apto-1009/" element={<BotafogoSaoClemente262AuctionPage />} />
+          <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/botafogo/apartamento/rua-sao-clemente-262-bloco-2-apto-1009" element={<BotafogoSaoClemente262AuctionPage />} />
+          <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/botafogo/apartamento/rua-sao-clemente-262/" element={<BotafogoSaoClemente262AuctionPage />} />
+          <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/botafogo/apartamento/rua-sao-clemente-262" element={<BotafogoSaoClemente262AuctionPage />} />
+
+          <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/apartamento/rua-francisco-sa-38-apto-205/" element={<CopacabanaFranciscoSa38AuctionPage />} />
+          <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/apartamento/rua-francisco-sa-38-apto-205" element={<CopacabanaFranciscoSa38AuctionPage />} />
+          <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/apartamento/rua-francisco-sa-38/" element={<CopacabanaFranciscoSa38AuctionPage />} />
+          <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/apartamento/rua-francisco-sa-38" element={<CopacabanaFranciscoSa38AuctionPage />} />
+
+          <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/botafogo/apartamento/rua-muniz-barreto-525-apto-301/" element={<BotafogoMunizBarreto525AuctionPage />} />
+          <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/botafogo/apartamento/rua-muniz-barreto-525-apto-301" element={<BotafogoMunizBarreto525AuctionPage />} />
+          <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/botafogo/apartamento/rua-muniz-barreto-525/" element={<BotafogoMunizBarreto525AuctionPage />} />
+          <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/botafogo/apartamento/rua-muniz-barreto-525" element={<BotafogoMunizBarreto525AuctionPage />} />
+
+          <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/humaita/apartamento/rua-desembargador-burle-55-apto-302/" element={<HumaitaDesembargadorBurle55AuctionPage />} />
+          <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/humaita/apartamento/rua-desembargador-burle-55-apto-302" element={<HumaitaDesembargadorBurle55AuctionPage />} />
+          <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/humaita/apartamento/rua-desembargador-burle-55/" element={<HumaitaDesembargadorBurle55AuctionPage />} />
+          <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/humaita/apartamento/rua-desembargador-burle-55" element={<HumaitaDesembargadorBurle55AuctionPage />} />
 
           {/* Alias da rota de assessoria em leilões */}
           <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/" element={<ServiceDetail />} />

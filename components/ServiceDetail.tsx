@@ -178,6 +178,50 @@ const pageTranslations: Record<string, any> = {
     ctaFooterNote: 'Atendimento presencial em Ipanema/RJ e suporte jurídico virtual para todo o Brasil.',
     auctionItems: [
       {
+        tag: 'Residencial • Humaitá (RJ)',
+        title: 'Leilão Judicial de Apartamento no Humaitá — Rua Desembargador Burle nº 55 — Apto 302',
+        desc: 'Amplo apartamento residencial de 150 metros quadrados (150 m²), posição de fundos, correspondente à unidade 302 na Rua Desembargador Burle nº 55, no Humaitá, Zona Sul do Rio de Janeiro/RJ. Edificação composta por três andares, sem estrutura de lazer ou garagem e sem serviço de portaria. Devidamente registrado, dimensionado e caracterizado no Cartório do 3º Ofício de Registro de Imóveis (3º RGI) sob Matrícula nº 64253 e inscrição imobiliária municipal nº 1.279116-6. Avaliação judicial oficial de R$ 1.600.000,00. 1º Leilão em 27/01/2026 às 11:30h por R$ 1.600.000,00 e 2º Leilão em 29/01/2026 às 11:30h com início a 50% do valor da avaliação por R$ 800.000,00 (~R$ 5.333,33/m² no Humaitá).',
+        p1Label: '1ª Praça (27/01/2026):',
+        p1Val: 'R$ 1.600.000,00',
+        p2Label: '2ª Praça (29/01/2026):',
+        p2Val: 'R$ 800.000,00 (50% da avaliação)',
+        link: '/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/humaita/apartamento/rua-desembargador-burle-55-apto-302/',
+        waText: 'Ol%C3%A1,%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20o%20leil%C3%A3o%20do%20apartamento%20302%20na%20Rua%20Desembargador%20Burle%2055%20no%20Humait%C3%A1%20-%20RJ.'
+      },
+      {
+        tag: 'Residencial • Botafogo (RJ)',
+        title: 'Leilão Judicial de Apartamento em Botafogo — Rua Muniz Barreto nº 525 — Apto 301',
+        desc: 'Amplo apartamento residencial de 169 metros quadrados (169 m²) correspondente à unidade 301 na Rua Muniz Barreto nº 525, em Botafogo, Zona Sul do Rio de Janeiro/RJ. Composto por 3 quartos, 3 banheiros, sala com janela para a Rua Muniz Barreto, sala de jantar, cozinha, área e dependência de empregado, em bom estado de conservação. Prédio residencial de 4 andares (3 por andar), elevador, portaria em horário comercial, monitoramento por câmeras e 1 vaga de garagem pertencente ao condomínio (sem lazer). Registrado no 3º Ofício (3º RGI) sob Matrícula nº 74.376 e IPTU nº 0.695.476-2. Avaliação judicial de R$ 1.100.000,00. 1º Leilão em 10/12/2026 às 11:30h por R$ 1.100.000,00 e 2º Leilão em 11/12/2026 às 11:30h com início a 63,64% do valor da avaliação por R$ 700.000,00 (~R$ 4.142,01/m²).',
+        p1Label: '1ª Praça (10/12/2026):',
+        p1Val: 'R$ 1.100.000,00',
+        p2Label: '2ª Praça (11/12/2026):',
+        p2Val: 'R$ 700.000,00 (63,64% da avaliação)',
+        link: '/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/botafogo/apartamento/rua-muniz-barreto-525-apto-301/',
+        waText: 'Ol%C3%A1,%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20o%20leil%C3%A3o%20do%20apartamento%20301%20na%20Rua%20Muniz%20Barreto%20525%20em%20Botafogo%20-%20RJ.'
+      },
+      {
+        tag: 'Residencial • Copacabana (RJ)',
+        title: 'Leilão Judicial de Apartamento em Copacabana — Rua Francisco Sá nº 38 — Apto 205',
+        desc: 'Apartamento residencial de 67 metros quadrados (67 m²) correspondente à unidade 205 na valorizada Rua Francisco Sá nº 38, em Copacabana (eixo Posto 6 / Arpoador), Zona Sul do Rio de Janeiro/RJ. Devidamente registrado, dimensionado e caracterizado no Cartório do 5º Ofício de Registro de Imóveis (5º RGI) sob a Matrícula nº 47.595 e inscrição imobiliária municipal nº 0.553.916-8. Avaliação judicial oficial atribuída de R$ 900.000,00. 1º Leilão em 14/12/2026 às 13:00h por R$ 900.000,00 e 2º Leilão em 16/12/2026 às 13:00h com início a 50% do valor da avaliação por R$ 450.000,00 (~R$ 6.716,42/m² em Copacabana).',
+        p1Label: '1ª Praça (14/12/2026):',
+        p1Val: 'R$ 900.000,00',
+        p2Label: '2ª Praça (16/12/2026):',
+        p2Val: 'R$ 450.000,00 (50% da avaliação)',
+        link: '/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/apartamento/rua-francisco-sa-38-apto-205/',
+        waText: 'Ol%C3%A1,%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20o%20leil%C3%A3o%20do%20apartamento%20205%20na%20Rua%20Francisco%20S%C3%A1%2038%20em%20Copacabana%20-%20RJ.'
+      },
+      {
+        tag: 'Residencial • Botafogo (RJ)',
+        title: 'Leilão Judicial de Apartamento em Botafogo — Rua São Clemente nº 262 — Bloco 02, Apto 1009',
+        desc: 'Apartamento residencial de 68 metros quadrados (68 m²), posição de fundo, correspondente à unidade 1009 do Bloco 02 do Condomínio São Clemente Residências, na Rua São Clemente nº 262, em Botafogo, Zona Sul do Rio de Janeiro/RJ. Condomínio de dois blocos (~238 unidades, 7 por andar) com infraestrutura completa: portaria 24h, garagem, piscina, playground, academia, churrasqueira, bar, bar temático, 2 salões de festas, lounge e 8 elevadores (2 panorâmicos). Registrado no 3º Ofício de Registro de Imóveis (3º RGI) sob a Matrícula nº 54064. Avaliação judicial oficial atribuída de R$ 980.000,00. 1º Leilão em 14/12/2026 às 11:30h por R$ 980.000,00 e 2º Leilão em 16/12/2026 às 11:30h com início a 50% do valor da avaliação por R$ 490.000,00 (~R$ 7.205,88/m² em Botafogo).',
+        p1Label: '1ª Praça (14/12/2026):',
+        p1Val: 'R$ 980.000,00',
+        p2Label: '2ª Praça (16/12/2026):',
+        p2Val: 'R$ 490.000,00 (50% da avaliação)',
+        link: '/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/botafogo/apartamento/rua-sao-clemente-262-bloco-2-apto-1009/',
+        waText: 'Ol%C3%A1,%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20o%20leil%C3%A3o%20do%20apartamento%201009%20do%20Bloco%2002%20na%20Rua%20S%C3%A3o%20Clemente%20262%20em%20Botafogo%20-%20RJ.'
+      },
+      {
         tag: 'Residencial • Jardim Botânico (RJ)',
         title: 'Leilão Judicial de Casa Residencial no Jardim Botânico — Rua Euclides Figueiredo nº 91',
         desc: 'Prédio residencial constituído por edificação unifamiliar (casa) de 593 metros quadrados (593 m²) na Rua Euclides Figueiredo nº 91, Jardim Botânico, Zona Sul do Rio de Janeiro/RJ. Construção em alvenaria, telhado em telhas coloniais, muro coberto de vegetação (hera) e portão em madeira. Devidamente registrado, dimensionado e caracterizado no Cartório do 2º Ofício de Registro de Imóveis (2º RGI) sob a Matrícula nº 10939 e inscrição municipal IPTU nº 1223691-5. Avaliação judicial oficial atribuída de R$ 6.000.000,00. 1º Leilão em 14/12/2026 às 17:00h por R$ 6.000.000,00 e 2º Leilão em 17/12/2026 às 17:00h com início a 80% do valor da avaliação por R$ 4.800.000,00 (~R$ 8.094,44/m² no Jardim Botânico).',
@@ -1396,6 +1440,50 @@ const pageTranslations: Record<string, any> = {
     ctaFooterNote: 'Atención presencial en Ipanema/RJ y soporte jurídico virtual para todo Brasil.',
     auctionItems: [
       {
+        tag: 'Residencial • Humaitá (RJ)',
+        title: 'Subasta Judicial de Apartamento en Humaitá — Rua Desembargador Burle nº 55 — Apto 302',
+        desc: 'Amplio apartamento residencial de 150 metros cuadrados (150 m²), orientación posterior, unidad 302 en Rua Desembargador Burle nº 55, Humaitá, Río de Janeiro/RJ. Edificio de tres plantas sin áreas de ocio, sin garaje y sin portería. Inscrito en el 3º Registro bajo Matrícula nº 64253 e IPTU nº 1.279116-6. Tasación judicial de R$ 1.600.000,00. 1ª Subasta el 27/01/2026 a las 11:30h por R$ 1.600.000,00 y 2ª Subasta el 29/01/2026 a las 11:30h al 50% por R$ 800.000,00 (~R$ 5.333,33/m²).',
+        p1Label: '1ª Subasta (27/01/2026):',
+        p1Val: 'R$ 1.600.000,00',
+        p2Label: '2ª Subasta (29/01/2026):',
+        p2Val: 'R$ 800.000,00 (50% de la tasación)',
+        link: '/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/humaita/apartamento/rua-desembargador-burle-55-apto-302/',
+        waText: 'Hola,%20quisiera%20informaci%C3%B3n%20sobre%20la%20subasta%20del%20apartamento%20302%20en%20Rua%20Desembargador%20Burle%2055%20en%20Humait%C3%A1%20-%20R%C3%ADo%20de%20Janeiro.'
+      },
+      {
+        tag: 'Residencial • Botafogo (RJ)',
+        title: 'Subasta Judicial de Apartamento en Botafogo — Rua Muniz Barreto nº 525 — Apto 301',
+        desc: 'Amplio apartamento residencial de 169 metros cuadrados (169 m²), unidad 301 en Rua Muniz Barreto nº 525, Botafogo, Río de Janeiro/RJ. Con 3 dormitorios, 3 baños, salón a Rua Muniz Barreto, comedor, cocina, zona de lavado y dependencia de servicio en buen estado. Edificio de 4 plantas (3 por planta), ascensor, portería comercial, cámaras y 1 plaza de garaje del condominio (sin áreas de ocio). Inscrito en el 3º Registro bajo Matrícula nº 74.376 e IPTU nº 0.695.476-2. Tasación judicial de R$ 1.100.000,00. 1ª Subasta el 10/12/2026 a las 11:30h por R$ 1.100.000,00 y 2ª Subasta el 11/12/2026 a las 11:30h al 63,64% por R$ 700.000,00 (~R$ 4.142,01/m²).',
+        p1Label: '1ª Subasta (10/12/2026):',
+        p1Val: 'R$ 1.100.000,00',
+        p2Label: '2ª Subasta (11/12/2026):',
+        p2Val: 'R$ 700.000,00 (63,64% de la tasación)',
+        link: '/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/botafogo/apartamento/rua-muniz-barreto-525-apto-301/',
+        waText: 'Hola,%20quisiera%20informaci%C3%B3n%20sobre%20la%20subasta%20del%20apartamento%20301%20en%20Rua%20Muniz%20Barreto%20525%20en%20Botafogo%20-%20R%C3%ADo%20de%20Janeiro.'
+      },
+      {
+        tag: 'Residencial • Copacabana (RJ)',
+        title: 'Subasta Judicial de Apartamento en Copacabana — Rua Francisco Sá nº 38 — Apto 205',
+        desc: 'Apartamento residencial de 67 metros cuadrados (67 m²), unidad 205 en Rua Francisco Sá nº 38, en Copacabana (Posto 6), Zona Sur de Río de Janeiro/RJ. Inscrito en el 5º Registro (5º RGI) bajo Matrícula nº 47.595 e inscripción municipal IPTU nº 0.553.916-8. Tasación judicial oficial asignada de R$ 900.000,00. 1ª Subasta el 14/12/2026 a las 13:00h por R$ 900.000,00 y 2ª Subasta el 16/12/2026 a las 13:00h con salida al 50% por R$ 450.000,00 (~R$ 6.716,42/m² en Copacabana).',
+        p1Label: '1ª Subasta (14/12/2026):',
+        p1Val: 'R$ 900.000,00',
+        p2Label: '2ª Subasta (16/12/2026):',
+        p2Val: 'R$ 450.000,00 (50% de la tasación)',
+        link: '/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/apartamento/rua-francisco-sa-38-apto-205/',
+        waText: 'Hola,%20quisiera%20informaci%C3%B3n%20sobre%20la%20subasta%20del%20apartamento%20205%20en%20Rua%20Francisco%20S%C3%A1%2038%20en%20Copacabana%20-%20R%C3%ADo%20de%20Janeiro.'
+      },
+      {
+        tag: 'Residencial • Botafogo (RJ)',
+        title: 'Subasta Judicial de Apartamento en Botafogo — Rua São Clemente nº 262 — Bloque 02, Apto 1009',
+        desc: 'Apartamento residencial de 68 metros cuadrados (68 m²), orientación interior tranquila, unidad 1009 del Bloque 02 en el Condominio São Clemente Residências, Rua São Clemente nº 262, Botafogo, Río de Janeiro/RJ. Dos torres (~238 pisos) con portería 24h, garaje, piscina, parque infantil, gimnasio, barbacoa, bar temático, 2 salones de fiestas, lounge y 8 ascensores (2 panorámicos). Inscrito en el 3º Registro (3º RGI) bajo Matrícula nº 54064. Tasación judicial oficial de R$ 980.000,00. 1ª Subasta el 14/12/2026 a las 11:30h por R$ 980.000,00 y 2ª Subasta el 16/12/2026 a las 11:30h al 50% por R$ 490.000,00 (~R$ 7.205,88/m²).',
+        p1Label: '1ª Subasta (14/12/2026):',
+        p1Val: 'R$ 980.000,00',
+        p2Label: '2ª Subasta (16/12/2026):',
+        p2Val: 'R$ 490.000,00 (50% de la tasación)',
+        link: '/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/botafogo/apartamento/rua-sao-clemente-262-bloco-2-apto-1009/',
+        waText: 'Hola,%20quisiera%20informaci%C3%B3n%20sobre%20la%20subasta%20del%20apartamento%201009%20del%20Bloque%2002%20en%20Rua%20S%C3%A3o%20Clemente%20262%20en%20Botafogo%20-%20R%C3%ADo%20de%20Janeiro.'
+      },
+      {
         tag: 'Residencial • Jardim Botânico (RJ)',
         title: 'Subasta Judicial de Casa Residencial en Jardim Botânico — Rua Euclides Figueiredo nº 91',
         desc: 'Vivienda unifamiliar (casa) de 593 metros cuadrados (593 m²) en Rua Euclides Figueiredo nº 91, Jardim Botânico, Zona Sur de Río de Janeiro/RJ. Construcción en albañilería, tejas coloniales, muro cubierto de vegetación (hiedra) y portón de madera. Inscrita en el 2º Registro (2º RGI) bajo Matrícula nº 10939 e IPTU nº 1223691-5. Tasación judicial oficial asignada de R$ 6.000.000,00. 1ª Subasta el 14/12/2026 a las 17:00h por R$ 6.000.000,00 y 2ª Subasta el 17/12/2026 a las 17:00h con salida al 80% por R$ 4.800.000,00 (~R$ 8.094,44/m²).',
@@ -2591,6 +2679,50 @@ const pageTranslations: Record<string, any> = {
     ctaEmailButton: 'Send Corporate Email',
     ctaFooterNote: 'In-person consultation in Ipanema/RJ and virtual legal support throughout Brazil.',
     auctionItems: [
+      {
+        tag: 'Residential • Humaitá (RJ)',
+        title: 'Judicial Auction of Apartment in Humaitá — Rua Desembargador Burle #55 — Apt 302',
+        desc: 'Spacious rear-facing 150 square meter (150 sqm / 1,615 sq ft) residential apartment, Unit 302 at Rua Desembargador Burle #55, in Humaitá, Rio de Janeiro South Zone. Three-story building without leisure amenities, garage, or concierge. Recorded at the 3rd Real Estate Registry under Title #64253 and IPTU #1.279116-6. Court appraisal of R$ 1,600,000.00. 1st Auction on 01/27/2026 at 11:30 AM at R$ 1,600,000.00 and 2nd Auction on 01/29/2026 at 11:30 AM starting at 50% for R$ 800,000.00 (~R$ 5,333.33/sqm).',
+        p1Label: '1st Auction (01/27/2026):',
+        p1Val: 'R$ 1,600,000.00',
+        p2Label: '2nd Auction (01/29/2026):',
+        p2Val: 'R$ 800,000.00 (50% reserve bid)',
+        link: '/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/humaita/apartamento/rua-desembargador-burle-55-apto-302/',
+        waText: 'Hello,%20I%20would%20like%20information%20about%20the%20apartment%20auction%20at%20Rua%20Desembargador%20Burle%2055%20Apt%20302%20in%20Humaita%20-%20Rio%20de%20Janeiro.'
+      },
+      {
+        tag: 'Residential • Botafogo (RJ)',
+        title: 'Judicial Auction of Apartment in Botafogo — Rua Muniz Barreto #525 — Apt 301',
+        desc: 'Spacious 169 square meter (169 sqm / 1,819 sq ft) residential apartment, Unit 301 at Rua Muniz Barreto #525, in Botafogo, Rio de Janeiro South Zone. Features 3 bedrooms, 3 bathrooms, living room facing Rua Muniz Barreto, dining room, kitchen, service area, and staff quarters in good condition. 4-story building (3 units/floor) with elevator, daytime concierge, CCTV, and 1 condo parking space (no leisure facilities). Recorded at the 3rd Real Estate Registry under Title #74.376 and IPTU #0.695.476-2. Court appraisal of R$ 1,100,000.00. 1st Auction on 12/10/2026 at 11:30 AM at R$ 1,100,000.00 and 2nd Auction on 12/11/2026 at 11:30 AM starting at 63.64% for R$ 700,000.00 (~R$ 4,142.01/sqm).',
+        p1Label: '1st Auction (12/10/2026):',
+        p1Val: 'R$ 1,100,000.00',
+        p2Label: '2nd Auction (12/11/2026):',
+        p2Val: 'R$ 700,000.00 (63.64% reserve bid)',
+        link: '/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/botafogo/apartamento/rua-muniz-barreto-525-apto-301/',
+        waText: 'Hello,%20I%20would%20like%20information%20about%20the%20apartment%20auction%20at%20Rua%20Muniz%20Barreto%20525%20Apt%20301%20in%20Botafogo%20-%20Rio%20de%20Janeiro.'
+      },
+      {
+        tag: 'Residential • Copacabana (RJ)',
+        title: 'Judicial Auction of Apartment in Copacabana — Rua Francisco Sá #38 — Apt 205',
+        desc: 'Residential apartment measuring 67 square meters (67 sqm / 721 sq ft), Unit 205 at Rua Francisco Sá #38, in prime Posto 6 Copacabana near Arpoador and Ipanema, Rio de Janeiro South Zone. Duly recorded at the 5th Real Estate Registry (5th RGI) under Title #47.595 and municipal tax IPTU #0.553.916-8. Court appraisal of R$ 900,000.00. 1st Auction on 12/14/2026 at 1:00 PM at R$ 900,000.00 and 2nd Auction on 12/16/2026 at 1:00 PM starting at 50% for R$ 450,000.00 (~R$ 6,716.42/sqm in Copacabana).',
+        p1Label: '1st Auction (12/14/2026):',
+        p1Val: 'R$ 900,000.00',
+        p2Label: '2nd Auction (12/16/2026):',
+        p2Val: 'R$ 450,000.00 (50% reserve bid)',
+        link: '/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/apartamento/rua-francisco-sa-38-apto-205/',
+        waText: 'Hello,%20I%20would%20like%20information%20about%20the%20apartment%20auction%20at%20Rua%20Francisco%20Sa%2038%20Apt%20205%20in%20Copacabana%20-%20Rio%20de%20Janeiro.'
+      },
+      {
+        tag: 'Residential • Botafogo (RJ)',
+        title: 'Judicial Auction of Apartment in Botafogo — Rua São Clemente #262 — Block 02, Apt 1009',
+        desc: 'Quiet rear-facing 68 square meter (68 sqm / 732 sq ft) residential apartment, Unit 1009 in Block 02 of Condomínio São Clemente Residências at Rua São Clemente #262, in Botafogo, Rio de Janeiro South Zone. Two towers (~238 apartments) with 24/7 concierge, garage, swimming pool, playground, gym, BBQ, bar, themed bar, 2 party halls, lounge, and 8 elevators (2 panoramic). Recorded at the 3rd Real Estate Registry (3rd RGI) under Title #54064. Court appraisal of R$ 980,000.00. 1st Auction on 12/14/2026 at 11:30 AM at R$ 980,000.00 and 2nd Auction on 12/16/2026 at 11:30 AM starting at 50% for R$ 490,000.00 (~R$ 7,205.88/sqm).',
+        p1Label: '1st Auction (12/14/2026):',
+        p1Val: 'R$ 980,000.00',
+        p2Label: '2nd Auction (12/16/2026):',
+        p2Val: 'R$ 490,000.00 (50% reserve bid)',
+        link: '/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/botafogo/apartamento/rua-sao-clemente-262-bloco-2-apto-1009/',
+        waText: 'Hello,%20I%20would%20like%20information%20about%20the%20apartment%20auction%20at%20Rua%20Sao%20Clemente%20262%20Block%2002%20Apt%201009%20in%20Botafogo%20-%20Rio%20de%20Janeiro.'
+      },
       {
         tag: 'Residential • Jardim Botânico (RJ)',
         title: 'Judicial Auction of House in Jardim Botânico — Rua Euclides Figueiredo #91',

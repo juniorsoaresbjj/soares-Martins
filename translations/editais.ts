@@ -8831,6 +8831,434 @@ export const editaisData: Record<string, Record<Language, EditalData>> = {
           { q: 'Why hire Soares Martins Advogados for this transaction?', a: 'We conduct full title examination on Title #10939, audit court dockets at TJRJ, guide auction bidding, and secure judicial possession.' }
         ]
       }
+    },
+    'botafogo-sao-clemente-262-bloco-2-apto-1009': {
+      pt: {
+        title: 'Leilão Judicial de Apartamento em Botafogo — Rua São Clemente nº 262 — Bloco 02, Apto 1009',
+        subtitle: 'Rua São Clemente, nº 262, Bloco 02, Apartamento 1009 — Botafogo, Rio de Janeiro - RJ | 68 m² • Posição de Fundo • Condomínio São Clemente Residências (2 Blocos, Lazer Completo, Piscina, Academia, 8 Elevadores) • 3º Ofício RGI Matrícula 54064 • Avaliação Oficial: R$ 980.000,00 • 1º Leilão: 14/12/2026 às 11:30h por R$ 980.000,00 • 2º Leilão: 16/12/2026 às 11:30h com Lance Inicial de 50% por R$ 490.000,00 (~R$ 7.205,88/m² em Botafogo)',
+        address: 'Rua São Clemente, nº 262, Bloco 02, Apto 1009 — Botafogo, Rio de Janeiro - RJ',
+        p1Date: '14/12/2026 às 11:30h',
+        p2Date: '16/12/2026 às 11:30h',
+        process: 'Execução Judicial / TJRJ',
+        court: 'Tribunal de Justiça do Estado do Rio de Janeiro / Comarca da Capital',
+        iptu: 'Conforme edital / Certidão Municipal',
+        rgi: '3º Ofício de Registro de Imóveis do Rio de Janeiro (Matrícula nº 54064)',
+        val: 'R$ 980.000,00',
+        p2Val: 'R$ 490.000,00 (Lance inicial 2ª Praça - 50%)',
+        description: 'Apartamento residencial de 68 m² de área edificada, posição de fundo, correspondente à unidade 1009 do Bloco 02 integrante do Condomínio São Clemente Residências, situado na valorizada Rua São Clemente nº 262, em Botafogo, Rio de Janeiro - RJ. Imóvel devidamente registrado, dimensionado e caracterizado no Cartório do 3º Ofício de Registro de Imóveis do Rio de Janeiro sob a Matrícula nº 54064. Constituído por dois blocos residenciais em área consolidada de Botafogo, o condomínio conta com aproximadamente 238 apartamentos (sete unidades por andar) e completa infraestrutura de lazer e conveniência: portaria 24 horas, garagem, piscina, playground, academia, churrasqueira, bar, bar temático, dois salões de festas, lounge e oito elevadores (sendo dois panorâmicos). Foi atribuído ao bem o valor judicial de R$ 980.000,00. O 1º Leilão será realizado em 14/12/2026 às 11:30h pelo valor inicial de R$ 980.000,00 e a segunda praça terá como início 50% do valor da avaliação em 16/12/2026 às 11:30h pelo valor inicial de R$ 490.000,00 (~R$ 7.205,88/m²).',
+        checklist: defaultChecklist.pt,
+        modal: {
+          title: 'Resumo Estruturado do Edital — Rua São Clemente nº 262 / Bloco 02, Apto 1009 (Botafogo)',
+          sections: [
+            { title: '1. Identificação Registral e Cadastral', text: 'Apartamento 1009 do Bloco 02 na Rua São Clemente nº 262, Botafogo, Rio de Janeiro - RJ. Registrado no 3º Ofício do Registro de Imóveis da Capital sob Matrícula nº 54064.' },
+            { title: '2. Dimensão e Posição', text: 'Área privativa de 68 m², posição de fundo, proporcionando maior silêncio e conforto residencial no eixo central de Botafogo.' },
+            { title: '3. Infraestrutura do Condomínio São Clemente Residências', text: 'Dois blocos residenciais (~238 apartamentos, 7 por andar), com portaria 24h, garagem, piscina, playground, academia, churrasqueira, bar, bar temático, 2 salões de festas, lounge e 8 elevadores (2 panorâmicos).' },
+            { title: '4. Calendário das Praças e Lances Mínimos', text: '1º Leilão: 14/12/2026 às 11:30h com valor inicial de R$ 980.000,00 (100% da avaliação). 2º Leilão: 16/12/2026 às 11:30h com início a 50% do valor da avaliação por R$ 490.000,00.' },
+            { title: '5. Parcelamento Judicial (Art. 895 do CPC)', text: 'Possibilidade legal de arrematação parcelada mediante proposta escrita: sinal mínimo de 25% (R$ 122.500,00 na 2ª praça) e saldo em até 30 parcelas mensais corrigidas com hipoteca judicial na Matrícula nº 54064.' },
+            { title: '6. Sub-rogação Fiscal (Art. 130 do CTN)', text: 'Débitos tributários municipais e de IPTU pretéritos sub-rogam-se sobre o preço obtido na arrematação judicial, resguardando o arrematante.' }
+          ]
+        },
+        faqs: [
+          { q: 'Quais são as datas das praças e os valores para o imóvel na Rua São Clemente 262?', a: 'O 1º Leilão ocorre em 14/12/2026 às 11:30h pelo valor inicial de R$ 980.000,00. O 2º Leilão ocorre em 16/12/2026 às 11:30h com início a 50% do valor da avaliação por R$ 490.000,00 (~R$ 7.205,88/m²).' },
+          { q: 'Quais os dados registrais do apartamento 1009 do Bloco 02?', a: 'Imóvel de 68 m², posição de fundo, situado na Rua São Clemente nº 262, Bloco 02, Botafogo/RJ, matriculado sob o nº 54064 no 3º Ofício de Registro de Imóveis do Rio de Janeiro.' },
+          { q: 'Quais os diferenciais de lazer do Condomínio São Clemente Residências?', a: 'O condomínio possui dois blocos (~238 unidades, 7 por andar) com portaria 24h, garagem, piscina, playground, academia, churrasqueira, bar, bar temático, dois salões de festas, lounge e oito elevadores (sendo dois panorâmicos).' },
+          { q: 'Qual o contexto de mercado para este apartamento em Botafogo?', a: 'Imóveis com infraestrutura de lazer completa em Botafogo costumam ser negociados entre R$ 13.000 e R$ 17.500/m². O lance inicial de 2ª praça a ~R$ 7.205,88/m² proporciona atrativa margem econômica mediante auditoria prévia dos autos.' },
+          { q: 'É permitido parcelar a arrematação judicial deste apartamento?', a: 'Sim. Conforme o Art. 895 do CPC e observadas as regras do edital, o interessado pode apresentar proposta escrita antes do leilão com entrada mínima de 25% e saldo em até 30 parcelas mensais corrigidas.' },
+          { q: 'Como ficam os débitos de IPTU anteriores à arrematação?', a: 'Nos termos do Art. 130, parágrafo único, do CTN, os créditos tributários relativos a impostos sobre o imóvel sub-rogam-se sobre o respectivo preço depositado em juízo.' },
+          { q: 'Como a Soares Martins Advogados atua nesta arrematação?', a: 'Realizamos auditoria integral da Matrícula nº 54064 no 3º RGI, análise processual completa no TJRJ, orientação estratégica de lances ou parcelamento e condução pós-leilão até o registro da Carta de Arrematação e imissão na posse.' }
+        ]
+      },
+      es: {
+        title: 'Subasta Judicial de Apartamento en Botafogo — Rua São Clemente nº 262 — Bloque 02, Apto 1009',
+        subtitle: 'Rua São Clemente, nº 262, Bloque 02, Apartamento 1009 — Botafogo, Río de Janeiro - RJ | 68 m² • Orientación Interior • Condominio São Clemente Residências (Piscina, Gimnasio, 8 Ascensores, Portería 24h) • 3º Registro Matrícula 54064 • Tasación Oficial: R$ 980.000,00 • 1ª Subasta: 14/12/2026 a las 11:30h por R$ 980.000,00 • 2ª Subasta: 16/12/2026 a las 11:30h con Puja Inicial al 50% por R$ 490.000,00 (~R$ 7.205,88/m² en Botafogo)',
+        address: 'Rua São Clemente, nº 262, Bloque 02, Apto 1009 — Botafogo, Río de Janeiro - RJ',
+        p1Date: '14/12/2026 a las 11:30h',
+        p2Date: '16/12/2026 a las 11:30h',
+        process: 'Ejecución Judicial / TJRJ',
+        court: 'Tribunal de Justicia del Estado de Río de Janeiro / Comarca de la Capital',
+        iptu: 'Según edicto / Certificado Municipal',
+        rgi: '3º Registro de la Propiedad Inmueble de Río de Janeiro (Matrícula nº 54064)',
+        val: 'R$ 980.000,00',
+        p2Val: 'R$ 490.000,00 (Puja inicial 2ª Subasta - 50%)',
+        description: 'Apartamento residencial de 68 m², orientación tranquila posterior, unidad 1009 del Bloque 02 en el Condominio São Clemente Residências, Rua São Clemente nº 262, Botafogo, Río de Janeiro/RJ. Inscrito en el 3º RGI bajo Matrícula nº 54064. Dos torres (~238 viviendas, 7 por planta) con portería 24h, garaje, piscina, juegos infantiles, gimnasio, barbacoa, bar temático, dos salones de fiestas, lounge y ocho ascensores (dos panorámicos). Tasación judicial oficial de R$ 980.000,00. 1ª Subasta el 14/12/2026 a las 11:30h por R$ 980.000,00 y 2ª Subasta el 16/12/2026 a las 11:30h iniciando al 50% por R$ 490.000,00 (~R$ 7.205,88/m²).',
+        checklist: defaultChecklist.es,
+        modal: {
+          title: 'Resumen Estructurado del Edicto — Rua São Clemente 262 / Bloque 02, Apto 1009 (Botafogo)',
+          sections: [
+            { title: '1. Identificación Registral', text: 'Apartamento 1009 del Bloque 02 en Rua São Clemente nº 262, Botafogo, Río de Janeiro - RJ. Matrícula nº 54064 del 3º Registro.' },
+            { title: '2. Superficie y Orientación', text: '68 m² con orientación interior tranquila en zona consolidada de Botafogo.' },
+            { title: '3. Infraestructura del Condominio', text: 'Dos torres (~238 pisos) con portería 24h, garaje, piscina, parque infantil, gimnasio, barbacoa, bar, bar temático, 2 salones de eventos, lounge y 8 ascensores (2 panorámicos).' },
+            { title: '4. Fechas y Precios de Salida', text: '1ª Subasta: 14/12/2026 a las 11:30h por R$ 980.000,00. 2ª Subasta: 16/12/2026 a las 11:30h a partir de R$ 490.000,00 (50% de la tasación).' },
+            { title: '5. Pago Fraccionado (Art. 895 CPC)', text: 'Posibilidad de pago aplazado judicial: 25% de anticipo y saldo en hasta 30 cuotas con hipoteca judicial.' },
+            { title: '6. Subrogación Fiscal (Art. 130 CTN)', text: 'Las deudas tributarias de IPTU anteriores se cancelan con el precio de remate.' }
+          ]
+        },
+        faqs: [
+          { q: '¿Cuáles son las fechas y precios de salida para Rua São Clemente 262?', a: 'La 1ª Subasta es el 14/12/2026 a las 11:30h por R$ 980.000,00. La 2ª Subasta es el 16/12/2026 a las 11:30h a partir de R$ 490.000,00 (~R$ 7.205,88/m²).' },
+          { q: '¿Cuáles son los datos registrales del apartamento 1009 Bloque 02?', a: 'Cuenta con 68 m² orientación posterior en Rua São Clemente nº 262, matriculado bajo el nº 54064 en el 3º Registro.' },
+          { q: '¿Qué instalaciones ofrece el Condominio São Clemente Residências?', a: 'Portería 24h, garaje, piscina, gimnasio, zona infantil, barbacoa, bar temático, dos salones de fiestas, lounge y 8 ascensores (2 panorámicos).' },
+          { q: '¿Cuál es el contexto de mercado en Botafogo?', a: 'Viviendas con club social en Botafogo cotizan entre R$ 13.000 y R$ 17.500/m², frente a ~R$ 7.205,88/m² en 2ª subasta.' },
+          { q: '¿Se puede abonar a plazos judicialmente?', a: 'Sí, conforme al Art. 895 del CPC: 25% de entrada y saldo en hasta 30 cuotas mensuales ajustadas con garantía hipotecaria.' },
+          { q: '¿Qué ocurre con los impuestos atrasados?', a: 'En virtud del Art. 130 del CTN, las deudas fiscales anteriores se subrogan en el precio rematado.' },
+          { q: '¿Por qué contratar a Soares Martins Advogados?', a: 'Efectuamos el análisis técnico de la Matrícula nº 54064, auditamos el proceso en el TJRJ y gestionamos la entrega judicial de llaves.' }
+        ]
+      },
+      en: {
+        title: 'Judicial Auction of Apartment in Botafogo — Rua São Clemente #262 — Block 02, Apt 1009',
+        subtitle: 'Rua São Clemente, #262, Block 02, Apartment 1009 — Botafogo, Rio de Janeiro - RJ | 68 sqm (732 sq ft) • Rear-Facing • Condomínio São Clemente Residências (Pool, Gym, 8 Elevators, 24/7 Concierge) • 3rd Land Registry Title #54064 • Official Appraisal: R$ 980,000.00 • 1st Auction: 12/14/2026 at 11:30 AM at R$ 980,000.00 • 2nd Auction: 12/16/2026 at 11:30 AM starting at 50% for R$ 490,000.00 (~R$ 7,205.88/sqm in Botafogo)',
+        address: 'Rua São Clemente, #262, Block 02, Apt 1009 — Botafogo, Rio de Janeiro - RJ',
+        p1Date: '12/14/2026 at 11:30 AM',
+        p2Date: '12/16/2026 at 11:30 AM',
+        process: 'Judicial Execution / TJRJ',
+        court: 'Court of Justice of the State of Rio de Janeiro / Capital District',
+        iptu: 'Per court notice / Municipal Certificate',
+        rgi: '3rd Land Registry Office of Rio de Janeiro (Title #54064)',
+        val: 'R$ 980,000.00',
+        p2Val: 'R$ 490,000.00 (2nd Auction starting bid - 50%)',
+        description: 'Quiet rear-facing 68 square meter (68 sqm / 732 sq ft) residential apartment, Unit 1009 in Block 02 of Condomínio São Clemente Residências at Rua São Clemente #262, in consolidated Botafogo, Rio de Janeiro South Zone. Duly registered and characterized before the 3rd Real Estate Registry Office under Title #54064. Two residential towers (~238 apartments, 7 per floor) featuring comprehensive resort-style amenities: 24/7 concierge, garage parking, swimming pool, playground, fitness center, BBQ area, bar, themed bar, two party rooms, lounge, and eight elevators (two panoramic). Official court valuation assigned at R$ 980,000.00. 1st Auction on Dec 14, 2026 at 11:30 AM for R$ 980,000.00. 2nd Auction on Dec 16, 2026 at 11:30 AM starting at 50% of appraisal for R$ 490,000.00 (~R$ 7,205.88/sqm).',
+        checklist: defaultChecklist.en,
+        modal: {
+          title: 'Structured Notice Summary — Rua São Clemente #262 / Block 02, Apt 1009 (Botafogo)',
+          sections: [
+            { title: '1. Title and Cadastral Details', text: 'Apartment 1009, Block 02 at Rua São Clemente #262, Botafogo, Rio de Janeiro - RJ. 3rd Land Registry Title #54064.' },
+            { title: '2. Floor Area & Setting', text: '68 sqm quiet rear-facing residential apartment in consolidated Botafogo.' },
+            { title: '3. Full Condo Amenities', text: 'Two towers (~238 units, 7 per floor) offering 24/7 concierge, garage, pool, playground, gym, BBQ, bar, themed bar, 2 party halls, lounge, and 8 elevators (2 panoramic).' },
+            { title: '4. Auction Dates and Starting Bids', text: '1st Auction: 12/14/2026 at 11:30 AM at R$ 980,000.00. 2nd Auction: 12/16/2026 at 11:30 AM starting at R$ 490,000.00 (50% reserve).' },
+            { title: '5. Court Financing Terms (CPC Art. 895)', text: 'Judicial installment proposal available: 25% down payment and balance in up to 30 monthly installments with judicial mortgage.' },
+            { title: '6. Tax Subrogation & Clear Title (CTN Art. 130)', text: 'Pre-existing property taxes subrogate into the auction proceeds under CTN Art. 130.' }
+          ]
+        },
+        faqs: [
+          { q: 'What are the auction dates and reserve prices for Rua São Clemente #262?', a: 'The 1st Auction is on 12/14/2026 at 11:30 AM at R$ 980,000.00. The 2nd Auction is on 12/16/2026 at 11:30 AM starting at 50% for R$ 490,000.00 (~R$ 7,205.88/sqm).' },
+          { q: 'What are the legal title details for Apartment 1009, Block 02?', a: '68 sqm rear-facing apartment at Rua São Clemente #262, Block 02, Botafogo. Recorded at the 3rd Land Registry under Title #54064.' },
+          { q: 'What amenities does Condomínio São Clemente Residências offer?', a: '24/7 concierge, garage, swimming pool, gym, playground, BBQ, bar, themed bar, two party rooms, lounge, and 8 elevators (2 panoramic).' },
+          { q: 'What is the market context for this property in Botafogo?', a: 'Full-amenity apartments in Botafogo trade between R$ 13,000 and R$ 17,500/sqm, compared to ~R$ 7,205.88/sqm at the 2nd Auction reserve.' },
+          { q: 'Can this apartment be purchased through court installment plans?', a: 'Yes. Under CPC Article 895, investors can propose a 25% down payment with the balance paid over up to 30 monthly installments secured by mortgage.' },
+          { q: 'How are past municipal taxes handled?', a: 'Under CTN Article 130, property taxes subrogate into the auction proceeds, delivering clear title to the purchaser.' },
+          { q: 'Why hire Soares Martins Advogados for this transaction?', a: 'We conduct full title examination on Title #54064, audit court dockets at TJRJ, guide auction bidding, and secure judicial possession.' }
+        ]
+      }
+    },
+    'copacabana-francisco-sa-38-apto-205': {
+      pt: {
+        title: 'Leilão Judicial de Apartamento em Copacabana — Rua Francisco Sá nº 38 — Apto 205',
+        subtitle: 'Rua Francisco Sá, nº 38, Apartamento 205 — Copacabana, Rio de Janeiro - RJ | 67 m² • Posto 6 / Eixo Arpoador-Ipanema • 5º Ofício RGI Matrícula 47.595 • Inscrição Imobiliária 0.553.916-8 • Avaliação Oficial: R$ 900.000,00 • 1º Leilão: 14/12/2026 às 13:00h por R$ 900.000,00 • 2º Leilão: 16/12/2026 às 13:00h com Lance Inicial de 50% por R$ 450.000,00 (~R$ 6.716,42/m² em Copacabana)',
+        address: 'Rua Francisco Sá, nº 38, Apartamento 205 — Copacabana, Rio de Janeiro - RJ',
+        p1Date: '14/12/2026 às 13:00h',
+        p2Date: '16/12/2026 às 13:00h',
+        process: 'Execução Judicial / TJRJ',
+        court: 'Tribunal de Justiça do Estado do Rio de Janeiro / Comarca da Capital',
+        iptu: '0.553.916-8',
+        rgi: '5º Ofício de Registro de Imóveis do Rio de Janeiro (Matrícula nº 47.595)',
+        val: 'R$ 900.000,00',
+        p2Val: 'R$ 450.000,00 (Lance inicial 2ª Praça - 50%)',
+        description: 'Apartamento residencial de 67 m² de área edificada correspondente à unidade 205 na valorizada Rua Francisco Sá nº 38, em Copacabana (região do Posto 6, próxima ao Arpoador e a Ipanema), Rio de Janeiro - RJ. Imóvel devidamente registrado, dimensionado e caracterizado no Cartório do 5º Ofício de Registro de Imóveis do Rio de Janeiro sob a Matrícula nº 47.595 e inscrição imobiliária municipal nº 0.553.916-8. Foi atribuído ao bem o valor judicial de R$ 900.000,00. O 1º Leilão será realizado em 14/12/2026 às 13:00h pelo valor inicial de R$ 900.000,00 e a segunda praça terá como início 50% do valor da avaliação em 16/12/2026 às 13:00h pelo valor inicial de R$ 450.000,00 (~R$ 6.716,42/m²).',
+        checklist: defaultChecklist.pt,
+        modal: {
+          title: 'Resumo Estruturado do Edital — Rua Francisco Sá nº 38 / Apto 205 (Copacabana)',
+          sections: [
+            { title: '1. Identificação Registral e Cadastral', text: 'Apartamento 205 na Rua Francisco Sá nº 38, Copacabana, Rio de Janeiro - RJ. Registrado no 5º Ofício do Registro de Imóveis da Capital sob Matrícula nº 47.595 e inscrição imobiliária IPTU nº 0.553.916-8.' },
+            { title: '2. Dimensão e Localização', text: 'Área privativa de 67 m² em localização nobre no Posto 6 de Copacabana, a poucos passos da praia, do Arpoador e da divisa com Ipanema.' },
+            { title: '3. Avaliação Oficial e Critério de Lance', text: 'Avaliação judicial atribuída de R$ 900.000,00, com segunda praça iniciando em 50% do valor da avaliação.' },
+            { title: '4. Calendário das Praças e Lances Mínimos', text: '1º Leilão: 14/12/2026 às 13:00h com valor inicial de R$ 900.000,00 (100% da avaliação). 2º Leilão: 16/12/2026 às 13:00h com início a 50% do valor da avaliação por R$ 450.000,00.' },
+            { title: '5. Parcelamento Judicial (Art. 895 do CPC)', text: 'Possibilidade legal de arrematação parcelada mediante proposta escrita: sinal mínimo de 25% (R$ 112.500,00 na 2ª praça) e saldo em até 30 parcelas mensais corrigidas com hipoteca judicial na Matrícula nº 47.595.' },
+            { title: '6. Sub-rogação Fiscal (Art. 130 do CTN)', text: 'Débitos tributários municipais e de IPTU pretéritos sub-rogam-se sobre o preço obtido na arrematação judicial, resguardando o arrematante.' }
+          ]
+        },
+        faqs: [
+          { q: 'Quais são as datas das praças e os valores para o imóvel na Rua Francisco Sá 38?', a: 'O 1º Leilão ocorre em 14/12/2026 às 13:00h pelo valor inicial de R$ 900.000,00. O 2º Leilão ocorre em 16/12/2026 às 13:00h com início a 50% do valor da avaliação por R$ 450.000,00 (~R$ 6.716,42/m²).' },
+          { q: 'Quais os dados registrais e fiscais do apartamento 205?', a: 'Imóvel de 67 m² situado na Rua Francisco Sá nº 38, Apto 205, Copacabana/RJ, matriculado sob o nº 47.595 no 5º Ofício de Registro de Imóveis (5º RGI) e cadastrado na Prefeitura sob a inscrição imobiliária nº 0.553.916-8.' },
+          { q: 'Qual o diferencial de localização da Rua Francisco Sá em Copacabana?', a: 'Fica situada no trecho residencial nobre do Posto 6, com acesso imediato à Praia de Copacabana, Parque Garota de Ipanema/Arpoador, metrô e infraestrutura completa de serviços.' },
+          { q: 'Qual o contexto de mercado para este apartamento em Copacabana?', a: 'Apartamentos no eixo Posto 6 / Rua Francisco Sá costumam ser negociados entre R$ 13.000 e R$ 17.000/m². O lance inicial de 2ª praça a ~R$ 6.716,42/m² proporciona expressiva margem econômica mediante auditoria prévia dos autos.' },
+          { q: 'É permitido parcelar a arrematação judicial deste apartamento?', a: 'Sim. Conforme o Art. 895 do CPC e observadas as regras do edital, o interessado pode apresentar proposta escrita antes do leilão com entrada mínima de 25% e saldo em até 30 parcelas mensais corrigidas.' },
+          { q: 'Como ficam os débitos de IPTU anteriores à arrematação?', a: 'Nos termos do Art. 130, parágrafo único, do CTN, os créditos tributários relativos a impostos sobre o imóvel (inscrição 0.553.916-8) sub-rogam-se sobre o respectivo preço depositado em juízo.' },
+          { q: 'Como a Soares Martins Advogados atua nesta arrematação?', a: 'Realizamos auditoria integral da Matrícula nº 47.595 no 5º RGI, levantamento fiscal da inscrição 0.553.916-8, análise processual completa no TJRJ, orientação de lances e condução pós-leilão até o registro da Carta de Arrematação e imissão na posse.' }
+        ]
+      },
+      es: {
+        title: 'Subasta Judicial de Apartamento en Copacabana — Rua Francisco Sá nº 38 — Apto 205',
+        subtitle: 'Rua Francisco Sá, nº 38, Apartamento 205 — Copacabana, Río de Janeiro - RJ | 67 m² • Posto 6 / Eje Arpoador-Ipanema • 5º Registro Matrícula 47.595 • IPTU 0.553.916-8 • Tasación Oficial: R$ 900.000,00 • 1ª Subasta: 14/12/2026 a las 13:00h por R$ 900.000,00 • 2ª Subasta: 16/12/2026 a las 13:00h con Puja Inicial al 50% por R$ 450.000,00 (~R$ 6.716,42/m² en Copacabana)',
+        address: 'Rua Francisco Sá, nº 38, Apartamento 205 — Copacabana, Río de Janeiro - RJ',
+        p1Date: '14/12/2026 a las 13:00h',
+        p2Date: '16/12/2026 a las 13:00h',
+        process: 'Ejecución Judicial / TJRJ',
+        court: 'Tribunal de Justicia del Estado de Río de Janeiro / Comarca de la Capital',
+        iptu: '0.553.916-8',
+        rgi: '5º Registro de la Propiedad Inmueble de Río de Janeiro (Matrícula nº 47.595)',
+        val: 'R$ 900.000,00',
+        p2Val: 'R$ 450.000,00 (Puja inicial 2ª Subasta - 50%)',
+        description: 'Apartamento residencial de 67 m² correspondiente a la unidad 205 en Rua Francisco Sá nº 38, Copacabana (zona Posto 6, junto a Arpoador e Ipanema), Río de Janeiro/RJ. Inscrito en el 5º RGI bajo Matrícula nº 47.595 e inscripción municipal nº 0.553.916-8. Tasación judicial oficial asignada de R$ 900.000,00. 1ª Subasta el 14/12/2026 a las 13:00h por R$ 900.000,00 y 2ª Subasta el 16/12/2026 a las 13:00h iniciando al 50% por R$ 450.000,00 (~R$ 6.716,42/m²).',
+        checklist: defaultChecklist.es,
+        modal: {
+          title: 'Resumen Estructurado del Edicto — Rua Francisco Sá nº 38 / Apto 205 (Copacabana)',
+          sections: [
+            { title: '1. Identificación Registral', text: 'Apartamento 205 en Rua Francisco Sá nº 38, Copacabana, Río de Janeiro - RJ. Matrícula nº 47.595 del 5º Registro e inscripción municipal 0.553.916-8.' },
+            { title: '2. Superficie y Ubicación', text: '67 m² en el cotizado sector Posto 6 de Copacabana, próximo a Arpoador e Ipanema.' },
+            { title: '3. Tasación Judicial', text: 'Valor oficial de R$ 900.000,00, con segunda puja iniciando al 50% de la tasación.' },
+            { title: '4. Fechas y Precios de Salida', text: '1ª Subasta: 14/12/2026 a las 13:00h por R$ 900.000,00. 2ª Subasta: 16/12/2026 a las 13:00h a partir de R$ 450.000,00 (50% de la tasación).' },
+            { title: '5. Pago Fraccionado (Art. 895 CPC)', text: 'Posibilidad de pago aplazado judicial: 25% de anticipo y saldo en hasta 30 cuotas con hipoteca judicial.' },
+            { title: '6. Subrogación Fiscal (Art. 130 CTN)', text: 'Las deudas tributarias de IPTU anteriores se cancelan con el precio de remate.' }
+          ]
+        },
+        faqs: [
+          { q: '¿Cuáles son las fechas y precios de salida para Rua Francisco Sá 38?', a: 'La 1ª Subasta es el 14/12/2026 a las 13:00h por R$ 900.000,00. La 2ª Subasta es el 16/12/2026 a las 13:00h a partir de R$ 450.000,00 (~R$ 6.716,42/m²).' },
+          { q: '¿Cuáles son los datos registrales y fiscales del apartamento 205?', a: 'Cuenta con 67 m² en Rua Francisco Sá nº 38, matriculado bajo el nº 47.595 en el 5º Registro con inscripción municipal nº 0.553.916-8.' },
+          { q: '¿Por qué destaca la ubicación en Rua Francisco Sá?', a: 'Está situada en el Posto 6 de Copacabana, a pocos pasos de la playa, Arpoador, Ipanema y el metro.' },
+          { q: '¿Cuál es el contexto de mercado en esta zona de Copacabana?', a: 'Apartamentos en Posto 6 cotizan entre R$ 13.000 y R$ 17.000/m², frente a ~R$ 6.716,42/m² en 2ª subasta.' },
+          { q: '¿Se puede abonar a plazos judicialmente?', a: 'Sí, conforme al Art. 895 del CPC: 25% de entrada y saldo en hasta 30 cuotas mensuales ajustadas con garantía hipotecaria.' },
+          { q: '¿Qué ocurre con los impuestos atrasados?', a: 'En virtud del Art. 130 del CTN, las deudas fiscales anteriores se subrogan en el precio rematado.' },
+          { q: '¿Por qué contratar a Soares Martins Advogados?', a: 'Efectuamos el análisis técnico de la Matrícula nº 47.595, auditamos el proceso en el TJRJ y gestionamos la entrega judicial de llaves.' }
+        ]
+      },
+      en: {
+        title: 'Judicial Auction of Apartment in Copacabana — Rua Francisco Sá #38 — Apt 205',
+        subtitle: 'Rua Francisco Sá, #38, Apartment 205 — Copacabana, Rio de Janeiro - RJ | 67 sqm (721 sq ft) • Posto 6 / Arpoador-Ipanema Corridor • 5th Land Registry Title #47.595 • Municipal Tax IPTU 0.553.916-8 • Official Appraisal: R$ 900,000.00 • 1st Auction: 12/14/2026 at 1:00 PM at R$ 900,000.00 • 2nd Auction: 12/16/2026 at 1:00 PM starting at 50% for R$ 450,000.00 (~R$ 6,716.42/sqm in Copacabana)',
+        address: 'Rua Francisco Sá, #38, Apt 205 — Copacabana, Rio de Janeiro - RJ',
+        p1Date: '12/14/2026 at 1:00 PM',
+        p2Date: '12/16/2026 at 1:00 PM',
+        process: 'Judicial Execution / TJRJ',
+        court: 'Court of Justice of the State of Rio de Janeiro / Capital District',
+        iptu: '0.553.916-8',
+        rgi: '5th Land Registry Office of Rio de Janeiro (Title #47.595)',
+        val: 'R$ 900,000.00',
+        p2Val: 'R$ 450,000.00 (2nd Auction starting bid - 50%)',
+        description: '67 square meter (67 sqm / 721 sq ft) residential apartment, Unit 205 at Rua Francisco Sá #38, in prime Posto 6 Copacabana near Arpoador and Ipanema, Rio de Janeiro South Zone. Duly registered and characterized before the 5th Real Estate Registry Office under Title #47.595 and municipal registration IPTU #0.553.916-8. Official court valuation assigned at R$ 900,000.00. 1st Auction on Dec 14, 2026 at 1:00 PM for R$ 900,000.00. 2nd Auction on Dec 16, 2026 at 1:00 PM starting at 50% of appraisal for R$ 450,000.00 (~R$ 6,716.42/sqm).',
+        checklist: defaultChecklist.en,
+        modal: {
+          title: 'Structured Notice Summary — Rua Francisco Sá #38 / Apt 205 (Copacabana)',
+          sections: [
+            { title: '1. Title and Cadastral Details', text: 'Apartment 205 at Rua Francisco Sá #38, Copacabana, Rio de Janeiro - RJ. 5th Land Registry Title #47.595 and IPTU #0.553.916-8.' },
+            { title: '2. Floor Area & Setting', text: '67 sqm apartment in Copacabana Posto 6, steps from the beach, Arpoador, and Ipanema.' },
+            { title: '3. Court Appraisal', text: 'Assigned official court valuation of R$ 900,000.00, with 2nd auction opening at 50% reserve.' },
+            { title: '4. Auction Dates and Starting Bids', text: '1st Auction: 12/14/2026 at 1:00 PM at R$ 900,000.00. 2nd Auction: 12/16/2026 at 1:00 PM starting at R$ 450,000.00 (50% reserve).' },
+            { title: '5. Court Financing Terms (CPC Art. 895)', text: 'Judicial installment proposal available: 25% down payment and balance in up to 30 monthly installments with judicial mortgage.' },
+            { title: '6. Tax Subrogation & Clear Title (CTN Art. 130)', text: 'Pre-existing property taxes subrogate into the auction proceeds under CTN Art. 130.' }
+          ]
+        },
+        faqs: [
+          { q: 'What are the auction dates and reserve prices for Rua Francisco Sá #38?', a: 'The 1st Auction is on 12/14/2026 at 1:00 PM at R$ 900,000.00. The 2nd Auction is on 12/16/2026 at 1:00 PM starting at 50% for R$ 450,000.00 (~R$ 6,716.42/sqm).' },
+          { q: 'What are the legal title and tax details for Apartment 205?', a: '67 sqm apartment at Rua Francisco Sá #38, Copacabana. Recorded at the 5th Land Registry under Title #47.595 with IPTU #0.553.916-8.' },
+          { q: 'What makes Rua Francisco Sá strategic in Copacabana?', a: 'Located in prime Posto 6, offering immediate access to Copacabana Beach, Arpoador, Ipanema, metro, and retail amenities.' },
+          { q: 'What is the market context for this property in Copacabana?', a: 'Apartments in Posto 6 trade between R$ 13,000 and R$ 17,000/sqm, compared to ~R$ 6,716.42/sqm at the 2nd Auction reserve.' },
+          { q: 'Can this apartment be purchased through court installment plans?', a: 'Yes. Under CPC Article 895, investors can propose a 25% down payment with the balance paid over up to 30 monthly installments secured by mortgage.' },
+          { q: 'How are past municipal taxes handled?', a: 'Under CTN Article 130, property taxes (IPTU 0.553.916-8) subrogate into the auction proceeds, delivering clear title to the purchaser.' },
+          { q: 'Why hire Soares Martins Advogados for this transaction?', a: 'We conduct full title examination on Title #47.595, audit court dockets at TJRJ, guide auction bidding, and secure judicial possession.' }
+        ]
+      }
+    },
+    'botafogo-muniz-barreto-525-apto-301': {
+      pt: {
+        title: 'Leilão Judicial de Apartamento em Botafogo — Rua Muniz Barreto nº 525 — Apto 301',
+        subtitle: 'Rua Muniz Barreto, nº 525, Apartamento 301 — Botafogo, Rio de Janeiro - RJ | 169 m² • 3 Quartos, 3 Banheiros, 1 Vaga • Prédio 4 Andares (3/Andar), Elevador • 3º Ofício RGI Matrícula 74.376 • Inscrição Imobiliária 0.695.476-2 • Avaliação Oficial: R$ 1.100.000,00 • 1º Leilão: 10/12/2026 às 11:30h por R$ 1.100.000,00 • 2º Leilão: 11/12/2026 às 11:30h com Lance Inicial de 63,64% por R$ 700.000,00 (~R$ 4.142,01/m² em Botafogo)',
+        address: 'Rua Muniz Barreto, nº 525, Apartamento 301 — Botafogo, Rio de Janeiro - RJ',
+        p1Date: '10/12/2026 às 11:30h',
+        p2Date: '11/12/2026 às 11:30h',
+        process: 'Execução Judicial / TJRJ',
+        court: 'Tribunal de Justiça do Estado do Rio de Janeiro / Comarca da Capital',
+        iptu: '0.695.476-2',
+        rgi: '3º Ofício de Registro de Imóveis do Rio de Janeiro (Matrícula nº 74.376)',
+        val: 'R$ 1.100.000,00',
+        p2Val: 'R$ 700.000,00 (Lance inicial 2ª Praça - 63,64%)',
+        description: 'Amplo apartamento residencial de 169 m² correspondente à unidade 301 na Rua Muniz Barreto nº 525, em Botafogo, Rio de Janeiro - RJ. Imóvel devidamente registrado, dimensionado e caracterizado no Cartório do 3º Ofício de Registro de Imóveis do Rio de Janeiro sob a Matrícula nº 74.376 e inscrição imobiliária municipal nº 0.695.476-2. O imóvel é composto por três quartos, 3 banheiros, sala com janela para a Rua Muniz Barreto, sala de jantar, cozinha, área e uma dependência de empregado, em bom estado de conservação. Prédio residencial com quatro andares e três apartamentos por andar, com elevador, portaria em horário comercial, monitoramento por câmeras, sem equipamentos de lazer, sendo as vagas pertencentes ao Condomínio com direito a uma por apartamento. Foi atribuído ao bem o valor judicial de R$ 1.100.000,00. O 1º Leilão será realizado em 10/12/2026 às 11:30h pelo valor inicial de R$ 1.100.000,00 e a segunda praça terá como início 63,64% do valor da avaliação em 11/12/2026 às 11:30h pelo valor inicial de R$ 700.000,00 (~R$ 4.142,01/m²).',
+        checklist: defaultChecklist.pt,
+        modal: {
+          title: 'Resumo Estruturado do Edital — Rua Muniz Barreto nº 525 / Apto 301 (Botafogo)',
+          sections: [
+            { title: '1. Identificação Registral e Cadastral', text: 'Apartamento 301 na Rua Muniz Barreto nº 525, Botafogo, Rio de Janeiro - RJ. Registrado no 3º Ofício do Registro de Imóveis da Capital sob Matrícula nº 74.376 e inscrição imobiliária IPTU nº 0.695.476-2.' },
+            { title: '2. Dimensão e Distribuição Interna', text: 'Área edificada de 169 m², composto por 3 quartos, 3 banheiros, sala com janela para a Rua Muniz Barreto, sala de jantar, cozinha, área de serviço e 1 dependência de empregado, em bom estado de conservação.' },
+            { title: '3. Características do Prédio e Vagas', text: 'Prédio residencial de 4 andares (3 apartamentos por andar), elevador, portaria em horário comercial, monitoramento por câmeras e sem área de lazer. As vagas pertencem ao Condomínio e cada unidade tem direito a 1 vaga.' },
+            { title: '4. Calendário das Praças e Lances Mínimos', text: '1º Leilão: 10/12/2026 às 11:30h com valor inicial de R$ 1.100.000,00 (100% da avaliação). 2º Leilão: 11/12/2026 às 11:30h com início a 63,64% do valor da avaliação por R$ 700.000,00.' },
+            { title: '5. Parcelamento Judicial (Art. 895 do CPC)', text: 'Possibilidade legal de arrematação parcelada mediante proposta escrita: sinal mínimo de 25% (R$ 175.000,00 na 2ª praça) e saldo em até 30 parcelas mensais corrigidas com hipoteca judicial na Matrícula nº 74.376.' },
+            { title: '6. Sub-rogação Fiscal (Art. 130 do CTN)', text: 'Débitos tributários municipais e de IPTU pretéritos sub-rogam-se sobre o preço obtido na arrematação judicial, resguardando o arrematante.' }
+          ]
+        },
+        faqs: [
+          { q: 'Quais são as datas das praças e os valores para o imóvel na Rua Muniz Barreto 525?', a: 'O 1º Leilão ocorre em 10/12/2026 às 11:30h pelo valor inicial de R$ 1.100.000,00. O 2º Leilão ocorre em 11/12/2026 às 11:30h com início a 63,64% do valor da avaliação por R$ 700.000,00 (~R$ 4.142,01/m²).' },
+          { q: 'Quais os dados registrais e fiscais do apartamento 301?', a: 'Imóvel de 169 m² situado na Rua Muniz Barreto nº 525, Apto 301, Botafogo/RJ, matriculado sob o nº 74.376 no 3º Ofício de Registro de Imóveis (3º RGI) e cadastrado na Prefeitura sob a inscrição imobiliária nº 0.695.476-2.' },
+          { q: 'Qual é a composição interna do apartamento e a estrutura do prédio?', a: 'Possui 3 quartos, 3 banheiros, sala voltada para a Rua Muniz Barreto, sala de jantar, cozinha, área e dependência de empregado em bom estado. O prédio tem 4 andares (3 por andar), elevador, portaria comercial, câmeras e direito a 1 vaga do condomínio, sem lazer.' },
+          { q: 'Qual o contexto de mercado para este apartamento em Botafogo?', a: 'Imóveis amplos de 3 quartos com vaga na região de Botafogo costumam ser negociados entre R$ 9.500 e R$ 13.500/m². O lance inicial de 2ª praça a ~R$ 4.142,01/m² apresenta relevante margem econômica mediante auditoria prévia dos autos.' },
+          { q: 'É permitido parcelar a arrematação judicial deste apartamento?', a: 'Sim. Conforme o Art. 895 do CPC e observadas as regras do edital, o interessado pode apresentar proposta escrita antes do leilão com entrada mínima de 25% e saldo em até 30 parcelas mensais corrigidas.' },
+          { q: 'Como ficam os débitos de IPTU anteriores à arrematação?', a: 'Nos termos do Art. 130, parágrafo único, do CTN, os créditos tributários relativos a impostos sobre o imóvel (inscrição 0.695.476-2) sub-rogam-se sobre o respectivo preço depositado em juízo.' },
+          { q: 'Como a Soares Martins Advogados atua nesta arrematação?', a: 'Realizamos auditoria integral da Matrícula nº 74.376 no 3º RGI, levantamento fiscal da inscrição 0.695.476-2, análise processual completa no TJRJ, orientação de lances e condução pós-leilão até a imissão na posse.' }
+        ]
+      },
+      es: {
+        title: 'Subasta Judicial de Apartamento en Botafogo — Rua Muniz Barreto nº 525 — Apto 301',
+        subtitle: 'Rua Muniz Barreto, nº 525, Apartamento 301 — Botafogo, Río de Janeiro - RJ | 169 m² • 3 Dormitorios, 3 Baños, 1 Plaza • Edificio 4 Plantas, Ascensor • 3º Registro Matrícula 74.376 • IPTU 0.695.476-2 • Tasación Oficial: R$ 1.100.000,00 • 1ª Subasta: 10/12/2026 a las 11:30h por R$ 1.100.000,00 • 2ª Subasta: 11/12/2026 a las 11:30h al 63,64% por R$ 700.000,00 (~R$ 4.142,01/m²)',
+        address: 'Rua Muniz Barreto, nº 525, Apartamento 301 — Botafogo, Río de Janeiro - RJ',
+        p1Date: '10/12/2026 a las 11:30h',
+        p2Date: '11/12/2026 a las 11:30h',
+        process: 'Ejecución Judicial / TJRJ',
+        court: 'Tribunal de Justicia del Estado de Río de Janeiro / Comarca de la Capital',
+        iptu: '0.695.476-2',
+        rgi: '3º Registro de la Propiedad Inmueble de Río de Janeiro (Matrícula nº 74.376)',
+        val: 'R$ 1.100.000,00',
+        p2Val: 'R$ 700.000,00 (Puja inicial 2ª Subasta - 63,64%)',
+        description: 'Amplio apartamento residencial de 169 m² correspondiente a la unidad 301 en Rua Muniz Barreto nº 525, Botafogo, Río de Janeiro/RJ. Inscrito en el 3º RGI bajo Matrícula nº 74.376 e inscripción municipal nº 0.695.476-2. Consta de 3 dormitorios, 3 baños, salón con ventana a Rua Muniz Barreto, comedor, cocina, zona de lavado y dependencia de servicio, en buen estado. Edificio de 4 plantas (3 viviendas por planta) con ascensor, portería en horario comercial, cámaras y 1 plaza de garaje del condominio (sin áreas de ocio). Tasación judicial de R$ 1.100.000,00. 1ª Subasta el 10/12/2026 a las 11:30h por R$ 1.100.000,00 y 2ª Subasta el 11/12/2026 a las 11:30h iniciando al 63,64% por R$ 700.000,00 (~R$ 4.142,01/m²).',
+        checklist: defaultChecklist.es,
+        modal: {
+          title: 'Resumen Estructurado del Edicto — Rua Muniz Barreto nº 525 / Apto 301 (Botafogo)',
+          sections: [
+            { title: '1. Identificación Registral', text: 'Apartamento 301 en Rua Muniz Barreto nº 525, Botafogo, Río de Janeiro - RJ. Matrícula nº 74.376 del 3º Registro e inscripción municipal 0.695.476-2.' },
+            { title: '2. Superficie y Distribución', text: '169 m² con 3 dormitorios, 3 baños, salón exterior, comedor, cocina, zona de servicio y dormitorio de servicio en buen estado.' },
+            { title: '3. Edificio y Garaje', text: 'Edificio de 4 plantas (3 por planta), ascensor, portería comercial, videovigilancia y 1 plaza de garaje perteneciente al condominio.' },
+            { title: '4. Fechas y Precios de Salida', text: '1ª Subasta: 10/12/2026 a las 11:30h por R$ 1.100.000,00. 2ª Subasta: 11/12/2026 a las 11:30h desde R$ 700.000,00 (63,64% de la tasación).' },
+            { title: '5. Pago Fraccionado (Art. 895 CPC)', text: 'Posibilidad de pago aplazado judicial: 25% de anticipo y saldo en hasta 30 cuotas con hipoteca judicial.' },
+            { title: '6. Subrogación Fiscal (Art. 130 CTN)', text: 'Las deudas tributarias de IPTU anteriores se cancelan con el precio de remate.' }
+          ]
+        },
+        faqs: [
+          { q: '¿Cuáles son las fechas y precios de salida para Rua Muniz Barreto 525?', a: 'La 1ª Subasta es el 10/12/2026 a las 11:30h por R$ 1.100.000,00. La 2ª Subasta es el 11/12/2026 a las 11:30h a partir de R$ 700.000,00 (~R$ 4.142,01/m²).' },
+          { q: '¿Cuáles son los datos registrales y fiscales del apartamento 301?', a: 'Cuenta con 169 m² en Rua Muniz Barreto nº 525, matriculado bajo el nº 74.376 en el 3º Registro con inscripción municipal nº 0.695.476-2.' },
+          { q: '¿Cómo es la distribución del apartamento y del edificio?', a: '3 dormitorios, 3 baños, salón exterior, comedor, cocina, área de servicio y dependencia. Edificio de 4 plantas con ascensor, cámaras y 1 plaza de garaje.' },
+          { q: '¿Cuál es el contexto de mercado en Botafogo?', a: 'Viviendas amplias de 3 dormitorios en Botafogo cotizan entre R$ 9.500 y R$ 13.500/m², frente a ~R$ 4.142,01/m² en 2ª subasta.' },
+          { q: '¿Se puede abonar a plazos judicialmente?', a: 'Sí, conforme al Art. 895 del CPC: 25% de entrada y saldo en hasta 30 cuotas mensuales ajustadas con garantía hipotecaria.' },
+          { q: '¿Qué ocurre con los impuestos atrasados?', a: 'En virtud del Art. 130 del CTN, las deudas fiscales anteriores se subrogan en el precio rematado.' },
+          { q: '¿Por qué contratar a Soares Martins Advogados?', a: 'Efectuamos el análisis técnico de la Matrícula nº 74.376, auditamos el proceso en el TJRJ y gestionamos la entrega judicial de llaves.' }
+        ]
+      },
+      en: {
+        title: 'Judicial Auction of Apartment in Botafogo — Rua Muniz Barreto #525 — Apt 301',
+        subtitle: 'Rua Muniz Barreto, #525, Apartment 301 — Botafogo, Rio de Janeiro - RJ | 169 sqm (1,819 sq ft) • 3 Bedrooms, 3 Bathrooms, 1 Parking Space • 4-Story Building w/ Elevator • 3rd Land Registry Title #74.376 • IPTU 0.695.476-2 • Official Appraisal: R$ 1,100,000.00 • 1st Auction: 12/10/2026 at 11:30 AM at R$ 1,100,000.00 • 2nd Auction: 12/11/2026 at 11:30 AM starting at 63.64% for R$ 700,000.00 (~R$ 4,142.01/sqm)',
+        address: 'Rua Muniz Barreto, #525, Apt 301 — Botafogo, Rio de Janeiro - RJ',
+        p1Date: '12/10/2026 at 11:30 AM',
+        p2Date: '12/11/2026 at 11:30 AM',
+        process: 'Judicial Execution / TJRJ',
+        court: 'Court of Justice of the State of Rio de Janeiro / Capital District',
+        iptu: '0.695.476-2',
+        rgi: '3rd Land Registry Office of Rio de Janeiro (Title #74.376)',
+        val: 'R$ 1,100,000.00',
+        p2Val: 'R$ 700,000.00 (2nd Auction starting bid - 63.64%)',
+        description: 'Spacious 169 square meter (169 sqm / 1,819 sq ft) residential apartment, Unit 301 at Rua Muniz Barreto #525, in Botafogo, Rio de Janeiro South Zone. Duly registered and characterized before the 3rd Real Estate Registry Office under Title #74.376 and municipal registration IPTU #0.695.476-2. Features 3 bedrooms, 3 bathrooms, living room facing Rua Muniz Barreto, dining room, kitchen, service area, and staff quarters, in good condition. 4-story residential building with 3 apartments per floor, elevator, business-hours doorman, security cameras, no leisure amenities, and 1 condominium-owned parking space per unit. Court appraisal assigned at R$ 1,100,000.00. 1st Auction on Dec 10, 2026 at 11:30 AM for R$ 1,100,000.00. 2nd Auction on Dec 11, 2026 at 11:30 AM starting at 63.64% for R$ 700,000.00 (~R$ 4,142.01/sqm).',
+        checklist: defaultChecklist.en,
+        modal: {
+          title: 'Structured Notice Summary — Rua Muniz Barreto #525 / Apt 301 (Botafogo)',
+          sections: [
+            { title: '1. Title and Cadastral Details', text: 'Apartment 301 at Rua Muniz Barreto #525, Botafogo, Rio de Janeiro - RJ. 3rd Land Registry Title #74.376 and IPTU #0.695.476-2.' },
+            { title: '2. Floor Area & Interior Layout', text: '169 sqm with 3 bedrooms, 3 bathrooms, street-facing living room, dining room, kitchen, laundry area, and staff quarters in good condition.' },
+            { title: '3. Building & Parking Specs', text: '4-story residential building (3 units per floor) with elevator, daytime concierge, CCTV monitoring, no leisure facilities, and 1 condo-owned parking space per unit.' },
+            { title: '4. Auction Dates and Starting Bids', text: '1st Auction: 12/10/2026 at 11:30 AM at R$ 1,100,000.00. 2nd Auction: 12/11/2026 at 11:30 AM starting at R$ 700,000.00 (63.64% reserve).' },
+            { title: '5. Court Financing Terms (CPC Art. 895)', text: 'Judicial installment proposal available: 25% down payment and balance in up to 30 monthly installments with judicial mortgage.' },
+            { title: '6. Tax Subrogation & Clear Title (CTN Art. 130)', text: 'Pre-existing property taxes subrogate into the auction proceeds under CTN Art. 130.' }
+          ]
+        },
+        faqs: [
+          { q: 'What are the auction dates and reserve prices for Rua Muniz Barreto #525?', a: 'The 1st Auction is on 12/10/2026 at 11:30 AM at R$ 1,100,000.00. The 2nd Auction is on 12/11/2026 at 11:30 AM starting at 63.64% for R$ 700,000.00 (~R$ 4,142.01/sqm).' },
+          { q: 'What are the legal title and tax details for Apartment 301?', a: '169 sqm apartment at Rua Muniz Barreto #525, Botafogo. Recorded at the 3rd Land Registry under Title #74.376 with IPTU #0.695.476-2.' },
+          { q: 'What are the interior and building features?', a: '3 bedrooms, 3 bathrooms, street-facing living room, dining room, kitchen, laundry, and staff quarters. 4-story building with elevator, CCTV, daytime doorman, and 1 parking spot.' },
+          { q: 'What is the market context for this property in Botafogo?', a: 'Large 3-bedroom apartments in Botafogo trade between R$ 9,500 and R$ 13,500/sqm, compared to ~R$ 4,142.01/sqm at the 2nd Auction reserve.' },
+          { q: 'Can this apartment be purchased through court installment plans?', a: 'Yes. Under CPC Article 895, investors can propose a 25% down payment with the balance paid over up to 30 monthly installments secured by mortgage.' },
+          { q: 'How are past municipal taxes handled?', a: 'Under CTN Article 130, property taxes (IPTU 0.695.476-2) subrogate into the auction proceeds, delivering clear title to the purchaser.' },
+          { q: 'Why hire Soares Martins Advogados for this transaction?', a: 'We conduct full title examination on Title #74.376, audit court dockets at TJRJ, guide auction bidding, and secure judicial possession.' }
+        ]
+      }
+    },
+    'humaita-desembargador-burle-55-apto-302': {
+      pt: {
+        title: 'Leilão Judicial de Apartamento no Humaitá — Rua Desembargador Burle nº 55 — Apto 302',
+        subtitle: 'Rua Desembargador Burle, nº 55, Apartamento 302 — Humaitá, Rio de Janeiro - RJ | 150 m² • Posição de Fundos • Edificação de 3 Andares (Sem Lazer/Garagem/Portaria) • 3º Ofício RGI Matrícula 64253 • Inscrição Imobiliária 1.279116-6 • Avaliação Oficial: R$ 1.600.000,00 • 1º Leilão: 27/01/2026 às 11:30h por R$ 1.600.000,00 • 2º Leilão: 29/01/2026 às 11:30h com Lance Inicial de 50% por R$ 800.000,00 (~R$ 5.333,33/m² no Humaitá)',
+        address: 'Rua Desembargador Burle, nº 55, Apartamento 302 — Humaitá, Rio de Janeiro - RJ',
+        p1Date: '27/01/2026 às 11:30h',
+        p2Date: '29/01/2026 às 11:30h',
+        process: 'Execução Judicial / TJRJ',
+        court: 'Tribunal de Justiça do Estado do Rio de Janeiro / Comarca da Capital',
+        iptu: '1.279116-6',
+        rgi: '3º Ofício de Registro de Imóveis do Rio de Janeiro (Matrícula nº 64253)',
+        val: 'R$ 1.600.000,00',
+        p2Val: 'R$ 800.000,00 (Lance inicial 2ª Praça - 50%)',
+        description: 'Amplo apartamento residencial de 150 m² de área, posição de fundos, correspondente à unidade 302 na Rua Desembargador Burle nº 55, no Humaitá, Zona Sul do Rio de Janeiro - RJ. Imóvel devidamente registrado, dimensionado e caracterizado no Cartório do 3º Ofício de Registro de Imóveis do Rio de Janeiro sob a Matrícula nº 64253 e inscrição imobiliária municipal nº 1.279116-6. A edificação é composta por três andares, sem estrutura de lazer ou garagem, não havendo serviço de portaria. Foi atribuído ao bem o valor judicial de R$ 1.600.000,00. O 1º Leilão será realizado em 27/01/2026 às 11:30h pelo valor inicial de R$ 1.600.000,00 e a segunda praça terá como início 50% do valor da avaliação em 29/01/2026 às 11:30h pelo valor inicial de R$ 800.000,00 (~R$ 5.333,33/m²).',
+        checklist: defaultChecklist.pt,
+        modal: {
+          title: 'Resumo Estruturado do Edital — Rua Desembargador Burle nº 55 / Apto 302 (Humaitá)',
+          sections: [
+            { title: '1. Identificação Registral e Cadastral', text: 'Apartamento 302 na Rua Desembargador Burle nº 55, Humaitá, Rio de Janeiro - RJ. Registrado no 3º Ofício do Registro de Imóveis da Capital sob Matrícula nº 64253 e inscrição imobiliária IPTU nº 1.279116-6.' },
+            { title: '2. Dimensão e Posição', text: 'Área ampla de 150 m², posição de fundos, proporcionando tranquilidade em via residencial reservada do Humaitá.' },
+            { title: '3. Características da Edificação', text: 'Edificação residencial de três andares, sem estrutura de lazer ou garagem, não havendo serviço de portaria.' },
+            { title: '4. Calendário das Praças e Lances Mínimos', text: '1º Leilão: 27/01/2026 às 11:30h com valor inicial de R$ 1.600.000,00 (100% da avaliação). 2º Leilão: 29/01/2026 às 11:30h com início a 50% do valor da avaliação por R$ 800.000,00.' },
+            { title: '5. Parcelamento Judicial (Art. 895 do CPC)', text: 'Possibilidade legal de arrematação parcelada mediante proposta escrita: sinal mínimo de 25% (R$ 200.000,00 na 2ª praça) e saldo em até 30 parcelas mensais corrigidas com hipoteca judicial na Matrícula nº 64253.' },
+            { title: '6. Sub-rogação Fiscal (Art. 130 do CTN)', text: 'Débitos tributários municipais e de IPTU pretéritos sub-rogam-se sobre o preço obtido na arrematação judicial, resguardando o arrematante.' }
+          ]
+        },
+        faqs: [
+          { q: 'Quais são as datas das praças e os valores para o imóvel na Rua Desembargador Burle 55?', a: 'O 1º Leilão ocorre em 27/01/2026 às 11:30h pelo valor inicial de R$ 1.600.000,00. O 2º Leilão ocorre em 29/01/2026 às 11:30h com início a 50% do valor da avaliação por R$ 800.000,00 (~R$ 5.333,33/m²).' },
+          { q: 'Quais os dados registrais e fiscais do apartamento 302?', a: 'Imóvel de 150 m², posição de fundos, situado na Rua Desembargador Burle nº 55, Apto 302, Humaitá/RJ, matriculado sob o nº 64253 no 3º Ofício de Registro de Imóveis (3º RGI) e cadastrado na Prefeitura sob a inscrição imobiliária nº 1.279116-6.' },
+          { q: 'Quais são as características do prédio no Humaitá?', a: 'A edificação é composta por três andares, sem estrutura de lazer ou garagem, e não dispõe de serviço de portaria, favorecendo cota condominial reduzida.' },
+          { q: 'Qual o contexto de mercado para este apartamento no Humaitá?', a: 'Apartamentos amplos no Humaitá costumam ser negociados entre R$ 9.500 e R$ 13.500/m². O lance inicial de 2ª praça a ~R$ 5.333,33/m² oferece atrativa margem econômica mediante auditoria prévia dos autos.' },
+          { q: 'É permitido parcelar a arrematação judicial deste apartamento?', a: 'Sim. Conforme o Art. 895 do CPC e observadas as regras do edital, o interessado pode apresentar proposta escrita antes do leilão com entrada mínima de 25% e saldo em até 30 parcelas mensais corrigidas.' },
+          { q: 'Como ficam os débitos de IPTU anteriores à arrematação?', a: 'Nos termos do Art. 130, parágrafo único, do CTN, os créditos tributários relativos a impostos sobre o imóvel (inscrição 1.279116-6) sub-rogam-se sobre o respectivo preço depositado em juízo.' },
+          { q: 'Como a Soares Martins Advogados atua nesta arrematação?', a: 'Realizamos auditoria integral da Matrícula nº 64253 no 3º RGI, levantamento fiscal da inscrição 1.279116-6, análise processual completa no TJRJ, orientação de lances e condução pós-leilão até a imissão na posse.' }
+        ]
+      },
+      es: {
+        title: 'Subasta Judicial de Apartamento en Humaitá — Rua Desembargador Burle nº 55 — Apto 302',
+        subtitle: 'Rua Desembargador Burle, nº 55, Apartamento 302 — Humaitá, Río de Janeiro - RJ | 150 m² • Orientación Interior • Edificio de 3 Plantas (Sin Ocio/Garaje/Portería) • 3º Registro Matrícula 64253 • IPTU 1.279116-6 • Tasación Oficial: R$ 1.600.000,00 • 1ª Subasta: 27/01/2026 a las 11:30h por R$ 1.600.000,00 • 2ª Subasta: 29/01/2026 a las 11:30h al 50% por R$ 800.000,00 (~R$ 5.333,33/m²)',
+        address: 'Rua Desembargador Burle, nº 55, Apartamento 302 — Humaitá, Río de Janeiro - RJ',
+        p1Date: '27/01/2026 a las 11:30h',
+        p2Date: '29/01/2026 a las 11:30h',
+        process: 'Ejecución Judicial / TJRJ',
+        court: 'Tribunal de Justicia del Estado de Río de Janeiro / Comarca de la Capital',
+        iptu: '1.279116-6',
+        rgi: '3º Registro de la Propiedad Inmueble de Río de Janeiro (Matrícula nº 64253)',
+        val: 'R$ 1.600.000,00',
+        p2Val: 'R$ 800.000,00 (Puja inicial 2ª Subasta - 50%)',
+        description: 'Amplio apartamento residencial de 150 m², orientación posterior, unidad 302 en Rua Desembargador Burle nº 55, Humaitá, Río de Janeiro/RJ. Inscrito en el 3º RGI bajo Matrícula nº 64253 e inscripción municipal nº 1.279116-6. Edificio de tres plantas, sin áreas de ocio, sin garaje y sin portería. Tasación judicial asignada de R$ 1.600.000,00. 1ª Subasta el 27/01/2026 a las 11:30h por R$ 1.600.000,00 y 2ª Subasta el 29/01/2026 a las 11:30h al 50% por R$ 800.000,00 (~R$ 5.333,33/m²).',
+        checklist: defaultChecklist.es,
+        modal: {
+          title: 'Resumen Estructurado del Edicto — Rua Desembargador Burle nº 55 / Apto 302 (Humaitá)',
+          sections: [
+            { title: '1. Identificación Registral', text: 'Apartamento 302 en Rua Desembargador Burle nº 55, Humaitá, Río de Janeiro - RJ. Matrícula nº 64253 del 3º Registro e inscripción municipal 1.279116-6.' },
+            { title: '2. Superficie y Orientación', text: '150 m² con orientación interior tranquila en calle arbolada de Humaitá.' },
+            { title: '3. Edificio', text: 'Edificio de 3 plantas sin instalaciones de ocio, sin garaje y sin servicio de portería.' },
+            { title: '4. Fechas y Precios de Salida', text: '1ª Subasta: 27/01/2026 a las 11:30h por R$ 1.600.000,00. 2ª Subasta: 29/01/2026 a las 11:30h desde R$ 800.000,00 (50% de la tasación).' },
+            { title: '5. Pago Fraccionado (Art. 895 CPC)', text: 'Posibilidad de pago aplazado judicial: 25% de anticipo y saldo en hasta 30 cuotas con hipoteca judicial.' },
+            { title: '6. Subrogación Fiscal (Art. 130 CTN)', text: 'Las deudas tributarias de IPTU anteriores se cancelan con el precio de remate.' }
+          ]
+        },
+        faqs: [
+          { q: '¿Cuáles son las fechas y precios de salida para Rua Desembargador Burle 55?', a: 'La 1ª Subasta es el 27/01/2026 a las 11:30h por R$ 1.600.000,00. La 2ª Subasta es el 29/01/2026 a las 11:30h a partir de R$ 800.000,00 (~R$ 5.333,33/m²).' },
+          { q: '¿Cuáles son los datos registrales y fiscales del apartamento 302?', a: 'Cuenta con 150 m² orientación posterior en Rua Desembargador Burle nº 55, matriculado bajo el nº 64253 en el 3º Registro con inscripción municipal nº 1.279116-6.' },
+          { q: '¿Cómo es la edificación?', a: 'Edificio residencial de tres plantas sin áreas de ocio, sin garaje y sin portería.' },
+          { q: '¿Cuál es el contexto de mercado en Humaitá?', a: 'Viviendas amplias en Humaitá cotizan entre R$ 9.500 y R$ 13.500/m², frente a ~R$ 5.333,33/m² en 2ª subasta.' },
+          { q: '¿Se puede abonar a plazos judicialmente?', a: 'Sí, conforme al Art. 895 del CPC: 25% de entrada y saldo en hasta 30 cuotas mensuales ajustadas con garantía hipotecaria.' },
+          { q: '¿Qué ocurre con los impuestos atrasados?', a: 'En virtud del Art. 130 del CTN, las deudas fiscales anteriores se subrogan en el precio rematado.' },
+          { q: '¿Por qué contratar a Soares Martins Advogados?', a: 'Efectuamos el análisis técnico de la Matrícula nº 64253, auditamos el proceso en el TJRJ y gestionamos la entrega judicial de llaves.' }
+        ]
+      },
+      en: {
+        title: 'Judicial Auction of Apartment in Humaitá — Rua Desembargador Burle #55 — Apt 302',
+        subtitle: 'Rua Desembargador Burle, #55, Apartment 302 — Humaitá, Rio de Janeiro - RJ | 150 sqm (1,615 sq ft) • Rear-Facing • 3-Story Building (No Leisure/Garage/Concierge) • 3rd Land Registry Title #64253 • IPTU 1.279116-6 • Official Appraisal: R$ 1,600,000.00 • 1st Auction: 01/27/2026 at 11:30 AM at R$ 1,600,000.00 • 2nd Auction: 01/29/2026 at 11:30 AM starting at 50% for R$ 800,000.00 (~R$ 5,333.33/sqm)',
+        address: 'Rua Desembargador Burle, #55, Apt 302 — Humaitá, Rio de Janeiro - RJ',
+        p1Date: '01/27/2026 at 11:30 AM',
+        p2Date: '01/29/2026 at 11:30 AM',
+        process: 'Judicial Execution / TJRJ',
+        court: 'Court of Justice of the State of Rio de Janeiro / Capital District',
+        iptu: '1.279116-6',
+        rgi: '3rd Land Registry Office of Rio de Janeiro (Title #64253)',
+        val: 'R$ 1,600,000.00',
+        p2Val: 'R$ 800,000.00 (2nd Auction starting bid - 50%)',
+        description: 'Spacious quiet rear-facing 150 square meter (150 sqm / 1,615 sq ft) residential apartment, Unit 302 at Rua Desembargador Burle #55, in Humaitá, Rio de Janeiro South Zone. Duly recorded before the 3rd Real Estate Registry Office under Title #64253 and municipal tax IPTU #1.279116-6. Three-story residential building with no leisure facilities, no garage, and no concierge service. Official court appraisal assigned at R$ 1,600,000.00. 1st Auction on Jan 27, 2026 at 11:30 AM for R$ 1,600,000.00. 2nd Auction on Jan 29, 2026 at 11:30 AM starting at 50% for R$ 800,000.00 (~R$ 5,333.33/sqm).',
+        checklist: defaultChecklist.en,
+        modal: {
+          title: 'Structured Notice Summary — Rua Desembargador Burle #55 / Apt 302 (Humaitá)',
+          sections: [
+            { title: '1. Title and Cadastral Details', text: 'Apartment 302 at Rua Desembargador Burle #55, Humaitá, Rio de Janeiro - RJ. 3rd Land Registry Title #64253 and IPTU #1.279116-6.' },
+            { title: '2. Floor Area & Setting', text: '150 sqm quiet rear-facing residential apartment on a leafy street in Humaitá.' },
+            { title: '3. Building Characteristics', text: 'Three-story building with no leisure facilities, no parking garage, and no concierge service.' },
+            { title: '4. Auction Dates and Starting Bids', text: '1st Auction: 01/27/2026 at 11:30 AM at R$ 1,600,000.00. 2nd Auction: 01/29/2026 at 11:30 AM starting at R$ 800,000.00 (50% reserve).' },
+            { title: '5. Court Financing Terms (CPC Art. 895)', text: 'Judicial installment proposal available: 25% down payment and balance in up to 30 monthly installments with judicial mortgage.' },
+            { title: '6. Tax Subrogation & Clear Title (CTN Art. 130)', text: 'Pre-existing property taxes subrogate into the auction proceeds under CTN Art. 130.' }
+          ]
+        },
+        faqs: [
+          { q: 'What are the auction dates and reserve prices for Rua Desembargador Burle #55?', a: 'The 1st Auction is on 01/27/2026 at 11:30 AM at R$ 1,600,000.00. The 2nd Auction is on 01/29/2026 at 11:30 AM starting at 50% for R$ 800,000.00 (~R$ 5,333.33/sqm).' },
+          { q: 'What are the legal title and tax details for Apartment 302?', a: '150 sqm rear-facing apartment at Rua Desembargador Burle #55, Humaitá. Recorded at the 3rd Land Registry under Title #64253 with IPTU #1.279116-6.' },
+          { q: 'What are the building features?', a: 'Three-story residential walk-up building with no leisure amenities, no garage, and no concierge service.' },
+          { q: 'What is the market context for this property in Humaitá?', a: 'Large apartments in Humaitá trade between R$ 9,500 and R$ 13,500/sqm, compared to ~R$ 5,333.33/sqm at the 2nd Auction reserve.' },
+          { q: 'Can this apartment be purchased through court installment plans?', a: 'Yes. Under CPC Article 895, investors can propose a 25% down payment with the balance paid over up to 30 monthly installments secured by mortgage.' },
+          { q: 'How are past municipal taxes handled?', a: 'Under CTN Article 130, property taxes (IPTU 1.279116-6) subrogate into the auction proceeds, delivering clear title to the purchaser.' },
+          { q: 'Why hire Soares Martins Advogados for this transaction?', a: 'We conduct full title examination on Title #64253, audit court dockets at TJRJ, guide auction bidding, and secure judicial possession.' }
+        ]
+      }
     }
   };
 
