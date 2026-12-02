@@ -178,6 +178,17 @@ const pageTranslations: Record<string, any> = {
     ctaFooterNote: 'Atendimento presencial em Ipanema/RJ e suporte jurídico virtual para todo o Brasil.',
     auctionItems: [
       {
+        tag: 'Residencial • Leblon (RJ)',
+        title: 'Leilão Judicial de Apartamento no Leblon — Rua Capitão Cesar de Andrade nº 168 — Apto 1104',
+        desc: 'Apartamento residencial de 62 metros quadrados (62 m²) privativos e 1 vaga de garagem, correspondente à unidade 1104 localizada no 11º pavimento de edifício de médio-alto padrão construído em 1970, na Rua Capitão Cesar de Andrade nº 168, no Leblon, Zona Sul do Rio de Janeiro/RJ. Posição elevada garantindo melhor insolação, ventilação e vista. Registrado no Cartório do 2º Ofício de Registro de Imóveis (2º RGI) sob Matrícula nº 28701 e inscrição imobiliária municipal nº 0.981.035-9. Avaliação judicial oficial de R$ 1.650.000,00. 1º Leilão em 14/12/2026 às 12:30h por R$ 1.650.000,00 e 2º Leilão em 16/12/2026 às 12:30h com início a 50% do valor da avaliação por R$ 825.000,00 (~R$ 13.306,45/m² no Leblon).',
+        p1Label: '1ª Praça (14/12/2026):',
+        p1Val: 'R$ 1.650.000,00',
+        p2Label: '2ª Praça (16/12/2026):',
+        p2Val: 'R$ 825.000,00 (50% da avaliação)',
+        link: '/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/leblon/apartamento/rua-capitao-cesar-de-andrade-168-apto-1104/',
+        waText: 'Ol%C3%A1,%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20o%20leil%C3%A3o%20do%20apartamento%201104%20na%20Rua%20Capit%C3%A3o%20Cesar%20de%20Andrade%20168%20no%20Leblon%20-%20RJ.'
+      },
+      {
         tag: 'Residencial • Tijuca (RJ)',
         title: 'Leilão Judicial de Apartamento na Tijuca — Rua São Miguel nº 335 — Bloco 2, Apto 205',
         desc: 'Apartamento residencial de 65 metros quadrados (65 m²), posição frente, com 1 vaga de garagem, correspondente à unidade 205 do Bloco 2 do Condomínio Village São Miguel (ano 1981), na Rua São Miguel nº 335, Tijuca, Zona Norte do Rio de Janeiro/RJ. Condomínio com portaria 24h, elevador, academia, piscina, playground e salão de festas. Registrado no Cartório do 11º Ofício de Registro de Imóveis (11º RGI) sob Matrícula nº 37.466 e inscrição imobiliária municipal nº 1.505.692-2. Avaliação judicial oficial de R$ 250.000,00. 1º Leilão em 15/12/2026 às 17:00h por R$ 250.000,00 e 2º Leilão em 17/12/2026 às 17:00h com início a 50% do valor da avaliação por R$ 125.000,00 (~R$ 1.923,08/m² na Tijuca).',
@@ -1484,6 +1495,17 @@ const pageTranslations: Record<string, any> = {
     ctaFooterNote: 'Atención presencial en Ipanema/RJ y soporte jurídico virtual para todo Brasil.',
     auctionItems: [
       {
+        tag: 'Residencial • Leblon (RJ)',
+        title: 'Subasta Judicial de Apartamento en Leblon — Rua Capitão Cesar de Andrade nº 168 — Apto 1104',
+        desc: 'Apartamento residencial de 62 metros cuadrados (62 m²) privados con 1 plaza de garaje, unidad 1104 ubicada en la planta 11 de edificio construido en 1970 (estándar medio-alto), situado en Rua Capitão Cesar de Andrade nº 168, Leblon, Río de Janeiro/RJ. Planta elevada con mejor insolación, ventilación y vistas. Inscrito en el 2º Registro bajo Matrícula nº 28701 e IPTU nº 0.981.035-9. Tasación judicial de R$ 1.650.000,00. 1ª Subasta el 14/12/2026 a las 12:30h por R$ 1.650.000,00 y 2ª Subasta el 16/12/2026 a las 12:30h al 50% por R$ 825.000,00 (~R$ 13.306,45/m²).',
+        p1Label: '1ª Subasta (14/12/2026):',
+        p1Val: 'R$ 1.650.000,00',
+        p2Label: '2ª Subasta (16/12/2026):',
+        p2Val: 'R$ 825.000,00 (50% de la tasación)',
+        link: '/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/leblon/apartamento/rua-capitao-cesar-de-andrade-168-apto-1104/',
+        waText: 'Hola,%20quisiera%20informaci%C3%B3n%20sobre%20la%20subasta%20del%20apartamento%201104%20en%20Rua%20Capit%C3%A3o%20Cesar%20de%20Andrade%20168%20en%20Leblon%20-%20R%C3%ADo%20de%20Janeiro.'
+      },
+      {
         tag: 'Residencial • Tijuca (RJ)',
         title: 'Subasta Judicial de Apartamento en Tijuca — Rua São Miguel nº 335 — Bloque 2, Apto 205',
         desc: 'Apartamento residencial de 65 metros cuadrados (65 m²), orientación frontal, con 1 plaza de garaje, unidad 205 del Bloque 2 en Condominio Village São Miguel (1981), Rua São Miguel nº 335, Tijuca, Río de Janeiro/RJ. Cuenta con portería 24h, ascensor, gimnasio, piscina, parque infantil y salón de fiestas. Inscrito en el 11º Registro bajo Matrícula nº 37.466 e IPTU nº 1.505.692-2. Tasación judicial de R$ 250.000,00. 1ª Subasta el 15/12/2026 a las 17:00h por R$ 250.000,00 y 2ª Subasta el 17/12/2026 a las 17:00h al 50% por R$ 125.000,00 (~R$ 1.923,08/m²).',
@@ -2767,6 +2789,17 @@ const pageTranslations: Record<string, any> = {
     ctaEmailButton: 'Send Corporate Email',
     ctaFooterNote: 'In-person consultation in Ipanema/RJ and virtual legal support throughout Brazil.',
     auctionItems: [
+      {
+        tag: 'Residential • Leblon (RJ)',
+        title: 'Judicial Auction of Apartment in Leblon — Rua Capitão Cesar de Andrade #168 — Apt 1104',
+        desc: '62 square meter (62 sqm / 667 sq ft) private-area residential apartment with 1 parking space, Unit 1104 on the 11th floor of a 1970 upper-middle standard building at Rua Capitão Cesar de Andrade #168, Leblon, Rio de Janeiro South Zone. Elevated floor provides superior sunlight, airflow, and views. Recorded at the 2nd Real Estate Registry under Title #28701 and IPTU #0.981.035-9. Court appraisal of R$ 1,650,000.00. 1st Auction on 12/14/2026 at 12:30 PM at R$ 1,650,000.00 and 2nd Auction on 12/16/2026 at 12:30 PM starting at 50% for R$ 825,000.00 (~R$ 13,306.45/sqm).',
+        p1Label: '1st Auction (12/14/2026):',
+        p1Val: 'R$ 1,650,000.00',
+        p2Label: '2nd Auction (12/16/2026):',
+        p2Val: 'R$ 825,000.00 (50% reserve bid)',
+        link: '/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/leblon/apartamento/rua-capitao-cesar-de-andrade-168-apto-1104/',
+        waText: 'Hello,%20I%20would%20like%20information%20about%20the%20apartment%20auction%20at%20Rua%20Capitao%20Cesar%20de%20Andrade%20168%20Apt%201104%20in%20Leblon%20-%20Rio%20de%20Janeiro.'
+      },
       {
         tag: 'Residential • Tijuca (RJ)',
         title: 'Judicial Auction of Apartment in Tijuca — Rua São Miguel #335 — Block 2, Apt 205',

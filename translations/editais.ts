@@ -9687,6 +9687,113 @@ export const editaisData: Record<string, Record<Language, EditalData>> = {
           { q: 'Why hire Soares Martins Advogados for this transaction?', a: 'We conduct full title examination on Title #37.466, audit court dockets at TJRJ, guide auction bidding, and secure judicial possession.' }
         ]
       }
+    },
+    'leblon-capitao-cesar-de-andrade-168-apto-1104': {
+      pt: {
+        title: 'Leilão Judicial de Apartamento no Leblon — Rua Capitão Cesar de Andrade nº 168 — Apto 1104',
+        subtitle: 'Rua Capitão Cesar de Andrade, nº 168, Apartamento 1104 — Leblon, Rio de Janeiro - RJ | 62 m² • 11º Pavimento • 1 Vaga de Garagem • Ano 1970 (Médio-Alto Padrão) • 2º Ofício RGI Matrícula 28701 • Inscrição Imobiliária 0.981.035-9 • Avaliação: R$ 1.650.000,00 • 1º Leilão: 14/12/2026 às 12:30h por R$ 1.650.000,00 • 2º Leilão: 16/12/2026 às 12:30h com Lance Inicial de 50% por R$ 825.000,00 (~R$ 13.306,45/m² no Leblon)',
+        address: 'Rua Capitão Cesar de Andrade, nº 168, Apartamento 1104 — Leblon, Rio de Janeiro - RJ',
+        p1Date: '14/12/2026 às 12:30h',
+        p2Date: '16/12/2026 às 12:30h',
+        process: 'Execução Judicial / TJRJ',
+        court: 'Tribunal de Justiça do Estado do Rio de Janeiro / Comarca da Capital',
+        iptu: '0.981.035-9',
+        rgi: '2º Ofício de Registro de Imóveis do Rio de Janeiro (Matrícula nº 28701)',
+        val: 'R$ 1.650.000,00',
+        p2Val: 'R$ 825.000,00 (Lance inicial 2ª Praça - 50%)',
+        description: 'Apartamento residencial de 62 m² de área privativa e direito a 1 vaga de garagem, correspondente à unidade 1104 localizada no 11º pavimento do edifício construído em 1970 (padrão construtivo médio-alto), situado na Rua Capitão Cesar de Andrade nº 168, no Leblon, Zona Sul do Rio de Janeiro - RJ. Devidamente registrado, dimensionado e caracterizado no Cartório do 2º Ofício de Registro de Imóveis do Rio de Janeiro sob a Matrícula nº 28701 e inscrição imobiliária municipal nº 0.981.035-9. A posição elevada no 11º pavimento confere ao imóvel melhor insolação, ventilação e vista. Foi atribuído ao bem o valor judicial de R$ 1.650.000,00. O 1º Leilão será realizado em 14/12/2026 às 12:30h pelo valor inicial de R$ 1.650.000,00 e a segunda praça terá como início 50% do valor da avaliação em 16/12/2026 às 12:30h pelo valor inicial de R$ 825.000,00 (~R$ 13.306,45/m²).',
+        checklist: defaultChecklist.pt,
+        modal: {
+          title: 'Resumo Estruturado do Edital — Rua Capitão Cesar de Andrade nº 168, Apto 1104 (Leblon)',
+          sections: [
+            { title: '1. Identificação Registral e Cadastral', text: 'Apartamento 1104 situado na Rua Capitão Cesar de Andrade nº 168, Leblon, Rio de Janeiro - RJ. Registrado no 2º Ofício do Registro de Imóveis da Capital sob Matrícula nº 28701 e inscrição imobiliária IPTU nº 0.981.035-9.' },
+            { title: '2. Dimensão, Pavimento e Vaga', text: '62 m² de área privativa, localizado no 11º pavimento e com direito a 1 vaga de garagem.' },
+            { title: '3. Edificação e Posição Elevada', text: 'Edifício construído em 1970 de médio-alto padrão; andar elevado proporcionando melhor insolação, ventilação e vista.' },
+            { title: '4. Calendário das Praças e Lances Mínimos', text: '1º Leilão: 14/12/2026 às 12:30h com valor inicial de R$ 1.650.000,00 (100% da avaliação). 2º Leilão: 16/12/2026 às 12:30h com início a 50% do valor da avaliação por R$ 825.000,00.' },
+            { title: '5. Parcelamento Judicial (Art. 895 do CPC)', text: 'Possibilidade legal de arrematação parcelada mediante proposta escrita: sinal mínimo de 25% (R$ 206.250,00 na 2ª praça) e saldo em até 30 parcelas mensais corrigidas com hipoteca judicial na Matrícula nº 28701.' },
+            { title: '6. Sub-rogação Fiscal (Art. 130 do CTN)', text: 'Débitos tributários municipais e de IPTU pretéritos sub-rogam-se sobre o preço obtido na arrematação judicial, resguardando o arrematante.' }
+          ]
+        },
+        faqs: [
+          { q: 'Quais são as datas das praças e os valores para o Apto 1104 na Rua Capitão Cesar de Andrade 168?', a: 'O 1º Leilão ocorre em 14/12/2026 às 12:30h pelo valor inicial de R$ 1.650.000,00. O 2º Leilão ocorre em 16/12/2026 às 12:30h com início a 50% do valor da avaliação por R$ 825.000,00 (~R$ 13.306,45/m²).' },
+          { q: 'Quais os dados registrais e fiscais do imóvel no Leblon?', a: 'Apartamento 1104 com 62 m² e 1 vaga de garagem, situado na Rua Capitão Cesar de Andrade nº 168, Leblon/RJ, matriculado sob o nº 28701 no 2º Ofício de Registro de Imóveis (2º RGI) e cadastrado na Prefeitura sob a inscrição imobiliária nº 0.981.035-9.' },
+          { q: 'Quais são as características do edifício e diferenciais da unidade 1104?', a: 'Edifício de médio-alto padrão construído em 1970. A unidade 1104 fica no 11º pavimento, contando com 1 vaga de garagem e posição elevada que garante melhor insolação, ventilação e vista.' },
+          { q: 'Qual o contexto de mercado para este apartamento no Leblon?', a: 'Imóveis no Leblon em andar alto com vaga costumam ser negociados entre R$ 24.000 e R$ 32.000/m², frente a ~R$ 13.306,45/m² na 2ª praça, representando expressiva margem mediante auditoria jurídica prévia.' },
+          { q: 'É permitido parcelar a arrematação judicial deste apartamento?', a: 'Sim. Conforme o Art. 895 do CPC e observadas as regras do edital, o interessado pode apresentar proposta escrita antes do leilão com entrada mínima de 25% e saldo em até 30 parcelas mensais corrigidas.' },
+          { q: 'Como ficam os débitos de IPTU anteriores à arrematação?', a: 'Nos termos do Art. 130, parágrafo único, do CTN, os créditos tributários relativos a impostos sobre o imóvel (inscrição 0.981.035-9) sub-rogam-se sobre o respectivo preço depositado em juízo.' },
+          { q: 'Como a Soares Martins Advogados atua nesta arrematação?', a: 'Realizamos auditoria integral da Matrícula nº 28701 no 2º RGI, levantamento fiscal da inscrição 0.981.035-9 e de eventuais cotas condominiais, análise processual completa no TJRJ, orientação de lances e condução até a imissão na posse.' }
+        ]
+      },
+      es: {
+        title: 'Subasta Judicial de Apartamento en Leblon — Rua Capitão Cesar de Andrade nº 168 — Apto 1104',
+        subtitle: 'Rua Capitão Cesar de Andrade, nº 168, Apartamento 1104 — Leblon, Río de Janeiro - RJ | 62 m² • Planta 11 • 1 Plaza de Garaje • Año 1970 (Nivel Medio-Alto) • 2º Registro Matrícula 28701 • IPTU 0.981.035-9 • Tasación: R$ 1.650.000,00 • 1ª Subasta: 14/12/2026 a las 12:30h por R$ 1.650.000,00 • 2ª Subasta: 16/12/2026 a las 12:30h al 50% por R$ 825.000,00 (~R$ 13.306,45/m²)',
+        address: 'Rua Capitão Cesar de Andrade, nº 168, Apartamento 1104 — Leblon, Río de Janeiro - RJ',
+        p1Date: '14/12/2026 a las 12:30h',
+        p2Date: '16/12/2026 a las 12:30h',
+        process: 'Ejecución Judicial / TJRJ',
+        court: 'Tribunal de Justicia del Estado de Río de Janeiro / Comarca de la Capital',
+        iptu: '0.981.035-9',
+        rgi: '2º Registro de la Propiedad Inmueble de Río de Janeiro (Matrícula nº 28701)',
+        val: 'R$ 1.650.000,00',
+        p2Val: 'R$ 825.000,00 (Puja inicial 2ª Subasta - 50%)',
+        description: 'Apartamento residencial de 62 m² de superficie privada con 1 plaza de garaje, unidad 1104 ubicada en la planta 11 del edificio construido en 1970 (estándar medio-alto), situado en Rua Capitão Cesar de Andrade nº 168, Leblon, Río de Janeiro/RJ. Inscrito en el 2º RGI bajo Matrícula nº 28701 e inscripción municipal nº 0.981.035-9. Su posición elevada aporta excelente insolación, ventilación y vistas. Tasación judicial oficial de R$ 1.650.000,00. 1ª Subasta el 14/12/2026 a las 12:30h por R$ 1.650.000,00 y 2ª Subasta el 16/12/2026 a las 12:30h al 50% por R$ 825.000,00 (~R$ 13.306,45/m²).',
+        checklist: defaultChecklist.es,
+        modal: {
+          title: 'Resumen Estructurado del Edicto — Rua Capitão Cesar de Andrade nº 168, Apto 1104 (Leblon)',
+          sections: [
+            { title: '1. Identificación Registral', text: 'Rua Capitão Cesar de Andrade nº 168, Apto 1104, Leblon, Río de Janeiro - RJ. Matrícula nº 28701 del 2º Registro e inscripción municipal 0.981.035-9.' },
+            { title: '2. Superficie, Planta y Garaje', text: '62 m² privados en la planta 11 con 1 plaza de garaje.' },
+            { title: '3. Edificio y Ubicación Elevada', text: 'Edificio construido en 1970 de estándar medio-alto; altura que favorece iluminación, ventilación y vistas.' },
+            { title: '4. Fechas y Precios de Salida', text: '1ª Subasta: 14/12/2026 a las 12:30h por R$ 1.650.000,00. 2ª Subasta: 16/12/2026 a las 12:30h desde R$ 825.000,00 (50% de la tasación).' },
+            { title: '5. Pago Fraccionado (Art. 895 CPC)', text: 'Posibilidad de pago aplazado judicial: 25% de anticipo y saldo en hasta 30 cuotas con hipoteca judicial.' },
+            { title: '6. Subrogación Fiscal (Art. 130 CTN)', text: 'Las deudas tributarias de IPTU anteriores se cancelan con el precio de remate.' }
+          ]
+        },
+        faqs: [
+          { q: '¿Cuáles son las fechas y precios de salida para Rua Capitão Cesar de Andrade 168, Apto 1104?', a: 'La 1ª Subasta es el 14/12/2026 a las 12:30h por R$ 1.650.000,00. La 2ª Subasta es el 16/12/2026 a las 12:30h a partir de R$ 825.000,00 (~R$ 13.306,45/m²).' },
+          { q: '¿Cuáles son los datos registrales y fiscales del apartamento?', a: 'Cuenta con 62 m² en Rua Capitão Cesar de Andrade nº 168, Apto 1104, matriculado bajo el nº 28701 en el 2º Registro con inscripción municipal nº 0.981.035-9.' },
+          { q: '¿Qué características ofrece el edificio y la planta 11?', a: 'Edificio de 1970 de estándar medio-alto. La unidad 1104 en la planta 11 incluye 1 plaza de garaje, con excelente luz natural, ventilación y vistas.' },
+          { q: '¿Cuál es el contexto de mercado en Leblon?', a: 'Unidades en planta alta con garaje en Leblon cotizan entre R$ 24.000 y R$ 32.000/m², frente a ~R$ 13.306,45/m² en 2ª subasta.' },
+          { q: '¿Se puede abonar a plazos judicialmente?', a: 'Sí, conforme al Art. 895 del CPC: 25% de entrada y saldo en hasta 30 cuotas mensuales ajustadas con garantía hipotecaria.' },
+          { q: '¿Qué ocurre con los impuestos atrasados?', a: 'En virtud del Art. 130 del CTN, las deudas fiscales anteriores se subrogan en el precio rematado.' },
+          { q: '¿Por qué contratar a Soares Martins Advogados?', a: 'Efectuamos el análisis técnico de la Matrícula nº 28701, auditamos el proceso en el TJRJ y gestionamos la entrega judicial de llaves.' }
+        ]
+      },
+      en: {
+        title: 'Judicial Auction of Apartment in Leblon — Rua Capitão Cesar de Andrade #168 — Apt 1104',
+        subtitle: 'Rua Capitão Cesar de Andrade, #168, Apartment 1104 — Leblon, Rio de Janeiro - RJ | 62 sqm (667 sq ft) • 11th Floor • 1 Parking Space • Built 1970 (Upper-Middle Standard) • 2nd Land Registry Title #28701 • IPTU 0.981.035-9 • Appraisal: R$ 1,650,000.00 • 1st Auction: 12/14/2026 at 12:30 PM at R$ 1,650,000.00 • 2nd Auction: 12/16/2026 at 12:30 PM starting at 50% for R$ 825,000.00 (~R$ 13,306.45/sqm)',
+        address: 'Rua Capitão Cesar de Andrade, #168, Apartment 1104 — Leblon, Rio de Janeiro - RJ',
+        p1Date: '12/14/2026 at 12:30 PM',
+        p2Date: '12/16/2026 at 12:30 PM',
+        process: 'Judicial Execution / TJRJ',
+        court: 'Court of Justice of the State of Rio de Janeiro / Capital District',
+        iptu: '0.981.035-9',
+        rgi: '2nd Land Registry Office of Rio de Janeiro (Title #28701)',
+        val: 'R$ 1,650,000.00',
+        p2Val: 'R$ 825,000.00 (2nd Auction starting bid - 50%)',
+        description: '62 square meter (62 sqm / 667 sq ft) private-area residential apartment with 1 parking space, Unit 1104 on the 11th floor of a 1970 upper-middle standard residential building at Rua Capitão Cesar de Andrade #168, in Leblon, Rio de Janeiro South Zone. Duly recorded before the 2nd Real Estate Registry Office under Title #28701 and municipal tax IPTU #0.981.035-9. Its elevated 11th-floor position enhances natural sunlight, airflow, and views. Official court appraisal assigned at R$ 1,650,000.00. 1st Auction on Dec 14, 2026 at 12:30 PM for R$ 1,650,000.00. 2nd Auction on Dec 16, 2026 at 12:30 PM starting at 50% for R$ 825,000.00 (~R$ 13,306.45/sqm).',
+        checklist: defaultChecklist.en,
+        modal: {
+          title: 'Structured Notice Summary — Rua Capitão Cesar de Andrade #168, Apt 1104 (Leblon)',
+          sections: [
+            { title: '1. Title and Cadastral Details', text: 'Rua Capitão Cesar de Andrade #168, Apt 1104, Leblon, Rio de Janeiro - RJ. 2nd Land Registry Title #28701 and IPTU #0.981.035-9.' },
+            { title: '2. Floor Area, Elevation & Parking', text: '62 sqm private area on the 11th floor with 1 parking space.' },
+            { title: '3. Building Quality & Light Exposure', text: 'Built in 1970 with classic South Zone upper-middle standard; high floor ensures superior sunlight, ventilation, and outlook.' },
+            { title: '4. Auction Dates and Starting Bids', text: '1st Auction: 12/14/2026 at 12:30 PM at R$ 1,650,000.00. 2nd Auction: 12/16/2026 at 12:30 PM starting at R$ 825,000.00 (50% reserve).' },
+            { title: '5. Court Financing Terms (CPC Art. 895)', text: 'Judicial installment proposal available: 25% down payment and balance in up to 30 monthly installments with judicial mortgage.' },
+            { title: '6. Tax Subrogation & Clear Title (CTN Art. 130)', text: 'Pre-existing property taxes subrogate into the auction proceeds under CTN Art. 130.' }
+          ]
+        },
+        faqs: [
+          { q: 'What are the auction dates and reserve prices for Rua Capitão Cesar de Andrade #168, Apt 1104?', a: 'The 1st Auction is on 12/14/2026 at 12:30 PM at R$ 1,650,000.00. The 2nd Auction is on 12/16/2026 at 12:30 PM starting at 50% for R$ 825,000.00 (~R$ 13,306.45/sqm).' },
+          { q: 'What are the legal title and tax details for this property?', a: '62 sqm unit, Apt 1104 at Rua Capitão Cesar de Andrade #168, Leblon. Recorded at the 2nd Land Registry under Title #28701 with IPTU #0.981.035-9.' },
+          { q: 'What are the building and 11th-floor unit features?', a: 'Built in 1970 with upper-middle South Zone construction quality, featuring 1 parking space and elevated 11th-floor sunlight, ventilation, and views.' },
+          { q: 'What is the market context for this apartment in Leblon?', a: 'High-floor apartments with parking in Leblon trade between R$ 24,000 and R$ 32,000/sqm, compared to ~R$ 13,306.45/sqm at the 2nd Auction reserve.' },
+          { q: 'Can this apartment be purchased through court installment plans?', a: 'Yes. Under CPC Article 895, investors can propose a 25% down payment with the balance paid over up to 30 monthly installments secured by mortgage.' },
+          { q: 'How are past municipal taxes handled?', a: 'Under CTN Article 130, property taxes (IPTU 0.981.035-9) subrogate into the auction proceeds, delivering clear title to the purchaser.' },
+          { q: 'Why hire Soares Martins Advogados for this transaction?', a: 'We conduct full title examination on Title #28701, audit court dockets at TJRJ, guide auction bidding, and secure judicial possession.' }
+        ]
+      }
     }
   };
 

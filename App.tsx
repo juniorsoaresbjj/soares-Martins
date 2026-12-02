@@ -127,6 +127,7 @@ import LaranjeirasSenadorCorreia37AuctionPage from './components/LaranjeirasSena
 import FlamengoPracaJoseDeAlencar5AuctionPage from './components/FlamengoPracaJoseDeAlencar5AuctionPage';
 import CopacabanaFigueiredoMagalhaes286AuctionPage from './components/CopacabanaFigueiredoMagalhaes286AuctionPage';
 import TijucaSaoMiguel335AuctionPage from './components/TijucaSaoMiguel335AuctionPage';
+import LeblonCapitaoCesarDeAndrade168AuctionPage from './components/LeblonCapitaoCesarDeAndrade168AuctionPage';
 import SEO from './components/SEO';
 import ScrollReveal from './components/ScrollReveal';
 
@@ -905,6 +906,11 @@ const AppContent: React.FC = () => {
           <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/tijuca/apartamento/rua-sao-miguel-335-bloco-2-apto-205" element={<TijucaSaoMiguel335AuctionPage />} />
           <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/tijuca/apartamento/rua-sao-miguel-335/" element={<TijucaSaoMiguel335AuctionPage />} />
           <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/tijuca/apartamento/rua-sao-miguel-335" element={<TijucaSaoMiguel335AuctionPage />} />
+
+          <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/leblon/apartamento/rua-capitao-cesar-de-andrade-168-apto-1104/" element={<LeblonCapitaoCesarDeAndrade168AuctionPage />} />
+          <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/leblon/apartamento/rua-capitao-cesar-de-andrade-168-apto-1104" element={<LeblonCapitaoCesarDeAndrade168AuctionPage />} />
+          <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/leblon/apartamento/rua-capitao-cesar-de-andrade-168/" element={<LeblonCapitaoCesarDeAndrade168AuctionPage />} />
+          <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/leblon/apartamento/rua-capitao-cesar-de-andrade-168" element={<LeblonCapitaoCesarDeAndrade168AuctionPage />} />
 
           {/* Alias da rota de assessoria em leilões */}
           <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/" element={<ServiceDetail />} />
