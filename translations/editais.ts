@@ -9794,6 +9794,220 @@ export const editaisData: Record<string, Record<Language, EditalData>> = {
           { q: 'Why hire Soares Martins Advogados for this transaction?', a: 'We conduct full title examination on Title #28701, audit court dockets at TJRJ, guide auction bidding, and secure judicial possession.' }
         ]
       }
+    },
+    'flamengo-correa-dutra-99-apto-803': {
+      pt: {
+        title: 'Leilão Judicial de Apartamento no Flamengo — Rua Correa Dutra nº 99 — Apto 803',
+        subtitle: 'Rua Correa Dutra, nº 99, Apartamento 803 — Flamengo, Rio de Janeiro - RJ | 39 m² • Prédio Misto de 12 Pavimentos (25 aptos/andar) • Portaria 24h Antiga • 9º Ofício RGI Matrícula 83.876 • Inscrição Imobiliária 0026017-4 • Avaliação: R$ 390.000,00 • 1º Leilão: 25/01/2026 às 12:00h por R$ 390.000,00 • 2º Leilão: 28/01/2026 às 12:00h com Lance Inicial de 50% por R$ 195.000,00 (R$ 5.000,00/m² no Flamengo)',
+        address: 'Rua Correa Dutra, nº 99, Apartamento 803 — Flamengo, Rio de Janeiro - RJ',
+        p1Date: '25/01/2026 às 12:00h',
+        p2Date: '28/01/2026 às 12:00h',
+        process: 'Execução Judicial / TJRJ',
+        court: 'Tribunal de Justiça do Estado do Rio de Janeiro / Comarca da Capital',
+        iptu: '0026017-4',
+        rgi: '9º Ofício de Registro de Imóveis do Rio de Janeiro (Matrícula nº 83.876)',
+        val: 'R$ 390.000,00',
+        p2Val: 'R$ 195.000,00 (Lance inicial 2ª Praça - 50%)',
+        description: 'Unidade residencial (Apartamento 803) com 39 m² de área situada na Rua Correa Dutra, nº 99, no Flamengo, Zona Sul do Rio de Janeiro - RJ. Edifício misto edificado em 12 pavimentos, contendo 25 apartamentos por andar e portaria 24h antiga. Devidamente registrado, dimensionado e caracterizado no Cartório do 9º Ofício de Registro de Imóveis do Rio de Janeiro sob a Matrícula nº 83.876 e inscrição imobiliária municipal nº 0026017-4. Foi atribuído ao bem o valor judicial de R$ 390.000,00. O 1º Leilão será realizado em 25/01/2026 às 12:00h pelo valor inicial de R$ 390.000,00 e a segunda praça terá como início 50% do valor da avaliação em 28/01/2026 às 12:00h pelo valor inicial de R$ 195.000,00 (R$ 5.000,00/m²).',
+        checklist: defaultChecklist.pt,
+        modal: {
+          title: 'Resumo Estruturado do Edital — Rua Correa Dutra nº 99, Apto 803 (Flamengo)',
+          sections: [
+            { title: '1. Identificação Registral e Cadastral', text: 'Apartamento 803 situado na Rua Correa Dutra, nº 99, Flamengo, Rio de Janeiro - RJ. Registrado no 9º Ofício do Registro de Imóveis da Capital sob Matrícula nº 83.876 e inscrição imobiliária IPTU nº 0026017-4.' },
+            { title: '2. Tipologia e Dimensão', text: 'Unidade residencial com 39 m² (Apartamento 803).' },
+            { title: '3. Características da Edificação', text: 'Edificado em 12 pavimentos, contendo 25 apartamentos por andar; prédio misto com portaria 24h antiga.' },
+            { title: '4. Calendário das Praças e Lances Mínimos', text: '1º Leilão: 25/01/2026 às 12:00h com valor inicial de R$ 390.000,00 (100% da avaliação). 2º Leilão: 28/01/2026 às 12:00h com início a 50% do valor da avaliação por R$ 195.000,00.' },
+            { title: '5. Parcelamento Judicial (Art. 895 do CPC)', text: 'Possibilidade legal de arrematação parcelada mediante proposta escrita: sinal mínimo de 25% (R$ 48.750,00 na 2ª praça) e saldo em até 30 parcelas mensais corrigidas com hipoteca judicial na Matrícula nº 83.876.' },
+            { title: '6. Sub-rogação Fiscal (Art. 130 do CTN)', text: 'Débitos tributários municipais e de IPTU pretéritos sub-rogam-se sobre o preço obtido na arrematação judicial, resguardando o arrematante.' }
+          ]
+        },
+        faqs: [
+          { q: 'Quais são as datas das praças e os valores para o Apto 803 na Rua Correa Dutra 99?', a: 'O 1º Leilão ocorre em 25/01/2026 às 12:00h pelo valor inicial de R$ 390.000,00. O 2º Leilão ocorre em 28/01/2026 às 12:00h com início a 50% do valor da avaliação por R$ 195.000,00 (R$ 5.000,00/m²).' },
+          { q: 'Quais os dados registrais e fiscais do imóvel no Flamengo?', a: 'Apartamento 803 com 39 m², situado na Rua Correa Dutra nº 99, Flamengo/RJ, matriculado sob o nº 83.876 no 9º Ofício de Registro de Imóveis (9º RGI) e cadastrado na Prefeitura sob a inscrição imobiliária nº 0026017-4.' },
+          { q: 'Quais são as características do edifício na Rua Correa Dutra nº 99?', a: 'Trata-se de prédio misto edificado em 12 pavimentos, contendo 25 apartamentos por andar, com portaria 24h antiga.' },
+          { q: 'Qual o contexto de mercado para este apartamento de 39 m² no Flamengo?', a: 'Unidades residenciais compactas no Flamengo próximas ao metrô e ao Aterro costumam ser negociadas entre R$ 11.000 e R$ 14.500/m², frente a R$ 5.000,00/m² na 2ª praça, representando expressiva margem mediante auditoria jurídica prévia.' },
+          { q: 'É permitido parcelar a arrematação judicial deste apartamento?', a: 'Sim. Conforme o Art. 895 do CPC e observadas as regras do edital, o interessado pode apresentar proposta escrita antes do leilão com entrada mínima de 25% (R$ 48.750,00 na 2ª praça) e saldo em até 30 parcelas mensais corrigidas.' },
+          { q: 'Como ficam os débitos de IPTU anteriores à arrematação?', a: 'Nos termos do Art. 130, parágrafo único, do CTN, os créditos tributários relativos a impostos sobre o imóvel (inscrição 0026017-4) sub-rogam-se sobre o respectivo preço depositado em juízo.' },
+          { q: 'Como a Soares Martins Advogados atua nesta arrematação?', a: 'Realizamos auditoria integral da Matrícula nº 83.876 no 9º RGI, levantamento fiscal da inscrição 0026017-4 e de eventuais cotas condominiais, análise processual completa no TJRJ, orientação de lances e condução até a imissão na posse.' }
+        ]
+      },
+      es: {
+        title: 'Subasta Judicial de Apartamento en Flamengo — Rua Correa Dutra nº 99 — Apto 803',
+        subtitle: 'Rua Correa Dutra, nº 99, Apartamento 803 — Flamengo, Río de Janeiro - RJ | 39 m² • Edificio Mixto de 12 Plantas (25 aptos/planta) • Portería 24h Antigua • 9º Registro Matrícula 83.876 • IPTU 0026017-4 • Tasación: R$ 390.000,00 • 1ª Subasta: 25/01/2026 a las 12:00h por R$ 390.000,00 • 2ª Subasta: 28/01/2026 a las 12:00h al 50% por R$ 195.000,00 (R$ 5.000,00/m²)',
+        address: 'Rua Correa Dutra, nº 99, Apartamento 803 — Flamengo, Río de Janeiro - RJ',
+        p1Date: '25/01/2026 a las 12:00h',
+        p2Date: '28/01/2026 a las 12:00h',
+        process: 'Ejecución Judicial / TJRJ',
+        court: 'Tribunal de Justicia del Estado de Río de Janeiro / Comarca de la Capital',
+        iptu: '0026017-4',
+        rgi: '9º Registro de la Propiedad Inmueble de Río de Janeiro (Matrícula nº 83.876)',
+        val: 'R$ 390.000,00',
+        p2Val: 'R$ 195.000,00 (Puja inicial 2ª Subasta - 50%)',
+        description: 'Unidad residencial (Apartamento 803) de 39 m² situada en Rua Correa Dutra nº 99, Flamengo, Río de Janeiro/RJ. Edificio mixto de 12 plantas con 25 apartamentos por piso y portería 24h antigua. Inscrito en el 9º RGI bajo Matrícula nº 83.876 e inscripción municipal nº 0026017-4. Tasación judicial oficial de R$ 390.000,00. 1ª Subasta el 25/01/2026 a las 12:00h por R$ 390.000,00 y 2ª Subasta el 28/01/2026 a las 12:00h al 50% por R$ 195.000,00 (R$ 5.000,00/m²).',
+        checklist: defaultChecklist.es,
+        modal: {
+          title: 'Resumen Estructurado del Edicto — Rua Correa Dutra nº 99, Apto 803 (Flamengo)',
+          sections: [
+            { title: '1. Identificación Registral', text: 'Rua Correa Dutra nº 99, Apto 803, Flamengo, Río de Janeiro - RJ. Matrícula nº 83.876 del 9º Registro e inscripción municipal 0026017-4.' },
+            { title: '2. Tipología y Superficie', text: 'Unidad residencial de 39 m² (Apartamento 803).' },
+            { title: '3. Características del Edificio', text: 'Edificio mixto de 12 plantas con 25 apartamentos por planta y portería 24h antigua.' },
+            { title: '4. Fechas y Precios de Salida', text: '1ª Subasta: 25/01/2026 a las 12:00h por R$ 390.000,00. 2ª Subasta: 28/01/2026 a las 12:00h desde R$ 195.000,00 (50% de la tasación).' },
+            { title: '5. Pago Fraccionado (Art. 895 CPC)', text: 'Posibilidad de pago aplazado judicial: 25% de anticipo y saldo en hasta 30 cuotas con hipoteca judicial.' },
+            { title: '6. Subrogación Fiscal (Art. 130 CTN)', text: 'Las deudas tributarias de IPTU anteriores se cancelan con el precio de remate.' }
+          ]
+        },
+        faqs: [
+          { q: '¿Cuáles son las fechas y precios de salida para Rua Correa Dutra 99, Apto 803?', a: 'La 1ª Subasta es el 25/01/2026 a las 12:00h por R$ 390.000,00. La 2ª Subasta es el 28/01/2026 a las 12:00h a partir de R$ 195.000,00 (R$ 5.000,00/m²).' },
+          { q: '¿Cuáles son los datos registrales y fiscales del apartamento?', a: 'Cuenta con 39 m² en Rua Correa Dutra nº 99, Apto 803, matriculado bajo el nº 83.876 en el 9º Registro con inscripción municipal nº 0026017-4.' },
+          { q: '¿Qué características ofrece el edificio?', a: 'Edificio mixto de 12 plantas con 25 apartamentos por piso y portería 24h antigua en Flamengo.' },
+          { q: '¿Cuál es el contexto de mercado en Flamengo?', a: 'Apartamentos compactos cerca del metro y la playa en Flamengo cotizan entre R$ 11.000 y R$ 14.500/m², frente a R$ 5.000,00/m² en 2ª subasta.' },
+          { q: '¿Se puede abonar a plazos judicialmente?', a: 'Sí, conforme al Art. 895 del CPC: 25% de entrada (R$ 48.750,00 en 2ª subasta) y saldo en hasta 30 cuotas mensuales ajustadas con garantía hipotecaria.' },
+          { q: '¿Qué ocurre con los impuestos atrasados?', a: 'En virtud del Art. 130 del CTN, las deudas fiscales anteriores se subrogan en el precio rematado.' },
+          { q: '¿Por qué contratar a Soares Martins Advogados?', a: 'Efectuamos el análisis técnico de la Matrícula nº 83.876, auditamos el proceso en el TJRJ y gestionamos la entrega judicial de llaves.' }
+        ]
+      },
+      en: {
+        title: 'Judicial Auction of Apartment in Flamengo — Rua Correa Dutra #99 — Apt 803',
+        subtitle: 'Rua Correa Dutra, #99, Apartment 803 — Flamengo, Rio de Janeiro - RJ | 39 sqm (420 sq ft) • 12-Story Mixed-Use Building (25 units/floor) • Vintage 24h Concierge • 9th Land Registry Title #83.876 • IPTU 0026017-4 • Appraisal: R$ 390,000.00 • 1st Auction: 01/25/2026 at 12:00 PM at R$ 390,000.00 • 2nd Auction: 01/28/2026 at 12:00 PM starting at 50% for R$ 195,000.00 (R$ 5,000.00/sqm)',
+        address: 'Rua Correa Dutra, #99, Apartment 803 — Flamengo, Rio de Janeiro - RJ',
+        p1Date: '01/25/2026 at 12:00 PM',
+        p2Date: '01/28/2026 at 12:00 PM',
+        process: 'Judicial Execution / TJRJ',
+        court: 'Court of Justice of the State of Rio de Janeiro / Capital District',
+        iptu: '0026017-4',
+        rgi: '9th Land Registry Office of Rio de Janeiro (Title #83.876)',
+        val: 'R$ 390,000.00',
+        p2Val: 'R$ 195,000.00 (2nd Auction starting bid - 50%)',
+        description: '39 square meter (39 sqm / 420 sq ft) residential apartment, Unit 803 at Rua Correa Dutra #99, in Flamengo, Rio de Janeiro South Zone. 12-story mixed-use building with 25 apartments per floor and a vintage 24h concierge. Duly recorded before the 9th Real Estate Registry Office under Title #83.876 and municipal tax IPTU #0026017-4. Official court appraisal assigned at R$ 390,000.00. 1st Auction on Jan 25, 2026 at 12:00 PM for R$ 390,000.00. 2nd Auction on Jan 28, 2026 at 12:00 PM starting at 50% for R$ 195,000.00 (R$ 5,000.00/sqm).',
+        checklist: defaultChecklist.en,
+        modal: {
+          title: 'Structured Notice Summary — Rua Correa Dutra #99, Apt 803 (Flamengo)',
+          sections: [
+            { title: '1. Title and Cadastral Details', text: 'Rua Correa Dutra #99, Apt 803, Flamengo, Rio de Janeiro - RJ. 9th Land Registry Title #83.876 and IPTU #0026017-4.' },
+            { title: '2. Unit Type & Floor Area', text: 'Residential unit (Apartment 803) with 39 sqm of floor area.' },
+            { title: '3. Building Profile', text: '12-story mixed-use building with 25 apartments per floor and a classic 24h front desk concierge.' },
+            { title: '4. Auction Dates and Starting Bids', text: '1st Auction: 01/25/2026 at 12:00 PM at R$ 390,000.00. 2nd Auction: 01/28/2026 at 12:00 PM starting at R$ 195,000.00 (50% reserve).' },
+            { title: '5. Court Financing Terms (CPC Art. 895)', text: 'Judicial installment proposal available: 25% down payment (R$ 48,750.00 at 2nd auction) and balance in up to 30 monthly installments with judicial mortgage.' },
+            { title: '6. Tax Subrogation & Clear Title (CTN Art. 130)', text: 'Pre-existing property taxes subrogate into the auction proceeds under CTN Art. 130.' }
+          ]
+        },
+        faqs: [
+          { q: 'What are the auction dates and reserve prices for Rua Correa Dutra #99, Apt 803?', a: 'The 1st Auction is on 01/25/2026 at 12:00 PM at R$ 390,000.00. The 2nd Auction is on 01/28/2026 at 12:00 PM starting at 50% for R$ 195,000.00 (R$ 5,000.00/sqm).' },
+          { q: 'What are the legal title and tax details for this property?', a: '39 sqm residential unit, Apt 803 at Rua Correa Dutra #99, Flamengo. Recorded at the 9th Land Registry under Title #83.876 with IPTU #0026017-4.' },
+          { q: 'What are the building features?', a: 'A 12-story mixed-use building featuring 25 apartments per floor and a vintage 24h concierge in Flamengo.' },
+          { q: 'What is the market context for this apartment in Flamengo?', a: 'Compact apartments near the metro and Flamengo Park trade between R$ 11,000 and R$ 14,500/sqm, compared to R$ 5,000.00/sqm at the 2nd Auction reserve.' },
+          { q: 'Can this apartment be purchased through court installment plans?', a: 'Yes. Under CPC Article 895, investors can propose a 25% down payment with the balance paid over up to 30 monthly installments secured by mortgage.' },
+          { q: 'How are past municipal taxes handled?', a: 'Under CTN Article 130, property taxes (IPTU 0026017-4) subrogate into the auction proceeds, delivering clear title to the purchaser.' },
+          { q: 'Why hire Soares Martins Advogados for this transaction?', a: 'We conduct full title examination on Title #83.876, audit court dockets at TJRJ, guide auction bidding, and secure judicial possession.' }
+        ]
+      }
+    },
+    'centro-treze-de-maio-47-apto-1808': {
+      pt: {
+        title: 'Leilão Judicial de Apartamento no Centro — Avenida Treze de Maio nº 47 — Apto 1808',
+        subtitle: 'Avenida Treze de Maio, nº 47, Apartamento 1808 — Centro, Rio de Janeiro - RJ | 31 m² • Prédio Misto de 28 Andares (364 salas) • 4 Elevadores c/ Ascensoristas e Porteiro 24h • 7º Ofício RGI Matrícula 16603 • Inscrição Imobiliária 0.263.496-2 • Avaliação: R$ 120.000,00 • 1º Leilão: 25/01/2026 às 12:00h por R$ 120.000,00 • 2º Leilão: 28/01/2026 às 12:00h com Lance Inicial de 100% por R$ 120.000,00 (~R$ 3.870,97/m² no Centro)',
+        address: 'Avenida Treze de Maio, nº 47, Apartamento 1808 — Centro, Rio de Janeiro - RJ',
+        p1Date: '25/01/2026 às 12:00h',
+        p2Date: '28/01/2026 às 12:00h',
+        process: 'Execução Judicial / TJRJ',
+        court: 'Tribunal de Justiça do Estado do Rio de Janeiro / Comarca da Capital',
+        iptu: '0.263.496-2',
+        rgi: '7º Ofício de Registro de Imóveis do Rio de Janeiro (Matrícula nº 16603)',
+        val: 'R$ 120.000,00',
+        p2Val: 'R$ 120.000,00 (Lance inicial 2ª Praça - 100%)',
+        description: 'Apartamento 1808, fechado, com 31 metros quadrados (31 m²) de área, situado na Avenida Treze de Maio nº 47, no Centro, Rio de Janeiro - RJ. Edificação com 69 anos de construção em alvenaria de tijolos, frente do prédio em alumínio e vidro, 28 andares, 13 salas por andar com 364 salas (residencial e profissional — Prédio Misto), 4 elevadores com ascensoristas, porteiro 24h, hall principal com piso em mármore e porta principal em ferro e vidro, sem garagem. Devidamente registrado, dimensionado e caracterizado no Cartório do 7º Ofício de Registro de Imóveis do Rio de Janeiro sob a Matrícula nº 16603 e inscrição imobiliária municipal nº 0.263.496-2. Foi atribuído ao bem o valor judicial de R$ 120.000,00. O 1º Leilão será realizado em 25/01/2026 às 12:00h pelo valor inicial de R$ 120.000,00 e a segunda praça terá como início 100% do valor da avaliação em 28/01/2026 às 12:00h pelo valor inicial de R$ 120.000,00 (~R$ 3.870,97/m²).',
+        checklist: defaultChecklist.pt,
+        modal: {
+          title: 'Resumo Estruturado do Edital — Avenida Treze de Maio nº 47, Apto 1808 (Centro)',
+          sections: [
+            { title: '1. Identificação Registral e Cadastral', text: 'Apartamento 1808 situado na Avenida Treze de Maio nº 47, Centro, Rio de Janeiro - RJ. Registrado no 7º Ofício do Registro de Imóveis da Capital sob Matrícula nº 16603 e inscrição imobiliária IPTU nº 0.263.496-2.' },
+            { title: '2. Unidade e Dimensão', text: 'Apartamento 1808, fechado, com 31 metros quadrados (31 m²).' },
+            { title: '3. Características da Edificação', text: 'Prédio misto (residencial e profissional) com 69 anos em alvenaria de tijolos, fachada em alumínio e vidro, 28 andares, 13 salas por andar (364 salas), 4 elevadores com ascensoristas, porteiro 24h, hall principal em mármore com porta de ferro e vidro, sem garagem.' },
+            { title: '4. Calendário das Praças e Lances Mínimos', text: '1º Leilão: 25/01/2026 às 12:00h com valor inicial de R$ 120.000,00 (100% da avaliação). 2º Leilão: 28/01/2026 às 12:00h com início a 100% do valor da avaliação por R$ 120.000,00.' },
+            { title: '5. Parcelamento Judicial (Art. 895 do CPC)', text: 'Possibilidade legal de arrematação parcelada mediante proposta escrita: sinal mínimo de 25% (R$ 30.000,00) e saldo em até 30 parcelas mensais corrigidas com hipoteca judicial na Matrícula nº 16603.' },
+            { title: '6. Sub-rogação Fiscal (Art. 130 do CTN)', text: 'Débitos tributários municipais e de IPTU pretéritos sub-rogam-se sobre o preço obtido na arrematação judicial, resguardando o arrematante.' }
+          ]
+        },
+        faqs: [
+          { q: 'Quais são as datas das praças e os valores para o Apto 1808 na Avenida Treze de Maio 47?', a: 'O 1º Leilão ocorre em 25/01/2026 às 12:00h pelo valor inicial de R$ 120.000,00. O 2º Leilão ocorre em 28/01/2026 às 12:00h com início a 100% do valor da avaliação, também pelo valor inicial de R$ 120.000,00 (~R$ 3.870,97/m²).' },
+          { q: 'Quais os dados registrais e fiscais do imóvel no Centro?', a: 'Apartamento 1808 com 31 m², situado na Avenida Treze de Maio nº 47, Centro/RJ, matriculado sob o nº 16603 no 7º Ofício de Registro de Imóveis (7º RGI) e cadastrado na Prefeitura sob a inscrição imobiliária nº 0.263.496-2.' },
+          { q: 'Quais são as características do edifício na Avenida Treze de Maio nº 47?', a: 'Edificação com 69 anos em alvenaria de tijolos, frente em alumínio e vidro, 28 andares, 13 salas por andar (364 salas de uso residencial e profissional — prédio misto), 4 elevadores com ascensoristas, porteiro 24h, hall em mármore com porta de ferro e vidro, sem garagem.' },
+          { q: 'Qual o estado de ocupação mencionado no edital para o Apartamento 1808?', a: 'O edital informa que o Apartamento 1808 encontra-se fechado e possui 31 metros quadrados.' },
+          { q: 'É permitido parcelar a arrematação judicial deste apartamento?', a: 'Sim. Conforme o Art. 895 do CPC e observadas as regras do edital, o interessado pode apresentar proposta escrita antes do leilão com entrada mínima de 25% (R$ 30.000,00) e saldo em até 30 parcelas mensais corrigidas.' },
+          { q: 'Como ficam os débitos de IPTU anteriores à arrematação?', a: 'Nos termos do Art. 130, parágrafo único, do CTN, os créditos tributários relativos a impostos sobre o imóvel (inscrição 0.263.496-2) sub-rogam-se sobre o respectivo preço depositado em juízo.' },
+          { q: 'Como a Soares Martins Advogados atua nesta arrematação?', a: 'Realizamos auditoria integral da Matrícula nº 16603 no 7º RGI, levantamento fiscal da inscrição 0.263.496-2 e de eventuais cotas condominiais, análise processual completa no TJRJ, orientação de lances e condução até a imissão na posse.' }
+        ]
+      },
+      es: {
+        title: 'Subasta Judicial de Apartamento en Centro — Avenida Treze de Maio nº 47 — Apto 1808',
+        subtitle: 'Avenida Treze de Maio, nº 47, Apartamento 1808 — Centro, Río de Janeiro - RJ | 31 m² • Edificio Mixto de 28 Plantas (364 unidades) • 4 Ascensores con Ascensoristas y Portería 24h • 7º Registro Matrícula 16603 • IPTU 0.263.496-2 • Tasación: R$ 120.000,00 • 1ª Subasta: 25/01/2026 a las 12:00h por R$ 120.000,00 • 2ª Subasta: 28/01/2026 a las 12:00h al 100% por R$ 120.000,00 (~R$ 3.870,97/m²)',
+        address: 'Avenida Treze de Maio, nº 47, Apartamento 1808 — Centro, Río de Janeiro - RJ',
+        p1Date: '25/01/2026 a las 12:00h',
+        p2Date: '28/01/2026 a las 12:00h',
+        process: 'Ejecución Judicial / TJRJ',
+        court: 'Tribunal de Justicia del Estado de Río de Janeiro / Comarca de la Capital',
+        iptu: '0.263.496-2',
+        rgi: '7º Registro de la Propiedad Inmueble de Río de Janeiro (Matrícula nº 16603)',
+        val: 'R$ 120.000,00',
+        p2Val: 'R$ 120.000,00 (Puja inicial 2ª Subasta - 100%)',
+        description: 'Apartamento 1808, cerrado, de 31 m² situado en Avenida Treze de Maio nº 47, Centro, Río de Janeiro/RJ. Edificio mixto de 69 años en albañilería de ladrillo con fachada de aluminio y vidrio, 28 plantas, 13 unidades por piso (364 unidades residenciales y profesionales), 4 ascensores con ascensoristas, portería 24h, vestíbulo de mármol con puerta principal de hierro y vidrio, sin garaje. Inscrito en el 7º RGI bajo Matrícula nº 16603 e inscripción municipal nº 0.263.496-2. Tasación judicial oficial de R$ 120.000,00. 1ª Subasta el 25/01/2026 a las 12:00h por R$ 120.000,00 y 2ª Subasta el 28/01/2026 a las 12:00h al 100% por R$ 120.000,00 (~R$ 3.870,97/m²).',
+        checklist: defaultChecklist.es,
+        modal: {
+          title: 'Resumen Estructurado del Edicto — Avenida Treze de Maio nº 47, Apto 1808 (Centro)',
+          sections: [
+            { title: '1. Identificación Registral', text: 'Avenida Treze de Maio nº 47, Apto 1808, Centro, Río de Janeiro - RJ. Matrícula nº 16603 del 7º Registro e inscripción municipal 0.263.496-2.' },
+            { title: '2. Unidad y Superficie', text: 'Apartamento 1808, cerrado, de 31 metros cuadrados.' },
+            { title: '3. Características del Edificio', text: 'Edificio mixto de 69 años en ladrillo y fachada de aluminio y vidrio, 28 plantas, 364 unidades, 4 ascensores con operador, portero 24h, hall de mármol y sin garaje.' },
+            { title: '4. Fechas y Precios de Salida', text: '1ª Subasta: 25/01/2026 a las 12:00h por R$ 120.000,00. 2ª Subasta: 28/01/2026 a las 12:00h desde R$ 120.000,00 (100% de la tasación).' },
+            { title: '5. Pago Fraccionado (Art. 895 CPC)', text: 'Posibilidad de pago aplazado judicial: 25% de anticipo (R$ 30.000,00) y saldo en hasta 30 cuotas con hipoteca judicial.' },
+            { title: '6. Subrogación Fiscal (Art. 130 CTN)', text: 'Las deudas tributarias de IPTU anteriores se cancelan con el precio de remate.' }
+          ]
+        },
+        faqs: [
+          { q: '¿Cuáles son las fechas y precios de salida para Avenida Treze de Maio 47, Apto 1808?', a: 'La 1ª Subasta es el 25/01/2026 a las 12:00h por R$ 120.000,00. La 2ª Subasta es el 28/01/2026 a las 12:00h al 100% de la tasación por R$ 120.000,00 (~R$ 3.870,97/m²).' },
+          { q: '¿Cuáles son los datos registrales y fiscales del apartamento?', a: 'Cuenta con 31 m² en Avenida Treze de Maio nº 47, Apto 1808, matriculado bajo el nº 16603 en el 7º Registro con inscripción municipal nº 0.263.496-2.' },
+          { q: '¿Qué características ofrece el edificio?', a: 'Edificio mixto de 69 años de 28 plantas (13 unidades por planta, 364 en total), fachada de aluminio y vidrio, 4 ascensores con operador, portero 24h y hall de mármol, sin garaje.' },
+          { q: '¿Cuál es la situación descrita en el edicto para la unidad?', a: 'El edicto indica que el Apartamento 1808 se encuentra cerrado y tiene 31 m².' },
+          { q: '¿Se puede abonar a plazos judicialmente?', a: 'Sí, conforme al Art. 895 del CPC: 25% de entrada (R$ 30.000,00) y saldo en hasta 30 cuotas mensuales ajustadas con garantía hipotecaria.' },
+          { q: '¿Qué ocurre con los impuestos atrasados?', a: 'En virtud del Art. 130 del CTN, las deudas fiscales anteriores se subrogan en el precio rematado.' },
+          { q: '¿Por qué contratar a Soares Martins Advogados?', a: 'Efectuamos el análisis técnico de la Matrícula nº 16603, auditamos el proceso en el TJRJ y gestionamos la entrega judicial de llaves.' }
+        ]
+      },
+      en: {
+        title: 'Judicial Auction of Apartment in Centro — Avenida Treze de Maio #47 — Apt 1808',
+        subtitle: 'Avenida Treze de Maio, #47, Apartment 1808 — Centro, Rio de Janeiro - RJ | 31 sqm (334 sq ft) • 28-Story Mixed-Use Building (364 units) • 4 Attendant Elevators & 24h Doorman • 7th Land Registry Title #16603 • IPTU 0.263.496-2 • Appraisal: R$ 120,000.00 • 1st Auction: 01/25/2026 at 12:00 PM at R$ 120,000.00 • 2nd Auction: 01/28/2026 at 12:00 PM starting at 100% for R$ 120,000.00 (~R$ 3,870.97/sqm)',
+        address: 'Avenida Treze de Maio, #47, Apartment 1808 — Centro, Rio de Janeiro - RJ',
+        p1Date: '01/25/2026 at 12:00 PM',
+        p2Date: '01/28/2026 at 12:00 PM',
+        process: 'Judicial Execution / TJRJ',
+        court: 'Court of Justice of the State of Rio de Janeiro / Capital District',
+        iptu: '0.263.496-2',
+        rgi: '7th Land Registry Office of Rio de Janeiro (Title #16603)',
+        val: 'R$ 120,000.00',
+        p2Val: 'R$ 120,000.00 (2nd Auction starting bid - 100%)',
+        description: '31 square meter (31 sqm / 334 sq ft) closed apartment, Unit 1808 at Avenida Treze de Maio #47, in Centro, Rio de Janeiro. 69-year-old brick masonry mixed-use building with aluminum and glass front facade, 28 floors, 13 units per floor (364 residential and professional units), 4 attendant-operated elevators, 24h doorman, marble-floored lobby with iron and glass main entrance door, no garage. Duly recorded before the 7th Real Estate Registry Office under Title #16603 and municipal tax IPTU #0.263.496-2. Official court appraisal assigned at R$ 120,000.00. 1st Auction on Jan 25, 2026 at 12:00 PM for R$ 120,000.00. 2nd Auction on Jan 28, 2026 at 12:00 PM starting at 100% for R$ 120,000.00 (~R$ 3,870.97/sqm).',
+        checklist: defaultChecklist.en,
+        modal: {
+          title: 'Structured Notice Summary — Avenida Treze de Maio #47, Apt 1808 (Centro)',
+          sections: [
+            { title: '1. Title and Cadastral Details', text: 'Avenida Treze de Maio #47, Apt 1808, Centro, Rio de Janeiro - RJ. 7th Land Registry Title #16603 and IPTU #0.263.496-2.' },
+            { title: '2. Unit Status & Floor Area', text: 'Apartment 1808, currently closed, with 31 sqm of floor area.' },
+            { title: '3. Building Profile', text: '69-year-old 28-story mixed-use building (364 units, 13 per floor), aluminum and glass front, 4 attendant elevators, 24h doorman, marble lobby, no garage.' },
+            { title: '4. Auction Dates and Starting Bids', text: '1st Auction: 01/25/2026 at 12:00 PM at R$ 120,000.00. 2nd Auction: 01/28/2026 at 12:00 PM starting at R$ 120,000.00 (100% reserve).' },
+            { title: '5. Court Financing Terms (CPC Art. 895)', text: 'Judicial installment proposal available: 25% down payment (R$ 30,000.00) and balance in up to 30 monthly installments with judicial mortgage.' },
+            { title: '6. Tax Subrogation & Clear Title (CTN Art. 130)', text: 'Pre-existing property taxes subrogate into the auction proceeds under CTN Art. 130.' }
+          ]
+        },
+        faqs: [
+          { q: 'What are the auction dates and reserve prices for Avenida Treze de Maio #47, Apt 1808?', a: 'The 1st Auction is on 01/25/2026 at 12:00 PM at R$ 120,000.00. The 2nd Auction is on 01/28/2026 at 12:00 PM starting at 100% of the appraisal for R$ 120,000.00 (~R$ 3,870.97/sqm).' },
+          { q: 'What are the legal title and tax details for this property?', a: '31 sqm apartment, Unit 1808 at Avenida Treze de Maio #47, Centro. Recorded at the 7th Land Registry under Title #16603 with IPTU #0.263.496-2.' },
+          { q: 'What are the building features?', a: 'A 69-year-old 28-story mixed-use building with 364 units, aluminum and glass front facade, 4 attendant elevators, 24h doorman, and marble lobby (no garage).' },
+          { q: 'What is the unit status reported in the notice?', a: 'The court notice reports Apartment 1808 as closed, measuring 31 square meters.' },
+          { q: 'Can this apartment be purchased through court installment plans?', a: 'Yes. Under CPC Article 895, investors can propose a 25% down payment (R$ 30,000.00) with the balance paid over up to 30 monthly installments secured by mortgage.' },
+          { q: 'How are past municipal taxes handled?', a: 'Under CTN Article 130, property taxes (IPTU 0.263.496-2) subrogate into the auction proceeds, delivering clear title to the purchaser.' },
+          { q: 'Why hire Soares Martins Advogados for this transaction?', a: 'We conduct full title examination on Title #16603, audit court dockets at TJRJ, guide auction bidding, and secure judicial possession.' }
+        ]
+      }
     }
   };
 

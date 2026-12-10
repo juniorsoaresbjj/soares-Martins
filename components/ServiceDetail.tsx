@@ -178,6 +178,28 @@ const pageTranslations: Record<string, any> = {
     ctaFooterNote: 'Atendimento presencial em Ipanema/RJ e suporte jurídico virtual para todo o Brasil.',
     auctionItems: [
       {
+        tag: 'Residencial • Centro (RJ)',
+        title: 'Leilão Judicial de Apartamento no Centro — Avenida Treze de Maio nº 47 — Apto 1808',
+        desc: 'Apartamento 1808, fechado, com 31 metros quadrados (31 m²) situado na Avenida Treze de Maio nº 47, no Centro do Rio de Janeiro/RJ. Prédio misto (residencial e profissional) com 69 anos de construção em alvenaria de tijolos, frente em alumínio e vidro, 28 andares, 13 salas por andar (364 salas), 4 elevadores com ascensoristas, porteiro 24h, hall principal em mármore com porta em ferro e vidro, sem garagem. Registrado no Cartório do 7º Ofício de Registro de Imóveis (7º RGI) sob Matrícula nº 16603 e inscrição imobiliária municipal nº 0.263.496-2. Avaliação judicial oficial de R$ 120.000,00. 1º Leilão em 25/01/2026 às 12:00h por R$ 120.000,00 e 2º Leilão em 28/01/2026 às 12:00h com início a 100% do valor da avaliação por R$ 120.000,00 (~R$ 3.870,97/m² no Centro).',
+        p1Label: '1ª Praça (25/01/2026):',
+        p1Val: 'R$ 120.000,00',
+        p2Label: '2ª Praça (28/01/2026):',
+        p2Val: 'R$ 120.000,00 (100% da avaliação)',
+        link: '/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/centro/apartamento/avenida-treze-de-maio-47-apto-1808/',
+        waText: 'Ol%C3%A1,%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20o%20leil%C3%A3o%20do%20apartamento%201808%20na%20Avenida%20Treze%20de%20Maio%2047%20no%20Centro%20-%20RJ.'
+      },
+      {
+        tag: 'Residencial • Flamengo (RJ)',
+        title: 'Leilão Judicial de Apartamento no Flamengo — Rua Correa Dutra nº 99 — Apto 803',
+        desc: 'Unidade residencial (Apartamento 803) com 39 metros quadrados (39 m²) situada na Rua Correa Dutra nº 99, no Flamengo, Zona Sul do Rio de Janeiro/RJ. Prédio misto edificado em 12 pavimentos, contendo 25 apartamentos por andar e portaria 24h antiga. Registrado no Cartório do 9º Ofício de Registro de Imóveis (9º RGI) sob Matrícula nº 83.876 e inscrição imobiliária municipal nº 0026017-4. Avaliação judicial oficial de R$ 390.000,00. 1º Leilão em 25/01/2026 às 12:00h por R$ 390.000,00 e 2º Leilão em 28/01/2026 às 12:00h com início a 50% do valor da avaliação por R$ 195.000,00 (R$ 5.000,00/m² no Flamengo).',
+        p1Label: '1ª Praça (25/01/2026):',
+        p1Val: 'R$ 390.000,00',
+        p2Label: '2ª Praça (28/01/2026):',
+        p2Val: 'R$ 195.000,00 (50% da avaliação)',
+        link: '/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/flamengo/apartamento/rua-correa-dutra-99-apto-803/',
+        waText: 'Ol%C3%A1,%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20o%20leil%C3%A3o%20do%20apartamento%20803%20na%20Rua%20Correa%20Dutra%2099%20no%20Flamengo%20-%20RJ.'
+      },
+      {
         tag: 'Residencial • Leblon (RJ)',
         title: 'Leilão Judicial de Apartamento no Leblon — Rua Capitão Cesar de Andrade nº 168 — Apto 1104',
         desc: 'Apartamento residencial de 62 metros quadrados (62 m²) privativos e 1 vaga de garagem, correspondente à unidade 1104 localizada no 11º pavimento de edifício de médio-alto padrão construído em 1970, na Rua Capitão Cesar de Andrade nº 168, no Leblon, Zona Sul do Rio de Janeiro/RJ. Posição elevada garantindo melhor insolação, ventilação e vista. Registrado no Cartório do 2º Ofício de Registro de Imóveis (2º RGI) sob Matrícula nº 28701 e inscrição imobiliária municipal nº 0.981.035-9. Avaliação judicial oficial de R$ 1.650.000,00. 1º Leilão em 14/12/2026 às 12:30h por R$ 1.650.000,00 e 2º Leilão em 16/12/2026 às 12:30h com início a 50% do valor da avaliação por R$ 825.000,00 (~R$ 13.306,45/m² no Leblon).',
@@ -1495,6 +1517,28 @@ const pageTranslations: Record<string, any> = {
     ctaFooterNote: 'Atención presencial en Ipanema/RJ y soporte jurídico virtual para todo Brasil.',
     auctionItems: [
       {
+        tag: 'Residencial • Centro (RJ)',
+        title: 'Subasta Judicial de Apartamento en Centro — Avenida Treze de Maio nº 47 — Apto 1808',
+        desc: 'Apartamento 1808, cerrado, de 31 metros cuadrados (31 m²) en Avenida Treze de Maio nº 47, Centro, Río de Janeiro/RJ. Edificio mixto (residencial y profesional) de 69 años con 28 plantas, 13 unidades por piso (364 unidades), fachada de aluminio y vidrio, 4 ascensores con ascensoristas, portería 24h, hall de mármol, sin garaje. Inscrito en el 7º Registro bajo Matrícula nº 16603 e IPTU nº 0.263.496-2. Tasación judicial de R$ 120.000,00. 1ª Subasta el 25/01/2026 a las 12:00h por R$ 120.000,00 y 2ª Subasta el 28/01/2026 a las 12:00h al 100% por R$ 120.000,00 (~R$ 3.870,97/m²).',
+        p1Label: '1ª Subasta (25/01/2026):',
+        p1Val: 'R$ 120.000,00',
+        p2Label: '2ª Subasta (28/01/2026):',
+        p2Val: 'R$ 120.000,00 (100% de la tasación)',
+        link: '/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/centro/apartamento/avenida-treze-de-maio-47-apto-1808/',
+        waText: 'Hola,%20quisiera%20informaci%C3%B3n%20sobre%20la%20subasta%20del%20apartamento%201808%20en%20Avenida%20Treze%20de%20Maio%2047%20en%20Centro%20-%20R%C3%ADo%20de%20Janeiro.'
+      },
+      {
+        tag: 'Residencial • Flamengo (RJ)',
+        title: 'Subasta Judicial de Apartamento en Flamengo — Rua Correa Dutra nº 99 — Apto 803',
+        desc: 'Unidad residencial (Apartamento 803) de 39 metros cuadrados (39 m²) en Rua Correa Dutra nº 99, Flamengo, Río de Janeiro/RJ. Edificio mixto de 12 plantas con 25 apartamentos por planta y portería 24h antigua. Inscrito en el 9º Registro bajo Matrícula nº 83.876 e IPTU nº 0026017-4. Tasación judicial de R$ 390.000,00. 1ª Subasta el 25/01/2026 a las 12:00h por R$ 390.000,00 y 2ª Subasta el 28/01/2026 a las 12:00h al 50% por R$ 195.000,00 (R$ 5.000,00/m²).',
+        p1Label: '1ª Subasta (25/01/2026):',
+        p1Val: 'R$ 390.000,00',
+        p2Label: '2ª Subasta (28/01/2026):',
+        p2Val: 'R$ 195.000,00 (50% de la tasación)',
+        link: '/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/flamengo/apartamento/rua-correa-dutra-99-apto-803/',
+        waText: 'Hola,%20quisiera%20informaci%C3%B3n%20sobre%20la%20subasta%20del%20apartamento%20803%20en%20Rua%20Correa%20Dutra%2099%20en%20Flamengo%20-%20R%C3%ADo%20de%20Janeiro.'
+      },
+      {
         tag: 'Residencial • Leblon (RJ)',
         title: 'Subasta Judicial de Apartamento en Leblon — Rua Capitão Cesar de Andrade nº 168 — Apto 1104',
         desc: 'Apartamento residencial de 62 metros cuadrados (62 m²) privados con 1 plaza de garaje, unidad 1104 ubicada en la planta 11 de edificio construido en 1970 (estándar medio-alto), situado en Rua Capitão Cesar de Andrade nº 168, Leblon, Río de Janeiro/RJ. Planta elevada con mejor insolación, ventilación y vistas. Inscrito en el 2º Registro bajo Matrícula nº 28701 e IPTU nº 0.981.035-9. Tasación judicial de R$ 1.650.000,00. 1ª Subasta el 14/12/2026 a las 12:30h por R$ 1.650.000,00 y 2ª Subasta el 16/12/2026 a las 12:30h al 50% por R$ 825.000,00 (~R$ 13.306,45/m²).',
@@ -2789,6 +2833,28 @@ const pageTranslations: Record<string, any> = {
     ctaEmailButton: 'Send Corporate Email',
     ctaFooterNote: 'In-person consultation in Ipanema/RJ and virtual legal support throughout Brazil.',
     auctionItems: [
+      {
+        tag: 'Residential • Centro (RJ)',
+        title: 'Judicial Auction of Apartment in Centro — Avenida Treze de Maio #47 — Apt 1808',
+        desc: '31 square meter (31 sqm / 334 sq ft) closed apartment, Unit 1808 at Avenida Treze de Maio #47, Centro, Rio de Janeiro. 69-year-old 28-story mixed-use building (364 units, 13 per floor) with aluminum and glass facade, 4 attendant elevators, 24h doorman, marble lobby, no garage. Recorded at the 7th Real Estate Registry under Title #16603 and IPTU #0.263.496-2. Court appraisal of R$ 120,000.00. 1st Auction on 01/25/2026 at 12:00 PM at R$ 120,000.00 and 2nd Auction on 01/28/2026 at 12:00 PM starting at 100% for R$ 120,000.00 (~R$ 3,870.97/sqm).',
+        p1Label: '1st Auction (01/25/2026):',
+        p1Val: 'R$ 120,000.00',
+        p2Label: '2nd Auction (01/28/2026):',
+        p2Val: 'R$ 120,000.00 (100% reserve bid)',
+        link: '/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/centro/apartamento/avenida-treze-de-maio-47-apto-1808/',
+        waText: 'Hello,%20I%20would%20like%20information%20about%20the%20apartment%20auction%20at%20Avenida%20Treze%20de%20Maio%2047%20Apt%201808%20in%20Centro%20-%20Rio%20de%20Janeiro.'
+      },
+      {
+        tag: 'Residential • Flamengo (RJ)',
+        title: 'Judicial Auction of Apartment in Flamengo — Rua Correa Dutra #99 — Apt 803',
+        desc: '39 square meter (39 sqm / 420 sq ft) residential apartment, Unit 803 at Rua Correa Dutra #99, Flamengo, Rio de Janeiro South Zone. 12-story mixed-use building with 25 apartments per floor and vintage 24h concierge. Recorded at the 9th Real Estate Registry under Title #83.876 and IPTU #0026017-4. Court appraisal of R$ 390,000.00. 1st Auction on 01/25/2026 at 12:00 PM at R$ 390,000.00 and 2nd Auction on 01/28/2026 at 12:00 PM starting at 50% for R$ 195,000.00 (R$ 5,000.00/sqm).',
+        p1Label: '1st Auction (01/25/2026):',
+        p1Val: 'R$ 390,000.00',
+        p2Label: '2nd Auction (01/28/2026):',
+        p2Val: 'R$ 195,000.00 (50% reserve bid)',
+        link: '/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/flamengo/apartamento/rua-correa-dutra-99-apto-803/',
+        waText: 'Hello,%20I%20would%20like%20information%20about%20the%20apartment%20auction%20at%20Rua%20Correa%20Dutra%2099%20Apt%20803%20in%20Flamengo%20-%20Rio%20de%20Janeiro.'
+      },
       {
         tag: 'Residential • Leblon (RJ)',
         title: 'Judicial Auction of Apartment in Leblon — Rua Capitão Cesar de Andrade #168 — Apt 1104',

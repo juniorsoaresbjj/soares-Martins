@@ -128,6 +128,8 @@ import FlamengoPracaJoseDeAlencar5AuctionPage from './components/FlamengoPracaJo
 import CopacabanaFigueiredoMagalhaes286AuctionPage from './components/CopacabanaFigueiredoMagalhaes286AuctionPage';
 import TijucaSaoMiguel335AuctionPage from './components/TijucaSaoMiguel335AuctionPage';
 import LeblonCapitaoCesarDeAndrade168AuctionPage from './components/LeblonCapitaoCesarDeAndrade168AuctionPage';
+import FlamengoCorreaDutra99AuctionPage from './components/FlamengoCorreaDutra99AuctionPage';
+import CentroTrezeDeMaio47AuctionPage from './components/CentroTrezeDeMaio47AuctionPage';
 import SEO from './components/SEO';
 import ScrollReveal from './components/ScrollReveal';
 
@@ -911,6 +913,16 @@ const AppContent: React.FC = () => {
           <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/leblon/apartamento/rua-capitao-cesar-de-andrade-168-apto-1104" element={<LeblonCapitaoCesarDeAndrade168AuctionPage />} />
           <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/leblon/apartamento/rua-capitao-cesar-de-andrade-168/" element={<LeblonCapitaoCesarDeAndrade168AuctionPage />} />
           <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/leblon/apartamento/rua-capitao-cesar-de-andrade-168" element={<LeblonCapitaoCesarDeAndrade168AuctionPage />} />
+
+          <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/flamengo/apartamento/rua-correa-dutra-99-apto-803/" element={<FlamengoCorreaDutra99AuctionPage />} />
+          <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/flamengo/apartamento/rua-correa-dutra-99-apto-803" element={<FlamengoCorreaDutra99AuctionPage />} />
+          <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/flamengo/apartamento/rua-correa-dutra-99/" element={<FlamengoCorreaDutra99AuctionPage />} />
+          <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/flamengo/apartamento/rua-correa-dutra-99" element={<FlamengoCorreaDutra99AuctionPage />} />
+
+          <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/centro/apartamento/avenida-treze-de-maio-47-apto-1808/" element={<CentroTrezeDeMaio47AuctionPage />} />
+          <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/centro/apartamento/avenida-treze-de-maio-47-apto-1808" element={<CentroTrezeDeMaio47AuctionPage />} />
+          <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/centro/apartamento/avenida-treze-de-maio-47/" element={<CentroTrezeDeMaio47AuctionPage />} />
+          <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/centro/apartamento/avenida-treze-de-maio-47" element={<CentroTrezeDeMaio47AuctionPage />} />
 
           {/* Alias da rota de assessoria em leilões */}
           <Route path="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/" element={<ServiceDetail />} />
