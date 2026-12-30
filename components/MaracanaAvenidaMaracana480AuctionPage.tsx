@@ -7,7 +7,7 @@ import {
   DollarSign, Compass, Home, Award, Layers, Shield
 } from 'lucide-react';
 import SEO from './SEO';
-import buildingImage from '../src/assets/images/regenerated_image_1787601886926.png';
+import buildingImage from '../src/assets/images/optimized/regenerated_image_1787601886926.webp';
 import { useLanguage } from '../context/LanguageContext';
 import { editalCommon, editaisData } from '../translations/editais';
 
@@ -121,6 +121,7 @@ const MaracanaAvenidaMaracana480AuctionPage: React.FC<MaracanaAvenidaMaracana480
         title={`${item.title} | Soares Martins Advogados`}
         description={item.subtitle}
         image={buildingImage}
+        canonical={canonicalUrl}
         schema={pageSchema}
       />
 

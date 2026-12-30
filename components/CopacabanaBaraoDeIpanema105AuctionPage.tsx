@@ -6,7 +6,7 @@ import {
   ShieldCheck, FileCheck, Landmark, CheckCircle2, Scale, Sparkles, ShieldAlert
 } from 'lucide-react';
 import SEO from './SEO';
-import buildingImage from '../src/assets/images/regenerated_image_1789604170997.png';
+import buildingImage from '../src/assets/images/optimized/regenerated_image_1789604170997.webp';
 import { useLanguage } from '../context/LanguageContext';
 import { editalCommon, editaisData } from '../translations/editais';
 
@@ -122,7 +122,7 @@ const CopacabanaBaraoDeIpanema105AuctionPage: React.FC<CopacabanaBaraoDeIpanema1
       "@id": "https://soaresmartinsadv.com/#legalservice",
       "name": "Soares Martins Advogados — Assessoria Jurídica em Leilões Judiciais",
       "url": "https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/",
-      "logo": "https://soaresmartinsadv.com/logo.png",
+      "logo": "https://soaresmartinsadv.com/favicon.svg",
       "telephone": "+55-21-97954-9241",
       "email": "soaresmartinsadv@hotmail.com",
       "address": {
@@ -160,6 +160,7 @@ const CopacabanaBaraoDeIpanema105AuctionPage: React.FC<CopacabanaBaraoDeIpanema1
         title={`${item.title} | Soares Martins Advogados`}
         description={item.subtitle}
         image={buildingImage}
+        canonical={canonicalUrl}
         schema={pageSchema}
       />
 

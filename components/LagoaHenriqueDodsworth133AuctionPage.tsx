@@ -6,7 +6,7 @@ import {
   ShieldCheck, FileCheck, Landmark, CheckCircle2, Scale, Clock, Sparkles
 } from 'lucide-react';
 import SEO from './SEO';
-import buildingImage from '../src/assets/images/regenerated_image_1792422500386.png';
+import buildingImage from '../src/assets/images/optimized/regenerated_image_1792422500386.webp';
 import { useLanguage } from '../context/LanguageContext';
 import { editalCommon, editaisData } from '../translations/editais';
 
@@ -607,7 +607,7 @@ const LagoaHenriqueDodsworth133AuctionPage: React.FC<LagoaHenriqueDodsworth133Au
               {
                 title: 'Copacabana — R. Mascarenhas de Moraes 190 (Apto 703)',
                 desc: '110 m² • Silencioso • 5º RGI Matrícula 6.425 • 2ª Praça R$ 478.000,00',
-                path: '/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/apartamento/rua-marechal-mascarenhas-de-moraes-190-apto-703/'
+                path: '/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/apartamento/rua-marechal-mascarenhas-de-morais-190-apto-703/'
               },
               {
                 title: 'Icaraí / Niterói — Av. Alberto Torres 237 (Apto 1004)',
@@ -632,7 +632,7 @@ const LagoaHenriqueDodsworth133AuctionPage: React.FC<LagoaHenriqueDodsworth133Au
               {
                 title: 'Artigo: Como Funciona a Arrematação Parcelada (Art. 895 CPC)',
                 desc: 'Entenda os requisitos legais para propor 25% de sinal e 30 parcelas em leilões',
-                path: '/blog/como-funciona-arrematacao-parcelada-leilao-judicial/'
+                path: '/blog/como-analisar-imovel-em-leilao-antes-de-dar-um-lance-guia-completo/'
               },
               {
                 title: 'Artigo: Due Diligence em Leilões Judiciais de Imóveis',

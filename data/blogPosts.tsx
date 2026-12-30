@@ -11,6 +11,7 @@ export interface Post {
   content: React.ReactNode;
   date: string;
   dateIso: string;
+  updatedIso?: string;
   category: string;
   image: string;
   readTime: string;
@@ -21,117 +22,151 @@ export const getBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] => {
     {
       id: 50,
       slug: 'comprar-imovel-para-alugar-vale-a-pena-em-2026',
-      title: 'Comprar Imóvel para Alugar Vale a Pena em 2026?',
-      excerpt: 'Descubra se comprar imóvel para alugar vale a pena em 2026. Análise de rentabilidade real, custos ocultos (ITBI, RGI, vacância), simulações, leilões e Airbnb vs. Tradicional.',
+      title: 'Comprar Imóvel para Alugar Vale a Pena em 2027?',
+      excerpt: 'Comprar imóvel para alugar vale a pena em 2027? Entenda os custos, a rentabilidade, os riscos jurídicos e os cuidados no investimento imobiliário.',
       readTime: `18 min ${t('blog_page.read_time_suffix') || 'de leitura'}`,
       content: (
         <div className="space-y-6 text-justify animate-fade-in">
-          <p>
-            O investimento imobiliário sempre ocupou uma posição de destaque na cultura financeira do brasileiro como sinônimo de segurança, solidez patrimonial e proteção contra a inflação. Contudo, diante do panorama econômico contemporâneo e das novas dinâmicas urbanas, uma pergunta recorrente entre investidores e famílias é: <strong>comprar imóvel para alugar vale a pena em 2026?</strong>
+          <p className="text-xs text-bronze/90 italic border-l-2 border-bronze/40 pl-3">
+            Atualizado em 29 de dezembro de 2026 (publicação original em 27 de agosto de 2026). Conteúdo informativo e ilustrativo, sem recomendação individualizada de investimento nem promessa de rentabilidade.
           </p>
 
           <p>
-            A resposta técnica exige ir muito além do cálculo ingênuo de dividir o valor estimado do aluguel mensal pelo preço de anúncio do imóvel. Investir no mercado imobiliário com sucesso demanda uma avaliação rigorosa do <em>Cap Rate</em> líquido (taxa de capitalização real), a consideração dos custos de aquisição e manutenção que frequentemente passam despercebidos, o impacto da vacância, a segurança jurídica do contrato de locação e as diferenças fundamentais entre a locação residencial tradicional e a locação por temporada (como Airbnb).
+            O investimento imobiliário sempre ocupou posição relevante no planejamento patrimonial de famílias e investidores. Diante do cenário econômico, das alterações tributárias recentes e das novas dinâmicas de locação urbana, uma dúvida recorrente permanece: <strong>comprar imóvel para alugar vale a pena em 2027?</strong>
           </p>
 
-          <h2 className="text-white text-2xl font-serif mt-6">O Cenário Imobiliário e Macroeconômico: Vale a Pena Comprar Imóvel para Renda?</h2>
           <p>
-            Avaliar a atratividade do investimento imobiliário exige confrontá-lo com as alternativas de renda fixa e com a valorização de capital no longo prazo. Um imóvel não gera apenas rendimentos periódicos de aluguel; ele proporciona <strong>apreciação do valor venal do ativo</strong>, blindagem contra corrosão monetária (já que os contratos de locação são reajustados por índices de inflação como IPCA ou IGP-M) e a consolidação de um patrimônio tangível inalienável.
-          </p>
-          <p>
-            No mercado do Rio de Janeiro — especialmente em bairros consolidados da Zona Sul e Zona Norte como Copacabana, Ipanema, Botafogo, Flamengo, Tijuca, Maracanã e na Barra da Tijuca —, a escassez de terrenos para novos lançamentos sustenta a valorização contínua do metro quadrado e garante uma demanda resiliente por locação residencial e turística.
+            Uma resposta tecnicamente responsável exige ir além da divisão simples do aluguel mensal estimado pelo preço anunciado do imóvel. É necessário considerar o <em>resultado operacional líquido</em> (antes de tributos e outros encargos), os custos de aquisição e manutenção, a vacância, o regime tributário aplicável, o financiamento (quando houver), a segurança contratual e as diferenças jurídicas entre locação residencial tradicional e locação de curta duração (como por plataformas digitais).
           </p>
 
-          <h2 className="text-white text-2xl font-serif mt-6">Como Calcular a Rentabilidade Real do Imóvel (Cap Rate Bruto vs. Líquido)</h2>
+          <h2 className="text-white text-2xl font-serif mt-6">O Cenário Imobiliário e Macroeconômico para 2027</h2>
           <p>
-            Um dos erros mais graves do investidor iniciante é calcular a rentabilidade com base no <strong>Yield Bruto</strong>, ignorando que tributos, taxas de administração, períodos sem inquilino e despesas extraordinárias corroem substancialmente o fluxo de caixa.
+            Avaliar a atratividade da compra de um imóvel para renda requer compará-la às alternativas financeiras disponíveis, considerando liquidez, risco de vacância, custos de transação e potencial — nunca garantido — de valorização imobiliária no longo prazo. Em mercados urbanos consolidados do Rio de Janeiro, como bairros da Zona Sul, Zona Norte e Barra da Tijuca, a demanda por moradia e o perfil específico de cada micro-região influenciam diretamente o aluguel praticado e o tempo de recolocação do imóvel.
+          </p>
+          <p>
+            Os resultados concretos variam sensivelmente conforme o preço efetivamente negociado, custos totais de aquisição, tributação individual, vacância, inadimplência, despesas extraordinárias e eventual uso de crédito imobiliário.
+          </p>
+
+          <h2 className="text-white text-2xl font-serif mt-6">Como Calcular o Retorno Operacional do Imóvel (Bruto vs. Operacional)</h2>
+          <p>
+            Um erro frequente na análise preliminar é observar apenas o <strong>Yield Bruto</strong>, desconsiderando vacância, taxa de administração e manutenção ordinária — ou subtraindo despesas a partir de uma suposta "receita líquida" já deduzida. As fórmulas de referência devem manter coerência conceitual:
           </p>
 
           <div className="bg-white/5 p-6 rounded-2xl border border-white/10 my-4 space-y-3">
-            <h3 className="text-bronze font-serif font-bold text-lg">Fórmulas Essenciais de Rentabilidade Imobiliária</h3>
+            <h3 className="text-bronze font-serif font-bold text-lg">Fórmulas de Referência (Antes de Tributos)</h3>
             <p className="text-sm text-gray-300">
-              <strong>1. Rental Yield Bruto Anual:</strong> <br />
-              <span className="font-mono text-xs bg-midnight px-2 py-1 rounded inline-block mt-1">Yield Bruto (%) = (Aluguel Mensal × 12) ÷ Preço de Compra do Imóvel × 100</span>
+              <strong>1. Yield Bruto Anual:</strong> <br />
+              <span className="font-mono text-xs bg-midnight px-2 py-1 rounded inline-block mt-1">Yield Bruto (%) = (Receita Potencial Anual ÷ Preço de Compra) × 100</span>
             </p>
             <p className="text-sm text-gray-300">
-              <strong>2. Cap Rate Líquido Real (NOI - Net Operating Income):</strong> <br />
-              <span className="font-mono text-xs bg-midnight px-2 py-1 rounded inline-block mt-1">Cap Rate Líquido (%) = (Receita Líquida Anual − Despesas Operacionais Totais) ÷ Custo Total de Aquisição × 100</span>
+              <strong>2. Retorno Operacional sobre Investimento Total (Yield on Cost / NOI pré-tributos):</strong> <br />
+              <span className="font-mono text-xs bg-midnight px-2 py-1 rounded inline-block mt-1">Retorno Operacional (%) = (Receita Efetiva Anual − Despesas Operacionais) ÷ Investimento Total × 100</span>
             </p>
           </div>
 
           <p>
-            Para obter o retorno efetivo, o denominador da fração não pode ser apenas o valor de compra registrado em contrato, mas sim o <strong>Custo Total de Aquisição (Investimento Total)</strong>, que engloba tributos, emolumentos cartorários e eventuais reformas iniciais.
+            A <strong>Receita Efetiva Anual</strong> corresponde à receita potencial anual menos a provisão de vacância. Já o denominador deve contemplar o <strong>Investimento Total</strong> (preço de compra acrescido de ITBI, escritura, registro e reparos iniciais), e não apenas o preço nominal de aquisição.
           </p>
 
-          <h2 className="text-white text-2xl font-serif mt-6">Os Custos de Aquisição e Operação que a Maioria dos Investidores Esquece</h2>
+          <h2 className="text-white text-2xl font-serif mt-6">Custos de Aquisição e Operação que Reduzem o Retorno</h2>
           <p>
-            Ao planejar a compra de um imóvel para gerar renda de locação, é crucial provisionar despesas que podem representar de <strong>8% a 15% além do valor venal do imóvel</strong>. Vejamos os principais encargos:
+            No planejamento financeiro, é prudente estimar os custos acessórios de compra e operação antes de assumir o compromisso. Os principais itens costumam incluir:
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
             <div className="bg-midnight-light/40 p-5 rounded-xl border border-white/10">
               <h4 className="text-white font-serif font-bold text-base mb-2 text-bronze">1. Custos de Transmissão e Cartório</h4>
               <ul className="text-xs text-gray-300 space-y-1.5 list-disc pl-4">
-                <li><strong>ITBI (Imposto de Transmissão de Bens Imóveis):</strong> alíquota municipal (no Rio de Janeiro, 3% sobre o valor venal ou de transação);</li>
-                <li><strong>Escritura Pública de Compra e Venda:</strong> custas do Cartório de Notas tabeladas por faixas de valor;</li>
-                <li><strong>Registro de Imóveis (RGI):</strong> emolumentos para inscrição da matrícula definitiva no Registro de Imóveis competente;</li>
-                <li><strong>Certidões e Auditoria Prévia (Due Diligence):</strong> pesquisa forense e certidões cíveis, fiscais e trabalhistas do vendedor.</li>
+                <li><strong>ITBI (Imposto sobre Transmissão de Bens Imóveis):</strong> no Município do Rio de Janeiro, adota-se a alíquota geral de 3% como referência, ressalvadas hipóteses específicas previstas em lei. Quanto à base de cálculo, devem ser considerados o Tema 1.113/STJ, os precedentes específicos sobre arrematação e a alteração do art. 38 do CTN promovida pela Lei Complementar nº 227/2026 (valor venal estimado por critérios técnicos públicos, com direito à avaliação contraditória);</li>
+                <li><strong>Escritura Pública e Registro (RGI):</strong> emolumentos tabelados conforme faixas de valor e normas estaduais;</li>
+                <li><strong>Due Diligence Prévia:</strong> análise jurídica da matrícula, dos vendedores e das certidões disponíveis para mitigação de riscos.</li>
               </ul>
             </div>
 
             <div className="bg-midnight-light/40 p-5 rounded-xl border border-white/10">
               <h4 className="text-white font-serif font-bold text-base mb-2 text-bronze">2. Custos Operacionais e Recorrentes</h4>
               <ul className="text-xs text-gray-300 space-y-1.5 list-disc pl-4">
-                <li><strong>Taxa de Administração Imobiliária:</strong> varia entre 8% e 10% do aluguel mensal na locação tradicional (ou 15% a 25% na gestão profissional de temporada);</li>
-                <li><strong>Imposto de Renda sobre Aluguel (Carnê-Leão):</strong> tributação progressiva da Pessoa Física (de 7,5% a 27,5%) ou planejamento via holding imobiliária;</li>
-                <li><strong>Taxa de Vacância Financeira:</strong> períodos sem locatário em que o proprietário assume condomínio e IPTU integralmente;</li>
-                <li><strong>Fundo de Reserva e Manutenção Preventiva:</strong> reparos estruturais, hidráulicos, elétricos e pinturas periódicas.</li>
+                <li><strong>Taxa de Administração Imobiliária:</strong> na locação tradicional, com frequência entre 8% e 10% sobre os valores efetivamente recebidos (podendo ser mais elevada na gestão de curta duração);</li>
+                <li><strong>Vacância e Períodos de Transição:</strong> meses sem locatário em que condomínio e IPTU recaem sobre o proprietário;</li>
+                <li><strong>Manutenção e Conservação:</strong> reparos ordinários, adequações e provisões para conservação do imóvel;</li>
+                <li><strong>Tributos sobre a Renda:</strong> impacto variável conforme o enquadramento fiscal (pessoa física, pessoa jurídica ou não residente).</li>
               </ul>
             </div>
           </div>
 
-          <h2 className="text-white text-2xl font-serif mt-6">Simulação Numérica Real: Comprando um Imóvel Tradicional de R$ 500.000</h2>
+          <h2 className="text-white text-2xl font-serif mt-6">Simulação Numérica Hipotética e Ilustrativa (Imóvel de R$ 500.000,00)</h2>
           <p>
-            Vejamos uma simulação prática e transparente de rentabilidade para a compra de um apartamento padrão de <strong>R$ 500.000,00</strong> no mercado tradicional, com locação residencial de 30 meses:
+            A título <strong>estritamente hipotético e ilustrativo</strong> — sem promessa ou garantia de rentabilidade —, observe como os custos de aquisição e operação afetam o retorno operacional de um apartamento de R$ 500.000,00 com aluguel estimado de R$ 2.600,00/mês e provisão de vacância equivalente a meio mês por ano (1 mês a cada 24 meses):
           </p>
 
           <div className="bg-midnight-light/50 rounded-2xl p-6 border border-white/10 space-y-4 my-6">
-            <h3 className="text-white font-serif font-bold text-lg">Cenário Financeiro: Aquisição e Fluxo Anual</h3>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
-              <div className="space-y-2 bg-midnight/60 p-4 rounded-xl border border-white/5">
-                <div className="text-bronze font-bold uppercase tracking-wider">Desembolso Inicial Total</div>
-                <div className="flex justify-between"><span>Preço de Compra:</span><span className="text-white font-medium">R$ 500.000,00</span></div>
-                <div className="flex justify-between"><span>ITBI (3% no RJ):</span><span className="text-white font-medium">R$ 15.000,00</span></div>
-                <div className="flex justify-between"><span>Escritura e RGI:</span><span className="text-white font-medium">R$ 8.500,00</span></div>
-                <div className="flex justify-between"><span>Pequena Reforma / Pintura:</span><span className="text-white font-medium">R$ 15.000,00</span></div>
-                <div className="flex justify-between border-t border-white/10 pt-1 font-bold"><span className="text-white">Investimento Total (A):</span><span className="text-bronze font-bold">R$ 538.500,00</span></div>
-              </div>
-
-              <div className="space-y-2 bg-midnight/60 p-4 rounded-xl border border-white/5">
-                <div className="text-bronze font-bold uppercase tracking-wider">Fluxo de Caixa Operacional Anual</div>
-                <div className="flex justify-between"><span>Aluguel Mensal Estimado:</span><span className="text-white font-medium">R$ 2.600,00</span></div>
-                <div className="flex justify-between"><span>Receita Bruta (12 meses):</span><span className="text-white font-medium">R$ 31.200,00</span></div>
-                <div className="flex justify-between"><span>Taxa de Adm (8%):</span><span className="text-red-400 font-medium">- R$ 2.496,00</span></div>
-                <div className="flex justify-between"><span>Provisão Vacância (1 mês a cada 24m):</span><span className="text-red-400 font-medium">- R$ 1.300,00</span></div>
-                <div className="flex justify-between"><span>Manutenção Ordinária:</span><span className="text-red-400 font-medium">- R$ 1.500,00</span></div>
-                <div className="flex justify-between border-t border-white/10 pt-1 font-bold"><span className="text-white">Receita Líquida Anual (B):</span><span className="text-emerald-400 font-bold">R$ 25.904,00</span></div>
-              </div>
+            <h3 className="text-white font-serif font-bold text-lg">Cenário Financeiro Ilustrativo (Antes de Tributos e Outros Custos)</h3>
+            <div className="overflow-x-auto">
+              <table className="w-full text-left text-xs sm:text-sm text-gray-300 border-collapse">
+                <thead>
+                  <tr className="border-b border-white/10 text-bronze uppercase tracking-wider font-bold">
+                    <th className="py-2.5 px-3">Indicador</th>
+                    <th className="py-2.5 px-3 text-right">Valor</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-white/5">
+                  <tr>
+                    <td className="py-2 px-3">Investimento total <span className="text-text-muted text-xs">(R$ 500.000 compra + R$ 15.000 ITBI ref. 3% + R$ 8.500 escritura/RGI + R$ 15.000 reparos)</span></td>
+                    <td className="py-2 px-3 text-right text-white font-semibold">R$ 538.500,00</td>
+                  </tr>
+                  <tr>
+                    <td className="py-2 px-3">Receita potencial anual <span className="text-text-muted text-xs">(12 × R$ 2.600,00)</span></td>
+                    <td className="py-2 px-3 text-right text-white font-medium">R$ 31.200,00</td>
+                  </tr>
+                  <tr>
+                    <td className="py-2 px-3">Vacância estimada <span className="text-text-muted text-xs">(1 mês a cada 24 meses)</span></td>
+                    <td className="py-2 px-3 text-right text-red-400 font-medium">R$ 1.300,00</td>
+                  </tr>
+                  <tr>
+                    <td className="py-2 px-3">Receita efetiva anual</td>
+                    <td className="py-2 px-3 text-right text-white font-medium">R$ 29.900,00</td>
+                  </tr>
+                  <tr>
+                    <td className="py-2 px-3">Administração <span className="text-text-muted text-xs">(8% sobre a receita efetiva)</span></td>
+                    <td className="py-2 px-3 text-right text-red-400 font-medium">R$ 2.392,00</td>
+                  </tr>
+                  <tr>
+                    <td className="py-2 px-3">Manutenção</td>
+                    <td className="py-2 px-3 text-right text-red-400 font-medium">R$ 1.500,00</td>
+                  </tr>
+                  <tr>
+                    <td className="py-2 px-3 font-bold text-white">Resultado operacional antes de tributos e outros custos</td>
+                    <td className="py-2 px-3 text-right text-emerald-400 font-bold">R$ 26.008,00</td>
+                  </tr>
+                  <tr>
+                    <td className="py-2 px-3 font-bold text-white">Retorno operacional sobre investimento total</td>
+                    <td className="py-2 px-3 text-right text-emerald-400 font-bold">4,83% ao ano</td>
+                  </tr>
+                </tbody>
+              </table>
             </div>
-
-            <div className="bg-midnight/80 p-4 rounded-xl border border-emerald-500/30 flex flex-col sm:flex-row items-center justify-between gap-4">
-              <div>
-                <div className="text-xs text-text-muted uppercase tracking-wider">Rentabilidade Líquida Real (Cap Rate Anual)</div>
-                <div className="text-xl sm:text-2xl font-serif font-bold text-emerald-400">4,81% ao ano + Valorização Imobiliária</div>
-              </div>
-              <div className="text-xs text-gray-300 text-right sm:max-w-xs">
-                Acrescentando uma valorização patrimonial média histórica de <strong>5% a 7% ao ano</strong>, o retorno total composto atinge <strong>9,8% a 11,8% a.a.</strong>, blindado da inflação.
-              </div>
-            </div>
+            <p className="text-xs text-text-muted italic">
+              Nota: Trata-se de exemplo hipotético e simplificado. Não foram descontados tributos sobre a renda, eventuais custos extraordinários de condomínio, IPTU durante a vacância efetiva, seguro, financiamento ou despesas de desocupação. O retorno real pode ser significativamente inferior ou superior conforme as circunstâncias concretas do imóvel e do investidor.
+            </p>
           </div>
 
-          <h2 className="text-white text-2xl font-serif mt-6">Aluguel Tradicional vs. Aluguel por Temporada (Airbnb): Qual Vale Mais a Pena?</h2>
+          <h2 className="text-white text-2xl font-serif mt-6">Aspectos Tributários em 2027: PF, PJ e Não Residente Fiscal</h2>
           <p>
-            Uma das dúvidas mais frequentes no mercado imobiliário diz respeito à escolha entre a locação tradicional de longo prazo (regida pela <Link to="/blog/contrato-de-aluguel-ativo-quando-proprietario-pode-pedir-imovel-de-volta/" className="text-bronze hover:underline font-bold">Lei do Inquilinato nº 8.245/1991</Link>) e o aluguel por temporada ou plataformas digitais (como Airbnb e Booking).
+            A tributação sobre rendimentos de locação exige avaliação contábil e jurídica individualizada, sobretudo diante das mudanças legislativas recentes e da transição da reforma tributária prevista a partir de 2027:
+          </p>
+          <ul className="list-disc pl-5 space-y-2 text-text-muted text-sm">
+            <li><strong>Pessoa Física (PF):</strong> Os aluguéis recebidos sujeitam-se às regras de apuração mensal e anual do Imposto de Renda, considerando as faixas progressivas e deduções legais cabíveis (incluindo os efeitos da <strong>Lei nº 15.270/2025</strong>, que alterou regras de isenção, tributação de lucros/dividendos acima de determinados patamares e tributação mínima para altas rendas). Não se deve confundir a <em>alíquota marginal</em> da faixa superior (como 27,5%) com a <em>alíquota efetiva</em> suportada pelo contribuinte sobre o total recebido;</li>
+            <li><strong>Pessoa Jurídica (PJ):</strong> Estruturas societárias ou holdings patrimoniais podem apresentar vantagens ou desvantagens conforme o volume de receita, custos operacionais, despesas contábeis, distribuição de lucros e enquadramento tributário. <strong>Não é correto tratar o percentual histórico de 11,33% como carga tributária definitiva para 2027</strong>, já que a regulamentação e a transição da reforma tributária podem alterar a carga aplicável;</li>
+            <li><strong>Não Residente Fiscal:</strong> Rendimentos de imóveis situados no Brasil recebidos por pessoas físicas ou jurídicas residentes no exterior submetem-se a regras específicas de retenção na fonte e eventuais tratados para evitar bitributação, variando conforme a jurisdição e a natureza do rendimento;</li>
+            <li><strong>Reforma Tributária sobre o Consumo (LC nº 214/2025 e LC nº 227/2026):</strong> A legislação instituiu a fase de testes em 2026 e o início gradual da transição em 2027 para a contribuição e o imposto sobre bens e serviços (CBS/IBS), inclusive com regras e limites específicos para locação de imóveis (como critérios de volume de receita e quantidade de imóveis para incidência na pessoa física, redutores previstos em lei e regimes de transição para contratos anteriores). Como diversas alíquotas de referência e regulamentações complementares estão sujeitas a definição definitiva, <strong>não se devem assumir alíquotas estimadas de 2027 como finais</strong>.</li>
+          </ul>
+          <p className="text-text-muted text-sm">
+            Em vez de aplicar percentuais padronizados ou tabelas genéricas de retorno líquido pós-imposto, recomenda-se realizar uma <strong>avaliação tributária individualizada</strong> com advogado tributarista e contador antes de definir o formato de aquisição e gestão dos aluguéis.
+          </p>
+
+          <h2 className="text-white text-2xl font-serif mt-6">Aluguel Tradicional vs. Locação por Temporada e Airbnb</h2>
+          <p>
+            A escolha entre a locação residencial tradicional (regida pela <Link to="/blog/contrato-de-aluguel-ativo-quando-proprietario-pode-pedir-imovel-de-volta/" className="text-bronze hover:underline font-bold">Lei do Inquilinato nº 8.245/1991</Link>) e a disponibilização do imóvel por curtos períodos em plataformas digitais (como Airbnb e similares) envolve aspectos econômicos, operacionais e jurídicos relevantes:
           </p>
 
           <div className="overflow-x-auto my-6">
@@ -139,144 +174,148 @@ export const getBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] => {
               <thead className="bg-midnight-light text-bronze uppercase tracking-wider font-bold">
                 <tr>
                   <th className="p-4 border-b border-white/10">Critério Comparativo</th>
-                  <th className="p-4 border-b border-white/10">Locação Tradicional (30 meses)</th>
-                  <th className="p-4 border-b border-white/10">Locação por Temporada (Airbnb)</th>
+                  <th className="p-4 border-b border-white/10">Locação Tradicional</th>
+                  <th className="p-4 border-b border-white/10">Curta Duração (ex.: Airbnb)</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-white/5 bg-midnight/40 text-gray-300">
                 <tr>
                   <td className="p-4 font-bold text-white">Previsibilidade de Renda</td>
-                  <td className="p-4 text-emerald-400 font-medium">Alta (fluxo mensal fixo contratual)</td>
-                  <td className="p-4 text-amber-400 font-medium">Variável (sujeita a sazonalidade e turismo)</td>
+                  <td className="p-4 text-emerald-400 font-medium">Maior (fluxo mensal contratual)</td>
+                  <td className="p-4 text-amber-400 font-medium">Variável (sazonalidade, ocupação e concorrência)</td>
                 </tr>
                 <tr>
-                  <td className="p-4 font-bold text-white">Potencial de Rentabilidade</td>
-                  <td className="p-4">Cap Rate líquido de 4,5% a 6,5% a.a.</td>
-                  <td className="p-4 text-emerald-400 font-bold">Cap Rate líquido de 7,5% a 12% a.a. (se bem localizado)</td>
-                </tr>
-                <tr>
-                  <td className="p-4 font-bold text-white">Custos Operacionais Iniciais</td>
-                  <td className="p-4">Baixos (imóvel desocupado ou semi-mobiliado)</td>
-                  <td className="p-4 text-red-300">Altos (mobília completa, enxoval, ar-condicionado, Wi-Fi)</td>
+                  <td className="p-4 font-bold text-white">Custos Iniciais e Operacionais</td>
+                  <td className="p-4">Em regra menores</td>
+                  <td className="p-4 text-red-300">Mais elevados (mobília, enxoval, limpeza, taxas de plataforma e gestão)</td>
                 </tr>
                 <tr>
                   <td className="p-4 font-bold text-white">Gestão e Dedicação</td>
-                  <td className="p-4">Passiva (delegável a uma administradora tradicional)</td>
-                  <td className="p-4 text-amber-300">Ativa (check-in/check-out, limpeza, atendimento 24h)</td>
+                  <td className="p-4">Menor exigência diária</td>
+                  <td className="p-4 text-amber-300">Mais intensa (check-in/out, manutenção e atendimento)</td>
                 </tr>
                 <tr>
-                  <td className="p-4 font-bold text-white">Quem Paga Condomínio e IPTU?</td>
-                  <td className="p-4 text-emerald-400">Repassado integralmente ao inquilino</td>
-                  <td className="p-4 text-red-300">Pago pelo proprietário em todos os meses</td>
-                </tr>
-                <tr>
-                  <td className="p-4 font-bold text-white">Inadimplência e Risco de Despejo</td>
-                  <td className="p-4">Risco existe (exige garantia locatícia sólida)</td>
-                  <td className="p-4 text-emerald-400">Quase nulo (pagamento antecipado via plataforma)</td>
+                  <td className="p-4 font-bold text-white">Condomínio e IPTU</td>
+                  <td className="p-4 text-emerald-400">Podem ser repassados ao locatário conforme contrato e lei</td>
+                  <td className="p-4 text-red-300">Em regra custeados pelo proprietário</td>
                 </tr>
                 <tr>
                   <td className="p-4 font-bold text-white">Restrições Condominiais</td>
-                  <td className="p-4 text-emerald-400">Totalmente permitida por lei</td>
-                  <td className="p-4 text-amber-400">Necessita checagem prévia na Convenção do Edifício</td>
+                  <td className="p-4 text-emerald-400">Permitida na destinação residencial</td>
+                  <td className="p-4 text-amber-400">Exige exame da convenção, assembleias e jurisprudência do STJ</td>
                 </tr>
               </tbody>
             </table>
           </div>
 
           <p>
-            <strong>Veredito:</strong> Para imóveis compactos (estúdios, 1 quarto e conjugados) situados em polos turísticos e corporativos (como Copacabana, Ipanema, Leblon, Botafogo e Barra da Tijuca), o aluguel por temporada pode proporcionar até o <strong>dobro do rendimento bruto</strong>. No entanto, se o proprietário não tiver tempo para administrar a operação ou residir fora da cidade, a taxa de administração de operadoras de temporada (18% a 25%) reduz a diferença em relação à estabilidade da locação tradicional.
+            <strong>Atenção jurídica sobre Airbnb e Tema 1.443/STJ:</strong> A discussão sobre a possibilidade de impedir locações de curta duração em condomínios residenciais que não possuem proibição expressa na convenção encontra-se submetida ao rito dos recursos repetitivos no Superior Tribunal de Justiça por meio do <strong>Tema 1.443/STJ</strong> (paradigmas <strong>REsp 2.272.537/SC</strong> e <strong>REsp 2.272.536/SP</strong>, rel. Min. Raul Araújo, Segunda Seção), com determinação de <strong>suspensão dos processos</strong> que discutam idêntica questão jurídica. Embora a Segunda Seção tenha examinado controvérsia semelhante no julgamento do <strong>REsp 2.121.055/MG</strong> (maio de 2026) — sob a perspectiva da atipicidade e da destinação residencial —, tal precedente <em>não constitui tese repetitiva definitiva</em>. Por isso, antes de comprar um imóvel com foco em plataformas digitais, é indispensável examinar cuidadosamente a <strong>convenção condominial</strong> e as <strong>deliberações assembleares</strong> vigentes no edifício.
           </p>
 
-          <h2 className="text-white text-2xl font-serif mt-6">Como os Imóveis de Leilão Judicial Maximizam a Rentabilidade do Aluguel</h2>
+          <h2 className="text-white text-2xl font-serif mt-6">Imóveis de Leilão Judicial e Impacto no Yield</h2>
           <p>
-            Uma das estratégias mais eficientes para investidores sofisticados multiplicarem a taxa de retorno na compra para renda é a aquisição de imóveis por meio de <Link to="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/" className="text-bronze hover:underline font-bold">leilões judiciais imobiliários</Link>.
-          </p>
-          <p>
-            Enquanto na compra convencional de mercado o investidor adquire o bem pelo valor integral de tabela, nos leilões judiciais em 2ª praça é possível arrematar imóveis com <strong>descontos reais de 40% a 50% sobre o valor da avaliação judicial</strong>.
+            Investidores também avaliam a aquisição via <Link to="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/" className="text-bronze hover:underline font-bold">leilões judiciais imobiliários</Link> como alternativa para buscar redução no custo de entrada. No entanto, não há garantia de desconto específico nem de retorno superior, pois custos ocultos e riscos processuais podem comprometer a margem prevista.
           </p>
 
           <div className="bg-midnight-light/50 rounded-2xl p-6 border border-bronze/30 space-y-4 my-6">
             <h3 className="text-bronze font-serif font-bold text-lg flex items-center gap-2">
-              Comparativo de Yield: Compra de Mercado vs. Arrematação em Leilão
+              Comparativo Ilustrativo de Yield Bruto sobre Investimento Total: Compra Tradicional vs. Leilão (Hipótese Didática)
             </h3>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
-              <div className="bg-midnight/60 p-4 rounded-xl border border-white/5 space-y-2">
-                <div className="text-white font-bold uppercase tracking-wider">Cenário A: Compra Tradicional de Mercado</div>
-                <p><strong>Preço de Compra:</strong> R$ 500.000,00</p>
-                <p><strong>Aluguel de Mercado:</strong> R$ 2.600,00 / mês</p>
-                <p><strong>Yield Bruto Anual:</strong> <span className="text-amber-400 font-bold">6,24% a.a.</span></p>
-              </div>
-
-              <div className="bg-midnight/60 p-4 rounded-xl border border-emerald-500/30 space-y-2">
-                <div className="text-emerald-400 font-bold uppercase tracking-wider">Cenário B: Imóvel Idêntico em Leilão (2ª Praça a 50%)</div>
-                <p><strong>Preço de Arrematação:</strong> R$ 250.000,00</p>
-                <p><strong>Despesas Processuais + Reforma (R$ 50.000):</strong> R$ 300.000,00</p>
-                <p><strong>Aluguel de Mercado:</strong> R$ 2.600,00 / mês</p>
-                <p><strong>Yield Bruto Anual:</strong> <span className="text-emerald-400 font-bold">10,40% a.a. (Quase o dobro de rentabilidade!)</span></p>
-              </div>
+            <div className="overflow-x-auto">
+              <table className="w-full text-left text-xs sm:text-sm text-gray-300 border-collapse">
+                <thead>
+                  <tr className="border-b border-white/10 text-bronze uppercase tracking-wider font-bold">
+                    <th className="py-2.5 px-3">Indicador (base equivalente)</th>
+                    <th className="py-2.5 px-3 text-right">Compra tradicional</th>
+                    <th className="py-2.5 px-3 text-right">Arrematação em leilão</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-white/5">
+                  <tr>
+                    <td className="py-2 px-3">Investimento total considerado</td>
+                    <td className="py-2 px-3 text-right text-white font-semibold">R$ 538.500,00</td>
+                    <td className="py-2 px-3 text-right text-white font-semibold">R$ 300.000,00</td>
+                  </tr>
+                  <tr>
+                    <td className="py-2 px-3 text-xs text-text-muted">Composição ilustrativa</td>
+                    <td className="py-2 px-3 text-right text-xs text-text-muted">R$ 500.000,00 + R$ 15.000,00 ITBI (ref. 3%) + R$ 8.500,00 escritura/RGI + R$ 15.000,00 reparos</td>
+                    <td className="py-2 px-3 text-right text-xs text-text-muted">R$ 250.000,00 lance + R$ 50.000,00 provisão ilustrativa de custos</td>
+                  </tr>
+                  <tr>
+                    <td className="py-2 px-3">Receita potencial anual <span className="text-text-muted text-xs">(12 × R$ 2.600,00)</span></td>
+                    <td className="py-2 px-3 text-right text-white font-medium">R$ 31.200,00</td>
+                    <td className="py-2 px-3 text-right text-white font-medium">R$ 31.200,00</td>
+                  </tr>
+                  <tr>
+                    <td className="py-2 px-3 font-bold text-white">Rentabilidade bruta anual sobre investimento total</td>
+                    <td className="py-2 px-3 text-right text-amber-400 font-bold">5,79% a.a.</td>
+                    <td className="py-2 px-3 text-right text-emerald-400 font-bold">10,40% a.a.</td>
+                  </tr>
+                </tbody>
+              </table>
             </div>
             <p className="text-xs text-text-muted italic">
-              *Nota: A arrematação judicial exige assessoria jurídica especializada em <Link to="/blog/como-analisar-imovel-em-leilao-antes-de-dar-um-lance-guia-completo/" className="text-bronze hover:underline font-bold">Due Diligence de leilões</Link> para auditar a matrícula no RGI, débitos condominiais anteriores e garantir a rápida desocupação e imissão na posse.
+              *Aviso importante: Trata-se de exercício estritamente hipotético e ilustrativo, elaborado sobre bases equivalentes de investimento total, sem promessa ou garantia de rentabilidade. Dependendo do caso concreto, apenas comissão de leiloeiro, ITBI (observado o art. 38 do CTN com a redação da LC nº 227/2026 e o Tema 1.113/STJ), registro, reforma, honorários, desocupação, vacância e encargos condominiais podem ultrapassar R$ 50.000,00, reduzindo ou invertendo o diferencial estimado. Não foram deduzidos vacância, administração, manutenção, tributos ou financiamento nesta comparação bruta (para o retorno operacional após despesas na compra tradicional, veja o quadro de 4,83% a.a. acima). Recomenda-se leitura do guia de <Link to="/blog/como-analisar-imovel-em-leilao-antes-de-dar-um-lance-guia-completo/" className="text-bronze hover:underline font-bold">Due Diligence de leilões</Link>.
             </p>
           </div>
 
           <div className="bg-white/5 p-6 rounded-2xl border border-white/10 my-6">
-            <h3 className="text-white text-lg font-serif font-bold mb-3">Quadro de Dicas Práticas para Investir com Segurança em 2026</h3>
+            <h3 className="text-white text-lg font-serif font-bold mb-3">Dicas Práticas para Avaliar um Imóvel para Renda em 2027</h3>
             <ul className="list-disc pl-5 space-y-2 text-text-muted text-sm">
-              <li><strong>Priorize bairros com liquidez consolidada:</strong> Imóveis próximos a estações de metrô, praias, polos universitários e centros comerciais têm vacância reduzida e valorização mais rápida;</li>
-              <li><strong>Audite a Convenção Condominial antes da compra:</strong> Se o seu objetivo for locação por Airbnb, verifique se a convenção não contém cláusula expressa que proíba locações de curta duração;</li>
-              <li><strong>Exija garantias locatícias sólidas:</strong> Em contratos tradicionais, dê preferência ao seguro-fiança locatício ou caução imobiliária registrada, prevenindo prejuízos em caso de inadimplência;</li>
-              <li><strong>Formalize vistorias minuciosas:</strong> Realize laudos de vistoria de entrada e saída com fotos e assinaturas digitais, resguardando o direito à <Link to="/blog/responsabilidade-por-reparos-no-imovel-alugado-locador-inquilino/" className="text-bronze hover:underline font-bold">cobrança de reparos por mau uso</Link>;</li>
-              <li><strong>Considere a estrutura societária (Holding Patrimonial):</strong> Para quem possui múltiplos imóveis de aluguel, tributar a receita imobiliária na Pessoa Jurídica (Lucro Presumido ~11,33%) costuma ser muito mais vantajoso que o Carnê-Leão da Pessoa Física (até 27,5%).</li>
+              <li><strong>Avalie a liquidez da microrregião:</strong> Proximidade de transporte, serviços e demanda comprovada ajudam a mitigar períodos de vacância, sem eliminá-los;</li>
+              <li><strong>Leia a Convenção e atas de assembleia:</strong> Essencial caso pretenda ofertar o imóvel em plataformas de curta duração, especialmente enquanto pende julgamento do Tema 1.443/STJ;</li>
+              <li><strong>Estruture garantias locatícias adequadas:</strong> Avalie seguro-fiança, fiador, caução ou outras garantias previstas na Lei nº 8.245/1991;</li>
+              <li><strong>Formalize laudos de vistoria:</strong> Vistorias detalhadas de entrada e saída auxiliam a apurar <Link to="/blog/responsabilidade-por-reparos-no-imovel-alugado-locador-inquilino/" className="text-bronze hover:underline font-bold">responsabilidade por reparos e conservação</Link>;</li>
+              <li><strong>Faça simulação tributária personalizada:</strong> Compare os efeitos da tributação como PF, PJ ou não residente diante da Lei nº 15.270/2025 e da reforma tributária.</li>
             </ul>
           </div>
 
           <div className="bg-red-500/10 p-6 rounded-2xl border border-red-500/20 my-6">
             <h3 className="text-red-400 text-lg font-serif font-bold mb-3">Erros Comuns ao Comprar Imóvel para Alugar</h3>
             <ul className="list-disc pl-5 space-y-2 text-text-muted text-sm">
-              <li><strong>Superestimar o valor do aluguel:</strong> Basear-se em anúncios com valores inflacionados sem consultar o valor efetivo de fechamento na região;</li>
-              <li><strong>Desconsiderar os meses de vacância:</strong> Não planejar uma reserva financeira para arcar com IPTU e condomínio durante os períodos entre locatários;</li>
-              <li><strong>Utilizar minutas de contrato genéricas da internet:</strong> Contratos desatualizados sem cláusulas claras sobre desocupação, rescisão e responsabilidade tributária geram litígios longos;</li>
-              <li><strong>Comprar imóvel com pendências documentais:</strong> Adquirir bens sem certidões fiscais, inventários pendentes ou indisponibilidades registradas na matrícula do RGI.</li>
+              <li><strong>Superestimar o valor de locação:</strong> Usar valores pedidos em anúncios em vez de preços efetivamente contratados;</li>
+              <li><strong>Ignorar vacância e despesas de aquisição:</strong> Desconsiderar ITBI, emolumentos, reformas, condomínio e IPTU nos meses vagos;</li>
+              <li><strong>Utilizar modelos genéricos de contrato:</strong> Cláusulas mal redigidas dificultam a gestão de garantias, prazos e rescisões;</li>
+              <li><strong>Negligenciar auditoria documental prévia:</strong> Assinar compromissos sem examinar matrícula, certidões e restrições condominiais.</li>
             </ul>
           </div>
 
           <div className="border-t border-white/5 my-8 pt-6">
             <h4 className="text-white font-serif font-bold text-lg mb-3">Links Úteis e Serviços Relacionados</h4>
             <p className="text-text-muted text-sm mb-4">
-              Aprofunde seu conhecimento com outros artigos jurídicos e serviços estratégicos do nosso escritório:
+              Consulte outros conteúdos jurídicos e serviços relacionados ao mercado imobiliário:
             </p>
             <ul className="list-disc pl-5 space-y-2 text-sm text-text-muted">
               <li>
-                <Link to="/direito-imobiliario/" className="text-bronze hover:underline font-bold">Direito Imobiliário e Contratos de Locação no RJ</Link>: elaboração de contratos blindados, despejos e revisões de aluguel.
+                <Link to="/direito-imobiliario/" className="text-bronze hover:underline font-bold">Direito Imobiliário e Contratos de Locação no RJ</Link>: elaboração e revisão de contratos, cobranças e ações locatícias.
               </li>
               <li>
-                <Link to="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/" className="text-bronze hover:underline font-bold">Assessoria Jurídica em Leilões Judiciais de Imóveis</Link>: assessoria técnica completa para arrematar com até 50% de desconto.
+                <Link to="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/" className="text-bronze hover:underline font-bold">Assessoria Jurídica em Leilões Judiciais de Imóveis</Link>: análise técnica de riscos, editais e matrículas.
               </li>
               <li>
-                <Link to="/blog/inquilino-inadimplente-o-que-fazer-quando-cabe-despejo-como-cobrar/" className="text-bronze hover:underline font-bold">Inquilino Inadimplente: Quando Cabe Ação de Despejo e Cobrança</Link>: estratégias jurídicas para recuperação célere do imóvel.
+                <Link to="/blog/inquilino-inadimplente-o-que-fazer-quando-cabe-despejo-como-cobrar/" className="text-bronze hover:underline font-bold">Inquilino Inadimplente: Quando Cabe Ação de Despejo e Cobrança</Link>: orientações sobre inadimplência locatícia.
               </li>
               <li>
-                <Link to="/blog/quais-dividas-acompanham-imovel-adquirido-em-leilao/" className="text-bronze hover:underline font-bold">Quais Dívidas Acompanham o Imóvel de Leilão?</Link>: análise do Art. 130 do CTN e débitos condominiais.
+                <Link to="/blog/quais-dividas-acompanham-imovel-adquirido-em-leilao/" className="text-bronze hover:underline font-bold">Quais Dívidas Acompanham o Imóvel de Leilão?</Link>: exame do art. 130 do CTN, débitos condominiais e gravames.
               </li>
             </ul>
           </div>
 
-          <h2 className="text-white text-2xl font-serif mt-6">Conclusão: Afinal, Comprar Imóvel para Renda Vale a Pena em 2026?</h2>
+          <h2 className="text-white text-2xl font-serif mt-6">Conclusão: Comprar Imóvel para Alugar Vale a Pena em 2027?</h2>
           <p>
-            <strong>Sim, comprar imóvel para alugar em 2026 continua sendo um excelente investimento</strong>, desde que realizado com método, análise criteriosa de custos reais e sólida segurança jurídica. O imóvel protege o poder de compra contra a inflação, garante um fluxo de rendimentos previsível e constrói patrimônio perpétuo para gerações.
+            A viabilidade de comprar um imóvel para alugar em 2027 <strong>depende das variáveis concretas de cada operação</strong> — preço pago, custos totais, vacância, financiamento, perfil tributário e enquadramento condominial. Não existe retorno garantido nem fórmula universal válida para todos os perfis.
           </p>
           <p>
-            A chave para obter retornos acima da média está na <strong>estratégia de aquisição</strong> (aproveitando oportunidades de leilões judiciais ou negociações abaixo do valor de mercado), na <strong>precificação correta</strong> e na <strong>blindagem contratual preventiva</strong>.
+            Antes de comprometer capital, é recomendável combinar análise financeira conservadora, avaliação tributária individualizada e auditoria jurídica prévia da documentação e das regras do condomínio.
           </p>
 
           <div className="bg-white/5 p-6 rounded-2xl border border-white/10 mt-8">
-            <h3 className="text-white text-lg font-serif mb-4">Planejando Comprar Imóvel para Renda ou Investir em Leilões no Rio de Janeiro?</h3>
+            <h3 className="text-white text-lg font-serif mb-4">Planejando Adquirir Imóvel para Renda no Rio de Janeiro?</h3>
             <p className="text-text-muted text-sm mb-4">
-              O escritório <strong>Soares Martins Advogados</strong> oferece assessoria jurídica especializada em Direito Imobiliário e Leilões Judiciais na capital fluminense. Nós realizamos a auditoria completa da compra (Due Diligence), elaboramos contratos de locação personalizados e estruturamos arrematações lucrativas com segurança patrimonial total.
+              O escritório <strong>Soares Martins Advogados</strong> presta assessoria jurídica em Direito Imobiliário e Leilões no Rio de Janeiro, abrangendo análise documental (due diligence), revisão de convenções condominiais e elaboração de contratos de locação ajustados às necessidades do caso concreto.
             </p>
             <p className="text-bronze font-bold text-sm">
-              <Link to="/contact/" className="hover:underline text-bronze">Agende uma análise jurídica com nossos especialistas</Link> ou converse diretamente com nossa equipe pelo WhatsApp: (21) 97954-9241.
+              <Link to="/contato/" className="hover:underline text-bronze">Agende uma análise jurídica com nossa equipe</Link> ou fale pelo WhatsApp: (21) 97954-9241.
             </p>
           </div>
 
@@ -284,44 +323,44 @@ export const getBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] => {
             <h3 className="text-white text-xl font-serif mb-4">Perguntas Frequentes sobre Compra de Imóveis para Alugar (FAQ)</h3>
             <div className="space-y-4">
               <div>
-                <h4 className="text-white text-sm font-bold">1. Qual é a média de rentabilidade (Cap Rate) de um imóvel alugado no Brasil?</h4>
-                <p className="text-text-muted text-xs mt-1">No mercado residencial tradicional, a rentabilidade bruta média situa-se entre 4,5% e 6,5% ao ano sobre o valor do imóvel. Com a valorização patrimonial anual histórica, o retorno total composto frequentemente supera 10% a 12% ao ano.</p>
+                <h4 className="text-white text-sm font-bold">1. No cenário ilustrativo apresentado, qual foi o retorno operacional encontrado?</h4>
+                <p className="text-text-muted text-xs mt-1">No exemplo hipotético (investimento total de R$ 538.500,00, receita efetiva anual de R$ 29.900,00, administração de R$ 2.392,00 e manutenção de R$ 1.500,00), o resultado operacional antes de tributos e outros custos foi de R$ 26.008,00 (4,83% ao ano). Esse número não representa média garantida nem inclui impostos sobre a renda.</p>
               </div>
               <div>
-                <h4 className="text-white text-sm font-bold">2. Quais são os custos esquecidos que reduzem o retorno do aluguel?</h4>
-                <p className="text-text-muted text-xs mt-1">Os custos mais ignorados são o ITBI (3% no Rio de Janeiro), emolumentos de escritura e RGI (~1,5% a 2%), taxa de administração da imobiliária (8% a 10%), imposto de renda da pessoa física (até 27,5%), vacância entre contratos e fundos de manutenção periódica.</p>
+                <h4 className="text-white text-sm font-bold">2. Quais custos devem ser incluídos além do preço de compra?</h4>
+                <p className="text-text-muted text-xs mt-1">ITBI (no Município do RJ, alíquota geral de 3% como referência, observadas hipóteses específicas, o Tema 1.113/STJ e o art. 38 do CTN alterado pela LC nº 227/2026), escritura e registro no RGI, eventuais reformas, taxa de administração, vacância, manutenção e tributos sobre a renda.</p>
               </div>
               <div>
-                <h4 className="text-white text-sm font-bold">3. O que vale mais a pena financeiramente: Airbnb ou aluguel tradicional?</h4>
-                <p className="text-text-muted text-xs mt-1">O Airbnb pode render de 40% a 80% a mais em receita bruta em bairros nobres e turísticos. Contudo, possui custos de mobília, limpeza, manutenção contínua, taxas de plataformas e exige que o proprietário pague condomínio e IPTU todos os meses. Se a taxa de ocupação for baixa, a locação tradicional pode ser mais lucrativa e estável.</p>
+                <h4 className="text-white text-sm font-bold">3. O que vale mais a pena financeiramente: curta duração (Airbnb) ou locação tradicional?</h4>
+                <p className="text-text-muted text-xs mt-1">Não há resposta única. A curta duração pode gerar receita bruta superior em áreas turísticas, mas envolve custos maiores de mobília, manutenção, limpeza, taxas de plataforma, gestão ativa, pagamento de condomínio/IPTU pelo proprietário e riscos jurídicos condominiais.</p>
               </div>
               <div>
-                <h4 className="text-white text-sm font-bold">4. O condomínio pode proibir a locação por temporada ou Airbnb?</h4>
-                <p className="text-text-muted text-xs mt-1">Sim. O Superior Tribunal de Justiça (STJ) pacificou o entendimento de que a Convenção de Condomínio pode proibir expressamente a locação por curtíssima temporada via aplicativos se houver deliberação assemblear com o quórum qualificado previsto em lei.</p>
+                <h4 className="text-white text-sm font-bold">4. O condomínio pode restringir locações por aplicativo (Airbnb) mesmo sem proibição expressa na convenção?</h4>
+                <p className="text-text-muted text-xs mt-1">A questão está afetada ao rito dos recursos repetitivos no STJ por meio do Tema 1.443 (REsp 2.272.537/SC e REsp 2.272.536/SP, rel. Min. Raul Araújo), com suspensão dos processos que versem sobre idêntica questão jurídica. O precedente anterior (REsp 2.121.055/MG, maio de 2026) não tem natureza de tese repetitiva definitiva. Recomenda-se examinar a convenção condominial e as deliberações assembleares antes da compra.</p>
               </div>
               <div>
-                <h4 className="text-white text-sm font-bold">5. Vale a pena comprar imóveis em leilão judicial para colocar para alugar?</h4>
-                <p className="text-text-muted text-xs mt-1">Sim, é uma das formas mais lucrativas de investimento imobiliário, pois permite adquirir imóveis com descontos de 40% a 50% em relação ao valor de mercado. Com o custo de aquisição reduzido, o rendimento percentual do aluguel (Yield) pode dobrar em comparação com a compra tradicional.</p>
+                <h4 className="text-white text-sm font-bold">5. Comprar em leilão judicial garante o dobro de rentabilidade?</h4>
+                <p className="text-text-muted text-xs mt-1">Não. Mesmo em cenários hipotéticos favoráveis, o retorno depende dos custos totais da arrematação (comissão, ITBI, registro, desocupação, reformas, eventuais encargos condominiais), da vacância e dos riscos processuais envolvidos.</p>
               </div>
               <div>
-                <h4 className="text-white text-sm font-bold">6. Como funciona a tributação do aluguel para Pessoa Física e quando vale a pena abrir empresa (Holding)?</h4>
-                <p className="text-text-muted text-xs mt-1">Na Pessoa Física, o aluguel é tributado pela tabela progressiva do IRPF via Carnê-Leão (alíquotas de até 27,5%). Quando a renda mensal de aluguéis ultrapassa determinado volume, abrir uma holding patrimonial no regime de Lucro Presumido reduz a tributação total para aproximadamente 11,33% a 14,53%, gerando economia tributária expressiva.</p>
+                <h4 className="text-white text-sm font-bold">6. Como fica a tributação de aluguéis em 2027 na pessoa física, jurídica ou para não residentes?</h4>
+                <p className="text-text-muted text-xs mt-1">Os impactos variam conforme o enquadramento fiscal, a Lei nº 15.270/2025 e a transição da reforma tributária (LC nº 214/2025 e LC nº 227/2026). Alíquotas estimadas para 2027 ou o percentual histórico de 11,33% para PJ não devem ser tratados como definitivos, exigindo avaliação tributária individualizada. Além disso, alíquota marginal da PF não se confunde com alíquota efetiva.</p>
               </div>
               <div>
-                <h4 className="text-white text-sm font-bold">7. O que é taxa de vacância e como calculá-la na simulação do imóvel?</h4>
-                <p className="text-text-muted text-xs mt-1">A taxa de vacância representa a proporção de tempo em que o imóvel permanece desocupado entre a saída de um inquilino e a entrada de outro. Recomenda-se provisionar o equivalente a 1 mês de aluguel a cada 18 a 24 meses como reserva para cobrir despesas de condomínio, IPTU e manutenção durante a transição.</p>
+                <h4 className="text-white text-sm font-bold">7. O que é taxa de vacância e como considerá-la na simulação?</h4>
+                <p className="text-text-muted text-xs mt-1">É a fração estimada de tempo em que o imóvel fica desocupado entre locações. No exemplo ilustrativo deste artigo, adotou-se provisão equivalente a meio mês por ano (1 mês a cada 24 meses), mas o percentual real depende da localização e das condições de mercado.</p>
               </div>
               <div>
-                <h4 className="text-white text-sm font-bold">8. Qual o prazo ideal para um contrato de locação residencial?</h4>
-                <p className="text-text-muted text-xs mt-1">O prazo padrão recomendado pela Lei nº 8.245/1991 é de 30 meses. Contratos celebrados por 30 meses ou mais conferem ao locador o direito de solicitar a retomada do imóvel por denúncia vazia (sem necessidade de justificativa legal) assim que findar o prazo pactuado.</p>
+                <h4 className="text-white text-sm font-bold">8. Qual o prazo usual para contratos residenciais tradicionais?</h4>
+                <p className="text-text-muted text-xs mt-1">A Lei nº 8.245/1991 permite a retomada por denúncia vazia ao término de contratos escritos celebrados por 30 meses ou mais (art. 46), observadas as regras legais caso a locação se prorrogue por prazo indeterminado.</p>
               </div>
               <div>
-                <h4 className="text-white text-sm font-bold">9. É seguro comprar imóvel financiado para pagar com o próprio aluguel?</h4>
-                <p className="text-text-muted text-xs mt-1">A estratégia é viável, mas exige cautela. Com taxas de juros elevadas, a parcela do financiamento pode ser superior ao valor do aluguel líquido, exigindo aporte mensal do proprietário. Além disso, em momentos de vacância ou inadimplência, o comprador deve ter fôlego financeiro para honrar as parcelas do banco sem risco de perder o imóvel.</p>
+                <h4 className="text-white text-sm font-bold">9. É viável financiar um imóvel esperando que o aluguel pague as parcelas?</h4>
+                <p className="text-text-muted text-xs mt-1">Depende das taxas de juros, do valor da entrada, da vacância e da tributação. Em diversos cenários, a prestação pode superar o aluguel líquido, exigindo reserva de liquidez para evitar inadimplência do financiamento.</p>
               </div>
               <div>
-                <h4 className="text-white text-sm font-bold">10. Por que realizar uma Due Diligence jurídica antes de comprar um imóvel para renda?</h4>
-                <p className="text-text-muted text-xs mt-1">A Due Diligence imobiliária analisa certidões de distribuidores cíveis, criminais, trabalhistas e fiscais dos vendedores e da matrícula no RGI. Ela previne que o comprador seja surpreendido por fraudes contra credores, penhoras ocultas, indisponibilidades de bens ou débitos pretéritos de condomínio e IPTU.</p>
+                <h4 className="text-white text-sm font-bold">10. Por que realizar Due Diligence jurídica antes de comprar imóvel para renda?</h4>
+                <p className="text-text-muted text-xs mt-1">A auditoria prévia examina a matrícula no RGI, certidões pertinentes, situação fiscal, débitos condominiais e eventuais restrições na convenção, funcionando como medida prudencial para mapear e mitigar riscos antes do desembolso financeiro.</p>
               </div>
             </div>
           </div>
@@ -329,6 +368,7 @@ export const getBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] => {
       ),
       date: '27 Ago, 2026',
       dateIso: '2026-08-27',
+      updatedIso: '2026-12-29',
       category: 'Direito Imobiliário',
       image: 'https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=800&q=80'
     },
@@ -397,7 +437,7 @@ export const getBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] => {
                 <Link to="/equipe/" className="text-bronze hover:underline font-bold">Conheça Nossa Equipe de Advogados Especialistas</Link>: profissionais qualificados na mediação de conflitos e governança condominial no Estado do RJ.
               </li>
               <li>
-                <Link to="/contact/" className="text-bronze hover:underline font-bold">Atendimento Especializado para Síndicos e Gestores</Link>: agende uma consultoria para avaliar as necessidades jurídicas do seu condomínio.
+                <Link to="/contato/" className="text-bronze hover:underline font-bold">Atendimento Especializado para Síndicos e Gestores</Link>: agende uma consultoria para avaliar as necessidades jurídicas do seu condomínio.
               </li>
             </ul>
           </div>
@@ -419,7 +459,7 @@ export const getBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] => {
               <li>Orientação preventiva em conflitos de vizinhança e acompanhamento de processos judiciais.</li>
             </ul>
             <p className="text-bronze font-bold text-sm">
-              <Link to="/contact/" className="hover:underline text-bronze">Acesse nosso formulário de contato</Link> ou converse com nossos advogados especialistas pelo WhatsApp (21) 97954-9241.
+              <Link to="/contato/" className="hover:underline text-bronze">Acesse nosso formulário de contato</Link> ou converse com nossos advogados especialistas pelo WhatsApp (21) 97954-9241.
             </p>
           </div>
 
@@ -534,7 +574,7 @@ export const getBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] => {
                 <Link to="/equipe/" className="text-bronze hover:underline font-bold">Conheça Nossa Equipe de Advogados Especialistas</Link>: profissionais com vasta experiência no acompanhamento de litígios e governança imobiliária no RJ.
               </li>
               <li>
-                <Link to="/contact/" className="text-bronze hover:underline font-bold">Atendimento Especializado para Síndicos e Proprietários</Link>: agende uma avaliação jurídica independente do seu condomínio.
+                <Link to="/contato/" className="text-bronze hover:underline font-bold">Atendimento Especializado para Síndicos e Proprietários</Link>: agende uma avaliação jurídica independente do seu condomínio.
               </li>
             </ul>
           </div>
@@ -556,7 +596,7 @@ export const getBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] => {
               <li>Orientação direta por canais de comunicação ágeis para resolução de dúvidas diárias da gestão.</li>
             </ul>
             <p className="text-bronze font-bold text-sm">
-              <Link to="/contact/" className="hover:underline text-bronze">Acesse nosso formulário de contato</Link> ou converse com nossos advogados especialistas pelo WhatsApp (21) 97954-9241.
+              <Link to="/contato/" className="hover:underline text-bronze">Acesse nosso formulário de contato</Link> ou converse com nossos advogados especialistas pelo WhatsApp (21) 97954-9241.
             </p>
           </div>
 
@@ -591,94 +631,94 @@ export const getBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] => {
     {
       id: 17,
       slug: 'apartamento-leilao-debito-condominial',
-      title: 'Apartamento em Leilão por Débito de Condomínio: O Que Fazer?',
-      excerpt: 'Descubra o que acontece quando um imóvel vai a leilão por dívida de condomínio e saiba quais medidas jurídicas podem suspender a praça e proteger sua propriedade.',
+      title: 'Apartamento em Leilão por Dívida de Condomínio: O Que Fazer?',
+      excerpt: 'Seu apartamento está em leilão por dívida condominial? Conheça as regras sobre penhora, intimações, parcelamento e possibilidades de defesa.',
       readTime: `15 min ${t('blog_page.read_time_suffix') || 'de leitura'}`,
       content: (
         <div className="space-y-6 text-justify animate-fade-in">
           <p>
-            Receber a notícia de que o próprio apartamento está prestes a ir a leilão por causa de débitos de condomínio é uma situação de enorme apreensão. Trata-se de um momento delicado, mas que conta com alternativas jurídicas concretas para suspender o leilão e proteger o imóvel.
+            Receber a notícia de que o próprio apartamento pode ir a leilão em razão de débitos de condomínio gera legítima preocupação. Diante desse cenário, é importante analisar o processo com urgência para verificar quais medidas jurídicas podem ser cabíveis — sem promessa de suspensão ou anulação automática do leilão.
           </p>
 
           <p>
-            Muitos proprietários desconhecem que a dívida condominial é uma das poucas exceções na legislação brasileira que autoriza a penhora do imóvel, mesmo quando este é a única moradia da família (bem de família). Por isso, ao notar que o bem foi incluído em uma execução judicial, agir rapidamente com orientação especializada é o caminho seguro para resguardar o patrimônio.
+            Muitos proprietários desconhecem que a dívida condominial figura entre as exceções legais que permitem a penhora do único imóvel residencial da família (bem de família). Por isso, o exame técnico tempestivo dos autos é essencial para identificar eventuais vícios processuais ou avaliar alternativas de negociação.
           </p>
 
-          <h2 className="text-white text-2xl font-serif mt-6">Por que uma dívida de condomínio pode levar o imóvel a leilão tão rapidamente?</h2>
+          <h2 className="text-white text-2xl font-serif mt-6">Por que uma dívida de condomínio pode levar o imóvel a leilão?</h2>
           <p>
-            Com o Código de Processo Civil vigente, as cotas de condomínio possuem natureza de título executivo extrajudicial. Isso significa que o condomínio não precisa enfrentar uma longa ação de conhecimento para obter uma sentença; ele pode ingressar diretamente com a execução forçada da dívida.
-          </p>
-
-          <p>
-            No processo de execução, o proprietário é intimado para efetuar o pagamento do valor em apenas três dias. Caso o pagamento não ocorra e não sejam encontrados valores em contas bancárias, o juiz pode decretar a penhora do próprio imóvel, encaminhando-o para leilão público (primeira e segunda praças), onde o bem corre o risco de ser arrematado por valores abaixo da avaliação de mercado.
-          </p>
-
-          <h2 className="text-white text-2xl font-serif mt-6">O único imóvel da família pode ser leiloado por falta de pagamento do condomínio?</h2>
-          <p>
-            Sim. Um dos equívocos mais comuns é acreditar que o imóvel utilizado como residência familiar está totalmente protegido contra penhora. O artigo 3º, inciso IV, da Lei Federal nº 8.009/1990 estabelece expressamente que a impenhorabilidade do bem de família não se aplica a dívidas decorrentes de despesas e contribuições do próprio imóvel (obrigação <i>propter rem</i>).
+            Sob o Código de Processo Civil, as contribuições ordinárias e extraordinárias de condomínio edilício, quando documentalmente comprovadas, possuem natureza de título executivo extrajudicial (art. 784, inciso X, do CPC). Isso autoriza o condomínio a propor diretamente ação de execução — embora também existam casos que tramitam em fase de cumprimento de sentença decorrente de ação de cobrança anterior.
           </p>
 
           <p>
-            Portanto, o fato de residir no local com a família não impede a penhora nem a realização do leilão se as cotas condominiais continuarem acumuladas sem a devida intervenção judicial ou acordo de quitação.
+            Na execução de título extrajudicial, o devedor é <strong>citado</strong> para efetuar o pagamento em três dias. Não havendo quitação nem garantia ou penhora de outros bens, o imóvel pode ser penhorado, avaliado e encaminhado a leilão judicial, observando-se os atos de <strong>intimação da penhora</strong> e de <strong>cientificação do leilão</strong> previstos em lei.
           </p>
 
-          <h2 className="text-white text-2xl font-serif mt-6">Quais medidas jurídicas podem suspender ou anular o leilão do apartamento?</h2>
+          <h2 className="text-white text-2xl font-serif mt-6">O único imóvel da família pode ser leiloado por dívida condominial?</h2>
           <p>
-            Diante da intimação de leilão, é fundamental manter a calma e buscar auxílio técnico imediato. Existem diversos fundamentos jurídicos que permitem suspender ou até anular o leilão judicial:
+            Sim. O artigo 3º, inciso IV, da Lei Federal nº 8.009/1990 excepciona a impenhorabilidade do bem de família para a cobrança de impostos, taxas e contribuições devidas em função do imóvel familiar, o que abrange as despesas condominiais (obrigação <em>propter rem</em>).
+          </p>
+
+          <p>
+            Assim, o fato de o imóvel servir de residência familiar não impede sua penhora e alienação judicial caso o débito condominial permaneça inadimplido.
+          </p>
+
+          <h2 className="text-white text-2xl font-serif mt-6">Quais medidas e fundamentos jurídicos costumam ser avaliados?</h2>
+          <p>
+            Cada caso deve ser examinado à luz do rito processual aplicável (execução de título extrajudicial ou cumprimento de sentença) e dos elementos dos autos. Entre os pontos técnicos mais relevantes estão:
           </p>
 
           <ul className="list-disc pl-5 space-y-2 text-text-muted text-sm">
-            <li><strong>Falta de citação ou intimação pessoal válida:</strong> se o proprietário ou seu cônjuge não foram intimados pessoalmente sobre a penhora ou a data das praças, o procedimento apresenta nulidade absoluta;</li>
-            <li><strong>Erro na avaliação do imóvel ou preço vil:</strong> avaliações defasadas que não refletem o valor real de mercado ou arrematações por valores vis (inferiores a 50% da avaliação) podem ser impugnadas em juízo;</li>
-            <li><strong>Excessos na execução ou juros abusivos:</strong> cobranças que incluam taxas indevidas ou encargos acima dos limites legais podem ser objeto de Embargos à Execução;</li>
-            <li><strong>Celebração de acordo e depósito judicial:</strong> a negociação direta com o condomínio para parcelamento do débito ou o depósito do valor incontroverso pode paralisar os atos de expropriação.</li>
+            <li><strong>Distinção entre citação, intimação da penhora e cientificação do leilão:</strong> São atos processuais distintos. Na execução de título extrajudicial, a citação convoca o executado para integrar o processo e pagar. Recaindo a penhora sobre bem imóvel, deve-se observar a intimação do cônjuge do executado, <strong>salvo se casados em regime de separação absoluta de bens (art. 842 do CPC)</strong>. Já a cientificação das datas do leilão segue as regras e destinatários do <strong>art. 889 do CPC</strong> (que prevê modalidades específicas, como intimação pelo advogado constituído ou por outros meios legais). A ocorrência de falha formal <strong>não produz automaticamente nulidade insanável</strong>: seus efeitos dependem da gravidade do vício, da demonstração de prejuízo, do momento da arguição e da análise judicial (inclusive sob os parâmetros do <strong>art. 903 do CPC</strong> após a arrematação);</li>
+            <li><strong>Avaliação desatualizada ou preço vil (art. 891 do CPC):</strong> O art. 891 veda a alienação por preço vil — entendido como o valor inferior ao mínimo estipulado pelo juiz ou, na falta dessa fixação, inferior a <strong>50% (cinquenta por cento) do valor da avaliação</strong>. Eventual impugnação depende de fundamentação técnica e apreciação judicial;</li>
+            <li><strong>Excesso de execução ou encargos indevidos:</strong> Cobranças que incluam verbas não comprovadas ou encargos incompatíveis com a convenção e a lei podem ser questionadas mediante o instrumento processual adequado (como embargos à execução ou impugnação);</li>
+            <li><strong>Diferença entre negociação voluntária, parcelamento legal e efeito suspensivo:</strong> A <em>negociação voluntária</em> depende sempre da concordância do condomínio credor. O <em>parcelamento legal do art. 916 do CPC</em> (reconhecimento do crédito, depósito inicial de <strong>30% do valor em execução — inclusive custas e honorários advocatícios</strong> — e saldo em até seis parcelas mensais acrescidas de correção e juros de 1% ao mês) aplica-se apenas à <strong>execução de título extrajudicial</strong>, <strong>não se aplicando ao cumprimento de sentença (art. 916, § 7º, do CPC)</strong>. Já a <em>concessão judicial de efeito suspensivo</em> não decorre automaticamente da simples apresentação de embargos: nos termos do <strong>art. 919, § 1º, do CPC</strong>, exige requerimento da parte, garantia do juízo e preenchimento dos requisitos da tutela provisória.</li>
           </ul>
 
-          <h2 className="text-white text-2xl font-serif mt-6">Por que a agilidade e a orientação especializada são decisivas nessa situação?</h2>
+          <h2 className="text-white text-2xl font-serif mt-6">Por que a análise técnica tempestiva é importante?</h2>
           <p>
-            A celeridade do rito de execução não tolera atrasos. Deixar para agir na véspera da praça pública reduz as margens de defesa e torna o processo de anulação pós-arrematação consideravelmente mais complexo e oneroso.
+            Após a assinatura do auto de arrematação pelo juiz, pelo arrematante e pelo leiloeiro, a arrematação torna-se em regra perfeita, acabada e irretratável, ressalvadas as hipóteses legais estritas previstas no <strong>art. 903 do CPC</strong>. Por isso, aguardar a proximidade ou a realização do pregão costuma restringir significativamente as alternativas de defesa e negociação.
           </p>
 
           <p>
-            A atuação imediata de um advogado especialista permite analisar detalhadamente cada folha do processo, identificar vícios formais e propor medidas de urgência para estancar o leilão, abrindo espaço para uma negociação equilibrada com o condomínio.
+            A análise prévia do processo permite verificar a regularidade de citação, penhora, intimações e avaliação, bem como avaliar a viabilidade jurídica e financeira de eventual acordo ou medida judicial cabível — sempre sujeita à decisão do juízo competente.
           </p>
 
           <div className="border-t border-white/5 my-8 pt-6">
             <h4 className="text-white font-serif font-bold text-lg mb-3">Links Úteis e Serviços Relacionados</h4>
             <p className="text-text-muted text-sm mb-4">
-              Se o seu imóvel foi penhorado ou está com leilão agendado por dívida de condomínio no Rio de Janeiro, acesse nossos serviços:
+              Se o seu imóvel foi penhorado ou está com leilão agendado por dívida de condomínio no Rio de Janeiro, conheça nossos serviços:
             </p>
             <ul className="list-disc pl-5 space-y-2 text-sm text-text-muted">
               <li>
-                <Link to="/servicos/" className="text-bronze hover:underline font-bold">Nossos Serviços em Direito Imobiliário e Defesa em Leilões</Link>: medidas de urgência para suspensão de praça pública e negociação de débitos.
+                <Link to="/servicos/" className="text-bronze hover:underline font-bold">Nossos Serviços em Direito Imobiliário e Defesa em Leilões</Link>: análise técnica de processos executivos e avaliação de medidas cabíveis.
               </li>
               <li>
-                <Link to="/equipe/" className="text-bronze hover:underline font-bold">Conheça Nossa Equipe de Advogados Especialistas</Link>: profissionais qualificados em defesas de execução e sustentação oral no Rio de Janeiro.
+                <Link to="/equipe/" className="text-bronze hover:underline font-bold">Conheça Nossa Equipe de Advogados Especialistas</Link>: atuação em contencioso cível, condominial e imobiliário no Rio de Janeiro.
               </li>
               <li>
-                <Link to="/contact/" className="text-bronze hover:underline font-bold">Atendimento Emergencial para Defesa de Leilão</Link>: fale com nossos advogados para analisar o processo e propor medidas cabíveis.
+                <Link to="/contato/" className="text-bronze hover:underline font-bold">Atendimento para Análise de Leilão</Link>: entre em contato para exame documental do processo.
               </li>
             </ul>
           </div>
 
           <p className="mt-6">
-            A intervenção jurídica qualificada nas primeiras etapas da execução permite identificar nulidades processuais e viabilizar propostas de quitação que preservam o imóvel e trazem tranquilidade à família.
+            A avaliação jurídica cuidadosa nas fases iniciais da execução ou do cumprimento de sentença permite identificar eventuais questões formais ou materiais e estruturar alternativas realistas para tentar preservar o patrimônio, sem garantias de resultado.
           </p>
 
           <div className="bg-white/5 p-6 rounded-2xl border border-white/10 mt-8">
-            <h3 className="text-white text-lg font-serif mb-4">Como o escritório Soares Martins Advogados atua para defender seu imóvel de leilão?</h3>
+            <h3 className="text-white text-lg font-serif mb-4">Como o escritório Soares Martins Advogados atua nesses casos?</h3>
             <p className="text-text-muted text-sm mb-4">
-              Nossa equipe em Ipanema oferece atendimento urgente e especializado para proprietários em processos de execução condominial no Rio de Janeiro:
+              Nossa equipe em Ipanema realiza atendimento consultivo e contencioso em processos de execução condominial no Rio de Janeiro:
             </p>
             <ul className="list-disc pl-5 space-y-2 text-sm text-text-muted mb-6">
-              <li>Análise minuciosa e urgente do processo judicial para identificação de vícios e nulidades de citação;</li>
-              <li>Elaboração de Embargos à Execução e Pedidos Liminares de urgência para sustação do leilão;</li>
-              <li>Impugnação de laudos de avaliação desatualizados para impedir a alienação do imóvel por preço vil;</li>
-              <li>Intermediação e negociação de acordos judiciais para parcelamento do débito com o condomínio;</li>
-              <li>Acompanhamento jurídico integral até a baixa da penhora e regularização da propriedade.</li>
+              <li>Exame dos autos para conferir citação, intimações (arts. 842 e 889 do CPC), memória de cálculo e laudo de avaliação;</li>
+              <li>Avaliação e elaboração de embargos, impugnações ou requerimentos incidentais, inclusive pedidos de efeito suspensivo quando presentes os requisitos do art. 919, § 1º, do CPC;</li>
+              <li>Análise sobre eventual preço vil (art. 891 do CPC) e hipóteses legais do art. 903 do CPC;</li>
+              <li>Verificação da aplicabilidade do parcelamento legal (art. 916 do CPC, apenas em execução de título extrajudicial) ou intermediação de acordo voluntário com o condomínio;</li>
+              <li>Acompanhamento processual e providências registrais cabíveis após a regularização ou decisão judicial.</li>
             </ul>
             <p className="text-bronze font-bold text-sm">
-              <Link to="/contact/" className="hover:underline text-bronze">Acesse nosso formulário de contato</Link> ou converse com nossos advogados especialistas pelo WhatsApp (21) 97954-9241.
+              <Link to="/contato/" className="hover:underline text-bronze">Acesse nosso formulário de contato</Link> ou converse com nossos advogados especialistas pelo WhatsApp (21) 97954-9241.
             </p>
           </div>
 
@@ -687,19 +727,19 @@ export const getBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] => {
             <div className="space-y-4">
               <div>
                 <h4 className="text-white text-sm font-bold">1. Quanto tempo demora entre o atraso do condomínio e o leilão do imóvel?</h4>
-                <p className="text-text-muted text-xs mt-1">O prazo varia conforme a tramitação da execução judicial. Contudo, como a cota de condomínio é título executivo extrajudicial, o processo avança com rapidez e o leilão pode ser marcado meses após a penhora se não houver defesa.</p>
+                <p className="text-text-muted text-xs mt-1">Não há prazo único, pois depende da pauta da vara judicial, do rito (execução extrajudicial ou cumprimento de sentença), das diligências de citação/intimação, da avaliação do bem e de eventuais defesas apresentadas.</p>
               </div>
               <div>
-                <h4 className="text-white text-sm font-bold">2. É possível fazer acordo com o condomínio mesmo após o leilão ser marcado?</h4>
-                <p className="text-text-muted text-xs mt-1">Sim. Até a assinatura do auto de arrematação pelo juiz, as partes podem formalizar acordo judicial. O depósito do valor da dívida ou o parcelamento aceito pelo exequente suspende ou extingue a arrematação.</p>
+                <h4 className="text-white text-sm font-bold">2. Posso parcelar a dívida pelo art. 916 do CPC em qualquer processo?</h4>
+                <p className="text-text-muted text-xs mt-1">Não. O parcelamento legal do art. 916 do CPC — que exige depósito inicial de 30% do valor em execução, <em>inclusive custas e honorários advocatícios</em>, com o saldo em até 6 parcelas mensais — cabe apenas na <strong>execução de título extrajudicial</strong>, dentro do prazo dos embargos. Por expressa disposição do <strong>art. 916, § 7º, do CPC</strong>, não se aplica ao cumprimento de sentença. Em qualquer fase, porém, é possível buscar acordo voluntário caso o condomínio concorde.</p>
               </div>
               <div>
-                <h4 className="text-white text-sm font-bold">3. O que acontece se o apartamento for leiloado por um valor muito abaixo do mercado?</h4>
-                <p className="text-text-muted text-xs mt-1">A lei proíbe a alienação por preço vil (geralmente inferior a 50% do valor de avaliação). Se a arrematação ocorrer por valor vil ou se a avaliação estiver desatualizada, o ato pode ser impugnado e anulado.</p>
+                <h4 className="text-white text-sm font-bold">3. O que ocorre se o apartamento for arrematado por valor muito abaixo da avaliação?</h4>
+                <p className="text-text-muted text-xs mt-1">Nos termos do art. 891 do CPC, é vedado o preço vil — em regra inferior ao mínimo fixado pelo juiz ou a 50% da avaliação quando não houver fixação específica. A discussão sobre invalidade ou desfazimento deve ser submetida ao juízo dentro dos prazos e requisitos do art. 903 do CPC, não havendo anulação automática.</p>
               </div>
               <div>
-                <h4 className="text-white text-sm font-bold">4. A falta de intimação pessoal do proprietário sobre as datas do leilão anula a arrematação?</h4>
-                <p className="text-text-muted text-xs mt-1">Sim. A intimação pessoal do devedor e de seu cônjuge sobre as datas das praças é requisito obrigatório por lei. Sua ausência gera nulidade insanável de todos os atos decorrentes do leilão.</p>
+                <h4 className="text-white text-sm font-bold">4. Qualquer falha na intimação da penhora ou do leilão anula automaticamente a arrematação?</h4>
+                <p className="text-text-muted text-xs mt-1">Não automaticamente. É necessário diferenciar citação, intimação da penhora (incluindo a exceção de separação absoluta de bens do cônjuge prevista no art. 842 do CPC) e cientificação do leilão (art. 889 do CPC). Os efeitos de eventual vício dependem da análise judicial sobre a natureza da irregularidade, prejuízo, oportunidade da alegação e requisitos do art. 903 do CPC.</p>
               </div>
             </div>
           </div>
@@ -707,125 +747,126 @@ export const getBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] => {
       ),
       date: '18 Mai, 2026',
       dateIso: '2026-05-18',
+      updatedIso: '2026-12-29',
       category: 'Direito Imobiliário',
       image: 'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=800&q=80'
     },
     {
       id: 18,
       slug: 'guia-compra-venda-segura-imoveis-rj',
-      title: 'Direito Imobiliário no Rio de Janeiro: Compra e Venda Segura',
-      excerpt: 'Entenda como garantir total segurança jurídica na compra e venda do seu imóvel no Rio de Janeiro com due diligence preventiva e contratos bem estruturados.',
+      title: 'Compra e Venda de Imóveis no Rio de Janeiro: Guia Jurídico',
+      excerpt: 'Conheça os principais cuidados jurídicos na compra e venda de imóveis no Rio de Janeiro, incluindo contratos, escritura, registro e ITBI.',
       readTime: `15 min ${t('blog_page.read_time_suffix') || 'de leitura'}`,
       content: (
         <div className="space-y-6 text-justify animate-fade-in">
           <p>
-            A compra ou venda de um imóvel é uma das decisões financeiras mais significativas na vida de uma pessoa ou família. Seja para adquirir a casa própria, expandir um negócio ou investir no mercado imobiliário do Rio de Janeiro, esse tipo de transação envolve valores expressivos e exige cuidados jurídicos rigorosos para evitar prejuízos.
+            A compra ou venda de um imóvel é uma das decisões financeiras mais relevantes na vida de uma pessoa ou família. No mercado imobiliário do Rio de Janeiro, transações envolvendo valores expressivos demandam cuidados jurídicos preventivos para reduzir riscos e esclarecer obrigações antes da assinatura de contratos ou pagamento de sinal.
           </p>
 
           <p>
-            Infelizmente, é comum encontrar negócios comprometidos por fraudes contra credores, penhoras ocultas, dívidas fiscais ou contratos elaborados sem a devida proteção legal. Acompanhar a transação com assessoria jurídica especializada desde o início garante que o investimento seja feito com total tranquilidade e transparência.
+            Problemas como alegações de fraude contra credores ou fraude à execução, constrições não analisadas, pendências fiscais, questões sucessórias ou cláusulas contratuais imprecisas podem gerar litígios ou entraves registrais. O acompanhamento jurídico especializado auxilia as partes a compreender o perfil de risco da operação — embora nenhum negócio imobiliário admita promessa de segurança jurídica absoluta.
           </p>
 
-          <h2 className="text-white text-2xl font-serif mt-6">O que é o Direito Imobiliário e como ele protege quem compra ou vende um imóvel?</h2>
+          <h2 className="text-white text-2xl font-serif mt-6">O que é o Direito Imobiliário e qual a diferença entre contrato, escritura e registro?</h2>
           <p>
-            O Direito Imobiliário é o ramo do Direito Civil que regula as relações ligadas à posse, à propriedade e às transações de bens imóveis. Ele estabelece as regras para compra e venda, doação, usucapião, locação e garantias reais, como a alienação fiduciária.
+            O Direito Imobiliário regula relações jurídicas ligadas à posse, à propriedade e às transações de bens imóveis — como compra e venda, doação, usucapião, locação e garantias reais.
           </p>
 
           <p>
-            No Rio de Janeiro, a legislação estadual e municipal, somada às diretrizes dos cartórios de notas e de registro de imóveis, exige atenção a procedimentos específicos. Um detalhe negligenciado na documentação ou no registro em cartório pode impedir a transferência formal da propriedade ou gerar litígios futuros.
+            No Brasil, é essencial diferenciar a <strong>celebração do negócio jurídico</strong> da efetiva <strong>transferência da propriedade</strong>. Em regra, para imóveis de valor superior a trinta vezes o maior salário mínimo vigente, a <strong>escritura pública</strong> é essencial à validade do negócio que vise à constituição ou transferência de direitos reais (<strong>art. 108 do Código Civil</strong>, ressalvadas hipóteses legais específicas em que se admite instrumento particular com força de escritura). Contudo, a escritura pública, por si só, <em>não transfere a propriedade</em>: segundo o <strong>art. 1.245 do Código Civil</strong>, a propriedade imóvel transmite-se entre vivos mediante o <strong>registro do título translativo no Registro de Imóveis (RGI)</strong>. Enquanto não registrado o título, o alienante continua a ser havido como dono do imóvel.
           </p>
 
-          <h2 className="text-white text-2xl font-serif mt-6">Quais são os maiores riscos jurídicos na compra e venda de um imóvel?</h2>
+          <h2 className="text-white text-2xl font-serif mt-6">Principais riscos jurídicos na compra e venda de um imóvel</h2>
           <p>
-            Realizar uma transação imobiliária sem a devida análise preventiva expõe as partes a riscos graves, muitos dos quais não são perceptíveis à primeira vista. Entre os principais problemas, destacam-se:
+            Negociar sem análise documental adequada expõe comprador e vendedor a riscos relevantes. Entre os pontos de maior atenção estão:
           </p>
 
           <ul className="list-disc pl-5 space-y-2 text-text-muted text-sm">
-            <li><strong>Fraude à execução e fraude contra credores:</strong> ocorre quando o vendedor possui ações judiciais ou dívidas de grande porte e vende o bem. A Justiça pode anular a venda para quitar os débitos do vendedor anterior, prejudicando o comprador de boa-fé;</li>
-            <li><strong>Dívidas vinculadas ao imóvel (propter rem):</strong> débitos de IPTU e taxas condominiais em atraso acompanham a propriedade. Ao adquirir o bem, o novo proprietário passa a responder por todas as pendências financeiras anteriores;</li>
-            <li><strong>Inventários e problemas de herança:</strong> imóveis vendidos por herdeiros sem a conclusão formal do inventário ou sem a anuência de todos os proprietários geram nulidade do negócio;</li>
-            <li><strong>Cláusulas contratuais abusivas:</strong> minutas genéricas fornecidas por terceiros frequentemente deixam de prever prazos claros para entrega de chaves, multas proporcionais ou garantias essenciais.</li>
+            <li><strong>Fraude à execução e fraude contra credores:</strong> Dívidas e processos em curso contra o vendedor podem ensejar questionamentos judiciais quanto à eficácia ou validade da alienação, com requisitos distintos para ações cíveis (art. 792 do CPC e Súmula 375/STJ) e execuções fiscais (art. 185 do CTN e Tema 290/STJ);</li>
+            <li><strong>Dívidas vinculadas ao imóvel (<em>propter rem</em>):</strong> Débitos de IPTU e cotas condominiais acompanham a coisa (observadas as regras legais específicas), exigindo verificação prévia de quitação ou pactuação contratual de retenção e liquidação;</li>
+            <li><strong>Inventários e cessão de direitos hereditários:</strong> Na transmissão envolvendo herança, deve-se observar o <strong>art. 1.793 do Código Civil</strong>. A cessão pelo coerdeiro de bem singular da herança considerada individualmente é <strong>ineficaz</strong> (<strong>§ 2º</strong>), assim como é <strong>ineficaz</strong> a disposição, sem prévia autorização do juiz da sucessão, de bem componente do acervo hereditário (<strong>§ 3º</strong>) — não se tratando, portanto, de mera afirmação genérica de nulidade absoluta em toda hipótese;</li>
+            <li><strong>Cláusulas contratuais inadequadas:</strong> Minutas genéricas frequentemente omitem prazos claros para desocupação, entrega das chaves, penalidades proporcionais e distribuição de despesas.</li>
           </ul>
 
-          <h2 className="text-white text-2xl font-serif mt-6">O que é a Due Diligence Imobiliária e por que ela é indispensável?</h2>
+          <h2 className="text-white text-2xl font-serif mt-6">O que é a Due Diligence Imobiliária?</h2>
           <p>
-            A <i>Due Diligence</i> Imobiliária é a auditoria jurídica preventiva realizada antes do pagamento de qualquer valor a título de sinal ou entrada. Trata-se do levantamento detalhado da situação legal do imóvel e de todos os envolvidos na transação.
+            A <i>Due Diligence</i> imobiliária é uma auditoria jurídica preventiva e prudencial recomendada antes do pagamento de sinal ou entrada. Ela envolve o exame da matrícula atualizada do imóvel, ônus e ações reais, certidões tributárias, condominiais e — como medida de mitigação de riscos — certidões judiciais e fiscais dos alienantes, respeitados os limites da Lei nº 13.097/2015.
           </p>
 
           <p>
-            Essa análise investiga a certidão de ônus reais atualizada na matrícula do imóvel, certidões dos distribuidores cíveis, criminais, trabalhistas e federais, além de certidões negativas de débitos tributários e condominiais. Esse exame minucioso revela eventuais impedimentos antes que o negócio seja assinado, assegurando a validade da transação.
+            Esse levantamento busca mapear eventuais impedimentos, ônus ou riscos econômicos antes da vinculação contratual definitiva, permitindo às partes negociar garantias, retenções de preço ou até decidir não prosseguir com a transação.
           </p>
 
-          <h2 className="text-white text-2xl font-serif mt-6">Como deve ser elaborado o contrato de promessa de compra e venda para evitar armadilhas?</h2>
+          <h2 className="text-white text-2xl font-serif mt-6">Cláusulas essenciais no contrato de promessa de compra e venda</h2>
           <p>
-            O contrato de promessa de compra e venda é o instrumento que rege todas as obrigações entre comprador e vendedor. Para conferir segurança às partes, o documento deve ser elaborado de forma personalizada, contendo cláusulas precisas sobre:
+            A promessa de compra e venda disciplina direitos e deveres até a outorga da escritura e o registro no RGI. Em geral, recomenda-se definir com clareza:
           </p>
 
           <ul className="list-disc pl-5 space-y-2 text-text-muted text-sm">
-            <li>Valor exato, forma de pagamento, parcelamento e destinação do sinal de negócio;</li>
-            <li>Prazos rigorosos para desocupação, entrega das chaves e lavratura da escritura pública;</li>
-            <li>Previsão de penalidades em caso de desistência ou descumprimento de prazos contratuais;</li>
-            <li>Distribuição clara das despesas com ITBI, emolumentos cartorários e registro de imóveis;</li>
-            <li>Condição resolutiva atrelada à obtenção de financiamento bancário ou à aprovação das certidões.</li>
+            <li>Valor total, forma de pagamento, parcelamento e regras aplicáveis ao sinal (arras);</li>
+            <li>Prazos e condições para entrega das chaves, desocupação e lavratura da escritura pública (art. 108 do CC);</li>
+            <li>Penalidades proporcionais e consequências para atraso, desistência ou inadimplemento;</li>
+            <li>Responsabilidade pelas despesas de escritura, registro e tributos: segundo o <strong>art. 490 do Código Civil</strong>, <em>salvo cláusula em contrário</em>, ficam as despesas de escritura e registro a cargo do comprador, e as de tradição a cargo do vendedor. Quanto ao ITBI no Município do Rio de Janeiro, utiliza-se a alíquota geral de 3% como referência (ressalvadas hipóteses específicas), observando-se na base de cálculo o Tema 1.113/STJ e a alteração do art. 38 do CTN promovida pela Lei Complementar nº 227/2026;</li>
+            <li>Condições resolutivas vinculadas à aprovação de financiamento bancário ou ao resultado satisfatório da auditoria documental.</li>
           </ul>
 
           <div className="border-t border-white/5 my-8 pt-6">
             <h4 className="text-white font-serif font-bold text-lg mb-3">Links Úteis e Serviços Relacionados</h4>
             <p className="text-text-muted text-sm mb-4">
-              Se você deseja comprar, vender ou regularizar um imóvel com acompanhamento jurídico especializado no Rio de Janeiro, acesse nossos serviços:
+              Para quem planeja comprar, vender ou regularizar imóvel no Rio de Janeiro, conheça nossos serviços:
             </p>
             <ul className="list-disc pl-5 space-y-2 text-sm text-text-muted">
               <li>
-                <Link to="/servicos/" className="text-bronze hover:underline font-bold">Nossos Serviços em Direito Imobiliário e Transações Imobiliárias</Link>: due diligence completa, elaboração de contratos e acompanhamento em cartórios.
+                <Link to="/servicos/" className="text-bronze hover:underline font-bold">Nossos Serviços em Direito Imobiliário e Transações Imobiliárias</Link>: due diligence, elaboração de contratos e acompanhamento em cartórios.
               </li>
               <li>
-                <Link to="/equipe/" className="text-bronze hover:underline font-bold">Conheça Nossa Equipe de Advogados Especialistas</Link>: profissionais com vasta experiência em auditoria imobiliária e segurança em negócios imobiliários.
+                <Link to="/equipe/" className="text-bronze hover:underline font-bold">Conheça Nossa Equipe de Advogados Especialistas</Link>: atuação em auditoria documental e negócios imobiliários no RJ.
               </li>
               <li>
-                <Link to="/contact/" className="text-bronze hover:underline font-bold">Atendimento Especializado em Compra e Venda de Imóveis</Link>: fale com nossos advogados para analisar o seu contrato antes de assinar.
+                <Link to="/contato/" className="text-bronze hover:underline font-bold">Atendimento Especializado em Compra e Venda de Imóveis</Link>: entre em contato para análise da sua operação antes de assinar.
               </li>
             </ul>
           </div>
 
           <p className="mt-6">
-            Investir com orientação jurídica desde a fase de negociação inicial elimina incertezas, protege o capital investido e garante que o imóvel seja transferido de forma definitiva e regular no registro competente.
+            Conduzir a transação com orientação jurídica desde a negociação inicial contribui para esclarecer deveres contratuais, reduzir riscos evitáveis e organizar adequadamente as etapas até o registro definitivo no RGI (art. 1.245 do Código Civil).
           </p>
 
           <div className="bg-white/5 p-6 rounded-2xl border border-white/10 mt-8">
-            <h3 className="text-white text-lg font-serif mb-4">Como o escritório Soares Martins Advogados pode garantir a segurança da sua transação?</h3>
+            <h3 className="text-white text-lg font-serif mb-4">Como o escritório Soares Martins Advogados pode auxiliar na sua transação?</h3>
             <p className="text-text-muted text-sm mb-4">
-              Nossa equipe em Ipanema oferece consultoria e assessoria completa para compradores e vendedores em todas as etapas da negociação imobiliária no Rio de Janeiro:
+              Nossa equipe em Ipanema presta consultoria e assessoria jurídica para compradores e vendedores no Rio de Janeiro:
             </p>
             <ul className="list-disc pl-5 space-y-2 text-sm text-text-muted mb-6">
-              <li>Realização de Due Diligence imobiliária completa com levantamento e análise crítica de certidões pessoais e do imóvel;</li>
-              <li>Elaboração e revisão personalizada de promessas de compra e venda, minutas de escritura e contratos de sinal;</li>
-              <li>Intermediação e negociação direta de cláusulas contratuais para proteção do comprador ou vendedor;</li>
-              <li>Acompanhamento presencial na lavratura da escritura pública e assessoria no registro final no Cartório de Imóveis;</li>
-              <li>Solução de pendências de regularização imobiliária, cancelamento de ônus e assessoria tributária no ITBI.</li>
+              <li>Realização de Due Diligence imobiliária com exame crítico de matrícula e certidões disponíveis;</li>
+              <li>Elaboração e revisão personalizada de promessas de compra e venda, aditivos e minutas de escritura;</li>
+              <li>Orientação sobre distribuição de despesas (art. 490 do CC), ITBI e requisitos de cessões hereditárias (art. 1.793 do CC);</li>
+              <li>Acompanhamento jurídico na lavratura da escritura e orientações para o registro no Cartório de Imóveis (art. 1.245 do CC);</li>
+              <li>Avaliação de pendências de regularização imobiliária e cancelamento de gravames.</li>
             </ul>
             <p className="text-bronze font-bold text-sm">
-              <Link to="/contact/" className="hover:underline text-bronze">Acesse nosso formulário de contato</Link> ou converse com nossos advogados especialistas pelo WhatsApp (21) 97954-9241.
+              <Link to="/contato/" className="hover:underline text-bronze">Acesse nosso formulário de contato</Link> ou converse com nossos advogados especialistas pelo WhatsApp (21) 97954-9241.
             </p>
           </div>
 
           <div className="mt-8 pt-8 border-t border-white/5">
-            <h3 className="text-white text-xl font-serif mb-4">Perguntas Frequentes sobre Compra e Venda de Imóveis e Segurança Jurídica (FAQ)</h3>
+            <h3 className="text-white text-xl font-serif mb-4">Perguntas Frequentes sobre Compra e Venda de Imóveis (FAQ)</h3>
             <div className="space-y-4">
               <div>
-                <h4 className="text-white text-sm font-bold">1. Qual a diferença entre a Promessa de Compra e Venda e a Escritura Pública?</h4>
-                <p className="text-text-muted text-xs mt-1">A Promessa de Compra e Venda é um contrato preliminar que fixa os termos da negociação, preço e sinal. A Escritura Pública é o ato oficial lavrado em Cartório de Notas que formaliza a transferência e permite o registro definitivo da propriedade.</p>
+                <h4 className="text-white text-sm font-bold">1. Qual a diferença entre Promessa de Compra e Venda, Escritura Pública e Registro?</h4>
+                <p className="text-text-muted text-xs mt-1">A promessa estabelece obrigações entre as partes (preço, sinal e prazos). A escritura pública (art. 108 do CC) formaliza o título aquisitivo perante o tabelião, mas não transfere a propriedade por si só. A efetiva transferência da propriedade imóvel ocorre apenas com o registro no Cartório de Registro de Imóveis — RGI (art. 1.245 do CC).</p>
               </div>
               <div>
-                <h4 className="text-white text-sm font-bold">2. É seguro pagar o sinal antes de verificar as certidões do imóvel?</h4>
-                <p className="text-text-muted text-xs mt-1">Não. O ideal é que o sinal só seja pago após a análise e aprovação de todas as certidões do imóvel e dos vendedores na Due Diligence, ou que o contrato preveja cláusula de devolução integral do sinal caso surjam pendências insuperáveis.</p>
+                <h4 className="text-white text-sm font-bold">2. É recomendável pagar o sinal antes de verificar a documentação do imóvel?</h4>
+                <p className="text-text-muted text-xs mt-1">Em geral, não. Recomenda-se concluir a análise documental prévia antes do desembolso ou estabelecer cláusula contratual clara disciplinando a devolução do sinal caso sejam identificadas pendências relevantes.</p>
               </div>
               <div>
-                <h4 className="text-white text-sm font-bold">3. Quem é o responsável pelo pagamento do ITBI na compra e venda?</h4>
-                <p className="text-text-muted text-xs mt-1">De praxe, o ITBI (Imposto sobre Transmissão de Bens Imóveis) e os custos de escritura e registro cabem ao comprador, salvo estipulação em contrário expressa no contrato de compra e venda.</p>
+                <h4 className="text-white text-sm font-bold">3. Quem paga o ITBI e os custos de escritura e registro na compra e venda?</h4>
+                <p className="text-text-muted text-xs mt-1">Nos termos do art. 490 do Código Civil, salvo cláusula em contrário, as despesas de escritura e registro ficam a cargo do comprador (e as de tradição a cargo do vendedor). No Município do Rio de Janeiro, o ITBI adota alíquota geral de 3% como referência, ressalvadas hipóteses específicas, observando-se o Tema 1.113/STJ e o art. 38 do CTN alterado pela LC nº 227/2026.</p>
               </div>
               <div>
-                <h4 className="text-white text-sm font-bold">4. A certidão de ônus reais do imóvel é suficiente para garantir a compra?</h4>
-                <p className="text-text-muted text-xs mt-1">Não. A certidão de ônus reais é fundamental, mas precisa ser complementada pelas certidões dos distribuidores judiciais e fiscais em nome do vendedor para afastar riscos de penhoras e execuções judiciais.</p>
+                <h4 className="text-white text-sm font-bold">4. Um herdeiro pode vender sozinho um imóvel deixado em inventário?</h4>
+                <p className="text-text-muted text-xs mt-1">Nos termos do art. 1.793, §§ 2º e 3º, do Código Civil, é ineficaz a cessão de bem singular da herança considerada individualmente, bem como a disposição de bem do acervo hereditário sem prévia autorização do juiz da sucessão. Negócios envolvendo espólio exigem exame rigoroso da situação sucessória.</p>
               </div>
             </div>
           </div>
@@ -833,6 +874,7 @@ export const getBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] => {
       ),
       date: '17 Mai, 2026',
       dateIso: '2026-05-17',
+      updatedIso: '2026-12-29',
       category: 'Direito Imobiliário',
       image: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=800&q=80'
     },
@@ -1826,7 +1868,7 @@ export const getBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] => {
                 <Link to="/equipe/" className="text-bronze hover:underline font-bold">Conheça Nossa Equipe de Advogados Especialistas</Link>: profissionais qualificados em privacidade de dados e conformidade condominial no RJ.
               </li>
               <li>
-                <Link to="/contact/" className="text-bronze hover:underline font-bold">Fale Diretamente Conosco</Link>: agende uma consultoria para mapear os dados do seu condomínio e evitar sanções legais.
+                <Link to="/contato/" className="text-bronze hover:underline font-bold">Fale Diretamente Conosco</Link>: agende uma consultoria para mapear os dados do seu condomínio e evitar sanções legais.
               </li>
             </ul>
           </div>
@@ -1848,7 +1890,7 @@ export const getBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] => {
               <li>Defesa técnica do condomínio em notificações da ANPD ou em ações judiciais de indenização por vazamento de dados.</li>
             </ul>
             <p className="text-bronze font-bold text-sm">
-              <Link to="/contact/" className="hover:underline text-bronze">Acesse nosso formulário de contato</Link> ou converse com um advogado especialista pelo WhatsApp (21) 97954-9241.
+              <Link to="/contato/" className="hover:underline text-bronze">Acesse nosso formulário de contato</Link> ou converse com um advogado especialista pelo WhatsApp (21) 97954-9241.
             </p>
           </div>
 
@@ -1932,7 +1974,7 @@ export const getBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] => {
                 <Link to="/equipe/" className="text-bronze hover:underline font-bold">Conheça Nossa Equipe de Advogados Especialistas</Link>: profissionais experientes em contencioso e consultoria condominial na capital do RJ.
               </li>
               <li>
-                <Link to="/contact/" className="text-bronze hover:underline font-bold">Atendimento Especializado para Conflitos Condominiais</Link>: entre em contato com nossos especialistas para sanar suas dúvidas sobre normas de convivência.
+                <Link to="/contato/" className="text-bronze hover:underline font-bold">Atendimento Especializado para Conflitos Condominiais</Link>: entre em contato com nossos especialistas para sanar suas dúvidas sobre normas de convivência.
               </li>
             </ul>
           </div>
@@ -1954,7 +1996,7 @@ export const getBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] => {
               <li>Mediação profissional de conflitos entre vizinhos em casos de alegação de barulho ou desrespeito às regras comuns.</li>
             </ul>
             <p className="text-bronze font-bold text-sm">
-              <Link to="/contact/" className="hover:underline text-bronze">Acesse nosso formulário de contato</Link> ou envie uma mensagem direta para nossa equipe pelo WhatsApp (21) 97954-9241.
+              <Link to="/contato/" className="hover:underline text-bronze">Acesse nosso formulário de contato</Link> ou envie uma mensagem direta para nossa equipe pelo WhatsApp (21) 97954-9241.
             </p>
           </div>
 
@@ -2033,7 +2075,7 @@ export const getBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] => {
                 <Link to="/equipe/" className="text-bronze hover:underline font-bold">Conheça Nossa Equipe de Advogados</Link>: profissionais experientes em execuções de títulos extrajudiciais e negociações de débitos.
               </li>
               <li>
-                <Link to="/contact/" className="text-bronze hover:underline font-bold">Atendimento Especializado para Recuperação de Caixa</Link>: entre em contato com nossa equipe para elaborar um plano personalizado de combate à inadimplência.
+                <Link to="/contato/" className="text-bronze hover:underline font-bold">Atendimento Especializado para Recuperação de Caixa</Link>: entre em contato com nossa equipe para elaborar um plano personalizado de combate à inadimplência.
               </li>
             </ul>
           </div>
@@ -2055,7 +2097,7 @@ export const getBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] => {
               <li>Consultoria jurídica preventiva para o síndico na criação de réguas de cobrança automatizadas e eficazes.</li>
             </ul>
             <p className="text-bronze font-bold text-sm">
-              <Link to="/contact/" className="hover:underline text-bronze">Acesse nosso formulário de contato</Link> ou converse com nossa equipe de advogados pelo WhatsApp (21) 97954-9241.
+              <Link to="/contato/" className="hover:underline text-bronze">Acesse nosso formulário de contato</Link> ou converse com nossa equipe de advogados pelo WhatsApp (21) 97954-9241.
             </p>
           </div>
 
@@ -2134,7 +2176,7 @@ export const getBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] => {
                 <Link to="/equipe/" className="text-bronze hover:underline font-bold">Conheça Nossa Equipe de Advogados Especialistas</Link>: profissionais com vasta experiência em auditoria, direito condominial e assembleias no RJ.
               </li>
               <li>
-                <Link to="/contact/" className="text-bronze hover:underline font-bold">Atendimento Especializado para Gestão Condominial</Link>: agende uma consultoria com nossos advogados para revisar a convenção e o planejamento do seu condomínio.
+                <Link to="/contato/" className="text-bronze hover:underline font-bold">Atendimento Especializado para Gestão Condominial</Link>: agende uma consultoria com nossos advogados para revisar a convenção e o planejamento do seu condomínio.
               </li>
             </ul>
           </div>
@@ -2156,7 +2198,7 @@ export const getBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] => {
               <li>Mediação de divergências entre moradores e conselho fiscal sobre a prestação de contas do edifício.</li>
             </ul>
             <p className="text-bronze font-bold text-sm">
-              <Link to="/contact/" className="hover:underline text-bronze">Acesse nosso formulário de contato</Link> ou fale com nossos advogados especialistas pelo WhatsApp (21) 97954-9241.
+              <Link to="/contato/" className="hover:underline text-bronze">Acesse nosso formulário de contato</Link> ou fale com nossos advogados especialistas pelo WhatsApp (21) 97954-9241.
             </p>
           </div>
 
@@ -2240,7 +2282,7 @@ export const getBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] => {
                 <Link to="/equipe/" className="text-bronze hover:underline font-bold">Conheça Nossa Equipe de Advogados Especialistas</Link>: advogados qualificados em Direito Condominial e tecnologia predial no Estado do RJ.
               </li>
               <li>
-                <Link to="/contact/" className="text-bronze hover:underline font-bold">Atendimento Especializado para Modernização Condominial</Link>: agende uma reunião para examinar os contratos e a segurança jurídica do seu prédio.
+                <Link to="/contato/" className="text-bronze hover:underline font-bold">Atendimento Especializado para Modernização Condominial</Link>: agende uma reunião para examinar os contratos e a segurança jurídica do seu prédio.
               </li>
             </ul>
           </div>
@@ -2262,7 +2304,7 @@ export const getBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] => {
               <li>Atualização das regras do Regimento Interno para controle de encomendas, armários inteligentes e acesso de visitantes.</li>
             </ul>
             <p className="text-bronze font-bold text-sm">
-              <Link to="/contact/" className="hover:underline text-bronze">Acesse nosso formulário de contato</Link> ou converse com nossos advogados especialistas pelo WhatsApp (21) 97954-9241.
+              <Link to="/contato/" className="hover:underline text-bronze">Acesse nosso formulário de contato</Link> ou converse com nossos advogados especialistas pelo WhatsApp (21) 97954-9241.
             </p>
           </div>
 
@@ -2297,82 +2339,82 @@ export const getBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] => {
     {
       id: 6,
       slug: 'direito-imobiliario-due-diligence-compra',
-      title: "Due Diligence na Compra de Imóveis: Sua Importância no Rio de Janeiro",
-      excerpt: "Comprar um imóvel é um investimento de alto valor. Saiba por que a due diligence é essencial para evitar problemas jurídicos futuros.",
+      title: "Due Diligence Imobiliária no Rio de Janeiro",
+      excerpt: "Entenda a importância da due diligence na compra de imóveis no Rio de Janeiro: matrícula, certidões, riscos jurídicos e segurança da negociação.",
       readTime: `13 min ${t('blog_page.read_time_suffix')}`,
       content: (
         <div className="space-y-6 text-justify animate-fade-in">
           <p>
-            Adquirir uma casa ou apartamento representa uma das decisões financeiras mais marcantes na vida de qualquer pessoa ou empresa. No entanto, por trás da empolgação na escolha do imóvel ideal, existem riscos jurídicos e fiscais invisíveis a olho nu que podem comprometer todo o patrimônio investido. A realização de uma auditoria preventiva — conhecida no mercado imobiliário como due diligence — é o passo fundamental para assegurar que a transação ocorra de forma transparente, regular e sem surpresas desagradáveis no futuro.
+            Adquirir uma casa ou apartamento representa uma das decisões financeiras mais relevantes na vida de pessoas físicas e empresas. Por trás da escolha do imóvel, contudo, podem existir riscos jurídicos, fiscais, registrais e patrimoniais que não se percebem apenas em uma visita presencial. A auditoria preventiva — conhecida como <em>due diligence</em> imobiliária — é uma medida prudencial essencial para investigar tais riscos antes do pagamento de sinal ou da assinatura definitiva.
           </p>
 
           <p>
-            No Estado do Rio de Janeiro, onde o mercado imobiliário movimenta somas expressivas em bairros como Ipanema, Leblon, Copacabana, Botafogo, Niterói e Barra da Tijuca, a análise prévia ganha ainda mais relevância. Questões como execuções fiscais de IPTU, penhoras em processos trabalhistas dos vendedores, indisponibilidade de bens ou irregularidades na matrícula do imóvel podem levar à perda do bem ou ao bloqueio da transferência. Entender o que é a due diligence e exigir essa investigação antes de realizar o sinal de negócio é a única garantia de uma aquisição verdadeiramente segura.
+            No Estado do Rio de Janeiro, onde transações envolvem valores expressivos em bairros como Ipanema, Leblon, Copacabana, Botafogo, Niterói e Barra da Tijuca, a análise prévia ganha ainda mais importância. Questões como débitos de IPTU e condomínio, ações judiciais, indisponibilidade de bens, regimes patrimoniais especiais ou irregularidades na matrícula podem gerar custos inesperados ou disputas judiciais. Não existe garantia absoluta de ausência de riscos em negócios imobiliários, mas a investigação prévia qualificada permite avaliar a operação com maior clareza.
           </p>
 
-          <h2 className="text-white text-2xl font-serif mt-6">Por que a due diligence imobiliária é indispensável antes de assinar o contrato?</h2>
+          <h2 className="text-white text-2xl font-serif mt-6">Por que realizar due diligence e o que diz a Lei nº 13.097/2015?</h2>
           <p>
-            Muitas pessoas acreditam que a simples leitura da certidão de ônus reais do imóvel é suficiente para fechar o negócio. Contudo, a legislação brasileira estabelece que dívidas pessoais do vendedor — tais como processos de execução, cobranças de impostos ou pendências trabalhistas — podem resultar em alegações de fraude à execução ou fraude contra credores, permitindo que a Justiça anule a venda do imóvel mesmo após a lavratura da escritura pública e o pagamento integral do preço.
-          </p>
-
-          <p>
-            A due diligence atua como um raio-X completo da operação. Essa análise investiga minuciosamente o histórico jurídico tanto da propriedade quanto das pessoas físicas ou jurídicas envolvidas na venda. Ao mapear todos os potenciais riscos antes do desembolso financeiro, o comprador ganha poder de negociação para exigir a quitação prévia de pendências, estabelecer cláusulas de retenção de valores ou até mesmo desistir da compra caso o risco seja considerado inaceitável.
-          </p>
-
-          <h2 className="text-white text-2xl font-serif mt-6">Quais documentos e certidões devem ser auditados durante a análise técnica?</h2>
-          <p>
-            Uma auditoria imobiliária rigorosa abrange o levantamento minucioso de certidões em diversas esferas públicas e cartorárias. Em relação ao imóvel, examinam-se a matrícula atualizada com a certidão de ônus reais e alienações, a certidão negativa de débitos de IPTU expedida pela prefeitura municipal, a certidão de situação fiscal e enfitêutica (em áreas com laudêmio), além da certidão negativa de débitos condominiais devidamente assinada pelo síndico.
+            A chamada Lei da Concentração dos Atos na Matrícula (<strong>art. 54 da Lei nº 13.097/2015</strong>, com as alterações promovidas pela <strong>Lei nº 14.382/2022</strong> e pela <strong>Lei nº 14.825/2024</strong>) buscou fortalecer a proteção do adquirente de boa-fé ao estabelecer que negócios jurídicos que constituam, transfiram ou modifiquem direitos reais sobre imóveis eficazes em relação a atos jurídicos precedentes dependem, nas hipóteses legais, de registro ou averbação na matrícula. Além disso, o <strong>§ 2º do art. 54</strong> prevê que, para a validade ou eficácia desses atos e caracterização de boa-fé nos casos abrangidos pela lei, <em>não é exigível</em> a obtenção prévia de certidões forenses ou de distribuidores judiciais.
           </p>
 
           <p>
-            Já em relação aos vendedores, a pesquisa engloba certidões dos distribuidores cíveis, criminais, de execuções fiscais federais e estaduais, certidões da Justiça do Trabalho, certidão negativa da Receita Federal e da Dívida Ativa da União, além de pesquisas em cadastros de inadimplência e protestos de títulos. Se os vendedores forem sócios de empresas, a investigação deve se estender às pessoas jurídicas vinculadas para verificar se eventuais dívidas empresariais podem atingir o patrimônio pessoal dos sócios.
+            Portanto, a obtenção de certidões deve ser compreendida como uma <strong>medida prudencial de investigação e mitigação de riscos</strong> — e <em>não</em> como requisito universal de validade do negócio jurídico. Essa cautela permanece especialmente relevante porque a legislação estabelece regimes distintos para <strong>fraude à execução cível</strong> (<strong>art. 792 do CPC</strong> e <strong>Súmula 375/STJ</strong>, em que o reconhecimento da fraude depende do registro da penhora ou da prova de má-fé do terceiro adquirente) e para <strong>fraude à execução fiscal</strong> (<strong>art. 185 do CTN</strong> e <strong>Tema 290/STJ</strong>, que presume fraudulenta a alienação após a inscrição do crédito tributário em dívida ativa, salvo reserva de bens ou rendas suficientes).
           </p>
 
-          <h2 className="text-white text-2xl font-serif mt-6">Quais são os riscos mais frequentes que a verificação jurídica consegue evitar?</h2>
+          <h2 className="text-white text-2xl font-serif mt-6">Quais documentos e certidões costumam ser auditados?</h2>
           <p>
-            Dentre os problemas mais recorrentes identificados pela due diligence imobiliária no Rio de Janeiro, destacam-se as penhoras judiciais não averbadas na matrícula, ações de inventário pendentes entre herdeiros do imóvel, dívidas antigas de condomínio (que possuem natureza propter rem e acompanham o bem), construções ou reformas irregulares não averbadas junto à prefeitura e a existência de ações trabalhistas contra empresas dos proprietários.
+            Conforme a complexidade da operação, a auditoria prudencial costuma abranger documentos do imóvel e dos vendedores. Em relação ao imóvel, analisam-se a matrícula atualizada com certidão de ônus reais e ações reais, a situação cadastral e fiscal de IPTU junto ao município, eventuais certidões enfitêuticas ou de situação patrimonial especial e a declaração de quitação ou extrato de débitos condominiais emitido pelo condomínio.
           </p>
 
           <p>
-            Outro risco relevante envolve imóveis situados em terrenos de marinha ou com incidência de foro e laudêmio (como ocorre em diversas regiões do Rio de Janeiro e de Niterói). Sem o correto recolhimento dessas taxas e a obtenção das certidões de aforamento junto à Secretaria de Coordenação e Governança do Patrimônio da União (SPU) ou órgãos locais, a lavratura da escritura definitiva pode ser impedida, gerando entraves e custos não previstos pelo comprador.
+            Quanto aos vendedores, a investigação prudencial pode incluir certidões dos distribuidores cíveis, de execuções fiscais federais, estaduais e municipais, Justiça do Trabalho, certidão conjunta da Receita Federal/PGFN e pesquisas de protestos. Quando o alienante for pessoa jurídica ou sócio de empresa, avalia-se a conveniência de estender a pesquisa às sociedades vinculadas para mapear potenciais riscos patrimoniais.
+          </p>
+
+          <h2 className="text-white text-2xl font-serif mt-6">Riscos frequentes e regimes patrimoniais especiais</h2>
+          <p>
+            Entre as situações comumente identificadas em auditorias imobiliárias no Rio de Janeiro estão penhoras ou ações ainda não averbadas na matrícula, inventários pendentes entre herdeiros, débitos anteriores de condomínio (natureza <em>propter rem</em>), construções ou reformas sem averbação e execuções fiscais ou trabalhistas em face dos proprietários.
+          </p>
+
+          <p>
+            Atenção redobrada merecem os <strong>imóveis submetidos a regimes jurídicos especiais</strong>. No Rio de Janeiro e em Niterói, há áreas classificadas como <strong>terrenos de marinha e acrescidos</strong> (bens da União administrados pela Secretaria do Patrimônio da União — SPU, sujeitos a regimes de aforamento ou ocupação, com cobrança de foro/taxa de ocupação e laudêmio e necessidade de certidões específicas para transferência do domínio útil ou ocupação), além de imóveis sujeitos a <em>enfiteuse particular ou municipal</em> e outras regras especiais. Cada regime possui documentação, encargos e limitações próprios que não devem ser confundidos.
           </p>
 
           <div className="border-t border-white/5 my-8 pt-6">
             <h4 className="text-white font-serif font-bold text-lg mb-3">Links Úteis e Serviços Relacionados</h4>
             <p className="text-text-muted text-sm mb-4">
-              Se você está negociando um imóvel ou deseja garantir a segurança jurídica da sua aquisição imobiliária no Rio de Janeiro, conheça nossas soluções especializadas:
+              Se você está negociando um imóvel no Rio de Janeiro e deseja avaliar juridicamente a documentação antes da compra, conheça nossos serviços:
             </p>
             <ul className="list-disc pl-5 space-y-2 text-sm text-text-muted">
               <li>
-                <Link to="/servicos/" className="text-bronze hover:underline font-bold">Nossos Serviços em Direito Imobiliário</Link>: assessoria técnica para due diligence, elaboração de contratos e elaboração de pareceres de risco.
+                <Link to="/servicos/" className="text-bronze hover:underline font-bold">Nossos Serviços em Direito Imobiliário</Link>: due diligence prudencial, elaboração de contratos e pareceres de risco.
               </li>
               <li>
-                <Link to="/equipe/" className="text-bronze hover:underline font-bold">Conheça Nossa Equipe de Advogados Especialistas</Link>: profissionais com vasta experiência em auditoria imobiliária e negócios jurídicos no RJ.
+                <Link to="/equipe/" className="text-bronze hover:underline font-bold">Conheça Nossa Equipe de Advogados Especialistas</Link>: experiência em auditoria imobiliária e negócios jurídicos no RJ.
               </li>
               <li>
-                <Link to="/contact/" className="text-bronze hover:underline font-bold">Atendimento Especializado em Transações Imobiliárias</Link>: fale com nossos advogados para analisar a documentação da sua compra.
+                <Link to="/contato/" className="text-bronze hover:underline font-bold">Atendimento Especializado em Transações Imobiliárias</Link>: fale com nossos advogados para analisar a documentação da sua compra.
               </li>
             </ul>
           </div>
 
           <p className="mt-6">
-            Realizar uma due diligence imobiliária não é um custo adicional, mas o investimento mais inteligente para proteger o seu patrimônio. Ao contar com o apoio de advogados especialistas em Direito Imobiliário, você adquire a tranquilidade de saber que o bem escolhido está plenamente regularizado e livre de ônus que possam comprometer seu futuro e sua estabilidade financeira.
+            A <em>due diligence</em> imobiliária não elimina todos os riscos inerentes ao mercado, mas fornece informações objetivas para fundamentar decisões, negociar cláusulas protetivas ou retenções financeiras e evitar passivos identificáveis previamente.
           </p>
 
           <div className="bg-white/5 p-6 rounded-2xl border border-white/10 mt-8">
-            <h3 className="text-white text-lg font-serif mb-4">Como o escritório Soares Martins Advogados protege sua aquisição imobiliária?</h3>
+            <h3 className="text-white text-lg font-serif mb-4">Como o escritório Soares Martins Advogados atua na due diligence?</h3>
             <p className="text-text-muted text-sm mb-4">
-              Nossa equipe em Ipanema oferece consultoria completa e personalizada para garantir total segurança jurídica em negócios imobiliários no Rio de Janeiro:
+              Nossa equipe em Ipanema oferece consultoria jurídica para auxiliar compradores e investidores na avaliação prudencial de riscos em negócios imobiliários no Rio de Janeiro:
             </p>
             <ul className="list-disc pl-5 space-y-2 text-sm text-text-muted mb-6">
-              <li>Auditoria técnica e jurídica rigorosa (Due Diligence) do imóvel e de todos os proprietários e empresas envolvidas;</li>
-              <li>Levantamento e análise crítica de certidões cíveis, trabalhistas, federais, fiscais e cartorárias;</li>
-              <li>Exame detalhado da matrícula do imóvel, certidões de ônus, situação de IPTU e débitos condominiais;</li>
-              <li>Redação e revisão customizada do contrato de promessa de compra e venda e minuta de escritura pública;</li>
-              <li>Emissão de parecer jurídico conclusivo com classificação transparente dos níveis de risco da transação.</li>
+              <li>Auditoria documental (<em>due diligence</em>) do imóvel e das partes envolvidas, observando a Lei nº 13.097/2015;</li>
+              <li>Levantamento e análise crítica de certidões cíveis, trabalhistas, federais e fiscais conforme o escopo da operação;</li>
+              <li>Exame da matrícula do imóvel, regimes especiais (como terrenos de marinha/SPU), IPTU e débitos condominiais;</li>
+              <li>Redação e revisão de promessas de compra e venda e minutas de escritura pública;</li>
+              <li>Emissão de parecer técnico apontando os riscos identificados e alternativas contratuais de mitigação.</li>
             </ul>
             <p className="text-bronze font-bold text-sm">
-              <Link to="/contact/" className="hover:underline text-bronze">Acesse nosso formulário de contato</Link> ou converse com nossos advogados especialistas pelo WhatsApp (21) 97954-9241.
+              <Link to="/contato/" className="hover:underline text-bronze">Acesse nosso formulário de contato</Link> ou converse com nossos advogados especialistas pelo WhatsApp (21) 97954-9241.
             </p>
           </div>
 
@@ -2381,19 +2423,19 @@ export const getBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] => {
             <div className="space-y-4">
               <div>
                 <h4 className="text-white text-sm font-bold">1. Quanto tempo demora para realizar uma due diligence imobiliária?</h4>
-                <p className="text-text-muted text-xs mt-1">Em média, o levantamento e a emissão do parecer conclusivo levam de 3 a 7 dias úteis, a depender da agilidade na expedição das certidões pelos órgãos públicos e cartórios.</p>
+                <p className="text-text-muted text-xs mt-1">O prazo varia conforme a quantidade de imóveis, pessoas físicas ou jurídicas pesquisadas e o tempo de expedição das certidões pelos órgãos públicos e cartórios, situando-se com frequência entre 3 e 7 dias úteis em casos ordinários.</p>
               </div>
               <div>
-                <h4 className="text-white text-sm font-bold">2. A certidão de ônus reais do imóvel é suficiente para garantir que a compra é segura?</h4>
-                <p className="text-text-muted text-xs mt-1">Não. A certidão de ônus reais informa apenas a situação cadastral do imóvel. Ela não revela pendências judiciais ou fiscais dos vendedores que possam levar à anulação da venda na Justiça.</p>
+                <h4 className="text-white text-sm font-bold">2. A lei obriga tirar todas as certidões dos vendedores para que a compra seja válida?</h4>
+                <p className="text-text-muted text-xs mt-1">Não como regra geral. O art. 54, § 2º, da Lei nº 13.097/2015 (com alterações posteriores) dispensa a obtenção prévia de certidões forenses e de distribuidores judiciais para a validade formal e caracterização de boa-fé nas hipóteses legais ali tratadas. Ainda assim, obter certidões permanece uma medida prudencial relevante para mitigar riscos concretos, inclusive em face das regras de fraude à execução fiscal (art. 185 do CTN / Tema 290/STJ).</p>
               </div>
               <div>
                 <h4 className="text-white text-sm font-bold">3. O que acontece se forem encontradas dívidas ou processos contra o vendedor?</h4>
-                <p className="text-text-muted text-xs mt-1">Dependendo da gravidade e do valor do débito, o parecer jurídico indicará se a compra pode prosseguir com retenção de parte do pagamento para quitação da dívida ou se recomenda-se desistir do negócio.</p>
+                <p className="text-text-muted text-xs mt-1">Conforme a natureza e o vulto da pendência, a análise jurídica avaliará a possibilidade de prosseguir com quitação prévia, retenção contratual de preço, apresentação de garantias ou desistência do negócio.</p>
               </div>
               <div>
-                <h4 className="text-white text-sm font-bold">4. Qual é a diferença entre a due diligence advocatícia e a análise feita pela imobiliária?</h4>
-                <p className="text-text-muted text-xs mt-1">A corretora de imóveis atua na aproximação das partes. Já a due diligence feita por advogados imobiliários é uma auditoria jurídica independente e aprofundada, focada exclusivamente na proteção legal e patrimonial do comprador.</p>
+                <h4 className="text-white text-sm font-bold">4. Qual é a diferença entre a due diligence jurídica e a atuação da imobiliária?</h4>
+                <p className="text-text-muted text-xs mt-1">A imobiliária atua na intermediação comercial da compra e venda. Já a <em>due diligence</em> conduzida por advogados é uma análise jurídica independente voltada à identificação de riscos documentais, fiscais, registrais e contratuais.</p>
               </div>
             </div>
           </div>
@@ -2401,6 +2443,7 @@ export const getBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] => {
       ),
       date: "10 Abr, 2026",
       dateIso: "2026-04-10",
+      updatedIso: "2026-12-29",
       category: "Direito Imobiliário",
       image: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=800&q=80"
     },
@@ -2456,7 +2499,7 @@ export const getBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] => {
                 <Link to="/equipe/" className="text-bronze hover:underline font-bold">Conheça Nossa Equipe de Advogados Especialistas</Link>: profissionais experientes em relações de vizinhança e contencioso condominial no RJ.
               </li>
               <li>
-                <Link to="/contact/" className="text-bronze hover:underline font-bold">Atendimento Especializado para Conflitos em Condomínio</Link>: entre em contato com nossa equipe jurídica para sanar suas dúvidas sobre convivência e normas internas.
+                <Link to="/contato/" className="text-bronze hover:underline font-bold">Atendimento Especializado para Conflitos em Condomínio</Link>: entre em contato com nossa equipe jurídica para sanar suas dúvidas sobre convivência e normas internas.
               </li>
             </ul>
           </div>
@@ -2478,7 +2521,7 @@ export const getBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] => {
               <li>Treinamento de funcionários da portaria e administração para o registro correto de ocorrências e produção de provas.</li>
             </ul>
             <p className="text-bronze font-bold text-sm">
-              <Link to="/contact/" className="hover:underline text-bronze">Acesse nosso formulário de contato</Link> ou converse com nossos advogados especialistas pelo WhatsApp (21) 97954-9241.
+              <Link to="/contato/" className="hover:underline text-bronze">Acesse nosso formulário de contato</Link> ou converse com nossos advogados especialistas pelo WhatsApp (21) 97954-9241.
             </p>
           </div>
 
@@ -2566,7 +2609,7 @@ export const getBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] => {
                 <Link to="/equipe/" className="text-bronze hover:underline font-bold">Conheça Nossa Equipe de Advogados Especialistas</Link>: profissionais com ampla experiência na recuperação de créditos condominiais no RJ.
               </li>
               <li>
-                <Link to="/contact/" className="text-bronze hover:underline font-bold">Atendimento Especializado para Síndicos e Administradoras</Link>: entre em contato com nosso escritório para estruturar uma régua de cobrança eficiente.
+                <Link to="/contato/" className="text-bronze hover:underline font-bold">Atendimento Especializado para Síndicos e Administradoras</Link>: entre em contato com nosso escritório para estruturar uma régua de cobrança eficiente.
               </li>
             </ul>
           </div>
@@ -2588,7 +2631,7 @@ export const getBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] => {
               <li>Relatórios periódicos de acompanhamento processual para apresentação ao síndico e conselho fiscal nas assembleias.</li>
             </ul>
             <p className="text-bronze font-bold text-sm">
-              <Link to="/contact/" className="hover:underline text-bronze">Acesse nosso formulário de contato</Link> ou converse com nossos advogados especialistas pelo WhatsApp (21) 97954-9241.
+              <Link to="/contato/" className="hover:underline text-bronze">Acesse nosso formulário de contato</Link> ou converse com nossos advogados especialistas pelo WhatsApp (21) 97954-9241.
             </p>
           </div>
 
@@ -2676,7 +2719,7 @@ export const getBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] => {
                 <Link to="/equipe/" className="text-bronze hover:underline font-bold">Conheça Nossa Equipe de Advogados Especialistas</Link>: advogados qualificados em conflitos de vizinhança e Direito Condominial no Estado do RJ.
               </li>
               <li>
-                <Link to="/contact/" className="text-bronze hover:underline font-bold">Atendimento Especializado para Gestão de Condomínios</Link>: fale com nossos advogados para orientar o síndico na condução de notificações e multas.
+                <Link to="/contato/" className="text-bronze hover:underline font-bold">Atendimento Especializado para Gestão de Condomínios</Link>: fale com nossos advogados para orientar o síndico na condução de notificações e multas.
               </li>
             </ul>
           </div>
@@ -2698,7 +2741,7 @@ export const getBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] => {
               <li>Orientação preventiva ao síndico para colheita válida de provas e prevenção de acusações de perseguição pessoal.</li>
             </ul>
             <p className="text-bronze font-bold text-sm">
-              <Link to="/contact/" className="hover:underline text-bronze">Acesse nosso formulário de contato</Link> ou converse com nossos advogados especialistas pelo WhatsApp (21) 97954-9241.
+              <Link to="/contato/" className="hover:underline text-bronze">Acesse nosso formulário de contato</Link> ou converse com nossos advogados especialistas pelo WhatsApp (21) 97954-9241.
             </p>
           </div>
 
@@ -2786,7 +2829,7 @@ export const getBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] => {
                 <Link to="/equipe/" className="text-bronze hover:underline font-bold">Conheça Nossa Equipe de Advogados Especialistas</Link>: advogados especializados em proteção de dados e governança condominial no Estado do RJ.
               </li>
               <li>
-                <Link to="/contact/" className="text-bronze hover:underline font-bold">Atendimento Especializado para Governança em Condomínios</Link>: agende uma consultoria para avaliar o nível de conformidade do seu prédio.
+                <Link to="/contato/" className="text-bronze hover:underline font-bold">Atendimento Especializado para Governança em Condomínios</Link>: agende uma consultoria para avaliar o nível de conformidade do seu prédio.
               </li>
             </ul>
           </div>
@@ -2808,7 +2851,7 @@ export const getBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] => {
               <li>Assessoria jurídica imediata para gestão de incidentes de segurança da informação e respostas a solicitações dos condôminos.</li>
             </ul>
             <p className="text-bronze font-bold text-sm">
-              <Link to="/contact/" className="hover:underline text-bronze">Acesse nosso formulário de contato</Link> ou converse com nossos advogados especialistas pelo WhatsApp (21) 97954-9241.
+              <Link to="/contato/" className="hover:underline text-bronze">Acesse nosso formulário de contato</Link> ou converse com nossos advogados especialistas pelo WhatsApp (21) 97954-9241.
             </p>
           </div>
 
@@ -2896,7 +2939,7 @@ export const getBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] => {
                 <Link to="/equipe/" className="text-bronze hover:underline font-bold">Conheça Nossa Equipe de Advogados Especialistas</Link>: profissionais com consolidada experiência em negociações imobiliárias no Estado do RJ.
               </li>
               <li>
-                <Link to="/contact/" className="text-bronze hover:underline font-bold">Atendimento Especializado em Direito Imobiliário</Link>: fale com nossos advogados para sanar dúvidas sobre garantias locatícias e contratos de aluguel.
+                <Link to="/contato/" className="text-bronze hover:underline font-bold">Atendimento Especializado em Direito Imobiliário</Link>: fale com nossos advogados para sanar dúvidas sobre garantias locatícias e contratos de aluguel.
               </li>
             </ul>
           </div>
@@ -2918,7 +2961,7 @@ export const getBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] => {
               <li>Consultoria preventiva para evitar cumulação indevida de garantias e nulidades contratuais.</li>
             </ul>
             <p className="text-bronze font-bold text-sm">
-              <Link to="/contact/" className="hover:underline text-bronze">Acesse nosso formulário de contato</Link> ou converse com nossos advogados especialistas pelo WhatsApp (21) 97954-9241.
+              <Link to="/contato/" className="hover:underline text-bronze">Acesse nosso formulário de contato</Link> ou converse com nossos advogados especialistas pelo WhatsApp (21) 97954-9241.
             </p>
           </div>
 
@@ -3006,7 +3049,7 @@ export const getBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] => {
                 <Link to="/equipe/" className="text-bronze hover:underline font-bold">Conheça Nossa Equipe de Advogados Especialistas</Link>: advogados qualificados em Direito Imobiliário e Contratual no Estado do RJ.
               </li>
               <li>
-                <Link to="/contact/" className="text-bronze hover:underline font-bold">Atendimento Especializado para Negócios Imobiliários</Link>: fale com nossos advogados para estruturar minutas contratuais personalizadas.
+                <Link to="/contato/" className="text-bronze hover:underline font-bold">Atendimento Especializado para Negócios Imobiliários</Link>: fale com nossos advogados para estruturar minutas contratuais personalizadas.
               </li>
             </ul>
           </div>
@@ -3028,7 +3071,7 @@ export const getBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] => {
               <li>Atuação em ações de despejo por descumprimento contratual, renovatórias e revisionais de aluguel.</li>
             </ul>
             <p className="text-bronze font-bold text-sm">
-              <Link to="/contact/" className="hover:underline text-bronze">Acesse nosso formulário de contato</Link> ou converse com nossos advogados especialistas pelo WhatsApp (21) 97954-9241.
+              <Link to="/contato/" className="hover:underline text-bronze">Acesse nosso formulário de contato</Link> ou converse com nossos advogados especialistas pelo WhatsApp (21) 97954-9241.
             </p>
           </div>
 
@@ -3120,7 +3163,7 @@ export const getBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] => {
                 <Link to="/equipe/" className="text-bronze hover:underline font-bold">Conheça Nossa Equipe de Advogados Especialistas</Link>: profissionais experientes em mediação e contencioso locatício no Estado do RJ.
               </li>
               <li>
-                <Link to="/contact/" className="text-bronze hover:underline font-bold">Atendimento Especializado para Rescisões de Aluguel</Link>: fale com nossos advogados para analisar a validade de multas ou pedidos de isenção.
+                <Link to="/contato/" className="text-bronze hover:underline font-bold">Atendimento Especializado para Rescisões de Aluguel</Link>: fale com nossos advogados para analisar a validade de multas ou pedidos de isenção.
               </li>
             </ul>
           </div>
@@ -3142,7 +3185,7 @@ export const getBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] => {
               <li>Atuação em mediações extrajudiciais e ações de cobrança ou consignação de chaves perante o Poder Judiciário.</li>
             </ul>
             <p className="text-bronze font-bold text-sm">
-              <Link to="/contact/" className="hover:underline text-bronze">Acesse nosso formulário de contato</Link> ou converse com nossos advogados especialistas pelo WhatsApp (21) 97954-9241.
+              <Link to="/contato/" className="hover:underline text-bronze">Acesse nosso formulário de contato</Link> ou converse com nossos advogados especialistas pelo WhatsApp (21) 97954-9241.
             </p>
           </div>
 
@@ -3230,7 +3273,7 @@ export const getBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] => {
                 <Link to="/equipe/" className="text-bronze hover:underline font-bold">Conheça Nossa Equipe de Advogados Especialistas</Link>: profissionais com ampla experiência em contencioso e negociação imobiliária no Estado do RJ.
               </li>
               <li>
-                <Link to="/contact/" className="text-bronze hover:underline font-bold">Atendimento Especializado para Encerramento de Locação</Link>: agende uma consulta jurídica para orientar a devolução do seu imóvel.
+                <Link to="/contato/" className="text-bronze hover:underline font-bold">Atendimento Especializado para Encerramento de Locação</Link>: agende uma consulta jurídica para orientar a devolução do seu imóvel.
               </li>
             </ul>
           </div>
@@ -3252,7 +3295,7 @@ export const getBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] => {
               <li>Intermediação de acordos amigáveis para parcelamento de débitos residuais de aluguel, IPTU e condomínio.</li>
             </ul>
             <p className="text-bronze font-bold text-sm">
-              <Link to="/contact/" className="hover:underline text-bronze">Acesse nosso formulário de contato</Link> ou converse com nossos advogados especialistas pelo WhatsApp (21) 97954-9241.
+              <Link to="/contato/" className="hover:underline text-bronze">Acesse nosso formulário de contato</Link> ou converse com nossos advogados especialistas pelo WhatsApp (21) 97954-9241.
             </p>
           </div>
 

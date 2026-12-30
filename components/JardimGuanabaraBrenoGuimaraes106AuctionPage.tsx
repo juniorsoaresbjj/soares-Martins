@@ -6,7 +6,7 @@ import {
   ShieldCheck, FileCheck, Landmark, CheckCircle2, Scale, Sparkles, Car, PartyPopper
 } from 'lucide-react';
 import SEO from './SEO';
-import buildingImage from '../src/assets/images/regenerated_image_1789393943089.png';
+import buildingImage from '../src/assets/images/optimized/regenerated_image_1789393943089.webp';
 import { useLanguage } from '../context/LanguageContext';
 import { editalCommon, editaisData } from '../translations/editais';
 
@@ -60,7 +60,7 @@ const JardimGuanabaraBrenoGuimaraes106AuctionPage: React.FC<JardimGuanabaraBreno
       "@context": "https://schema.org",
       "@type": "LegalService",
       "name": "Soares Martins Advogados - Assessoria em Leilões Judiciais de Imóveis no Rio de Janeiro",
-      "image": "https://soaresmartinsadv.com/assets/images/logo.png",
+      "image": "https://soaresmartinsadv.com/favicon.svg",
       "@id": "https://soaresmartinsadv.com/#legalservice",
       "url": "https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/",
       "telephone": "+55-21-97954-9241",
@@ -85,7 +85,7 @@ const JardimGuanabaraBrenoGuimaraes106AuctionPage: React.FC<JardimGuanabaraBreno
       "@type": "Product",
       "name": "Leilão Judicial Apartamento Jardim Guanabara - Rua Breno Guimarães 106 Apto 105",
       "description": item.description,
-      "image": "https://soaresmartinsadv.com/assets/images/regenerated_image_1789393943089.png",
+      "image": (buildingImage.startsWith('http') ? buildingImage : `https://soaresmartinsadv.com${buildingImage}`),
       "offers": {
         "@type": "AggregateOffer",
         "priceCurrency": "BRL",
@@ -599,35 +599,35 @@ const JardimGuanabaraBrenoGuimaraes106AuctionPage: React.FC<JardimGuanabaraBreno
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
                 <Link 
-                  to="/blog/due-diligence-imobiliaria-o-que-e/" 
+                  to="/blog/direito-imobiliario-due-diligence-compra/" 
                   className="p-3 bg-white rounded-lg border border-sand-dark/30 hover:border-bronze hover:text-bronze transition-colors flex items-center justify-between"
                 >
                   <span className="font-medium">Due Diligence Imobiliária: O Que É e Como Funciona</span>
                   <ExternalLink size={13} className="shrink-0 text-text-muted" />
                 </Link>
                 <Link 
-                  to="/blog/apartamento-em-leilao-com-divida-de-condominio/" 
+                  to="/blog/apartamento-leilao-debito-condominial/" 
                   className="p-3 bg-white rounded-lg border border-sand-dark/30 hover:border-bronze hover:text-bronze transition-colors flex items-center justify-between"
                 >
                   <span className="font-medium">Apartamento em Leilão com Dívida de Condomínio: Riscos</span>
                   <ExternalLink size={13} className="shrink-0 text-text-muted" />
                 </Link>
                 <Link 
-                  to="/blog/guia-compra-venda-imovel-segura-rio-de-janeiro/" 
+                  to="/blog/guia-compra-venda-segura-imoveis-rj/" 
                   className="p-3 bg-white rounded-lg border border-sand-dark/30 hover:border-bronze hover:text-bronze transition-colors flex items-center justify-between"
                 >
                   <span className="font-medium">Guia Prático para Compra e Venda Segura de Imóveis no RJ</span>
                   <ExternalLink size={13} className="shrink-0 text-text-muted" />
                 </Link>
                 <Link 
-                  to="/servicos/direito-imobiliario/" 
+                  to="/direito-imobiliario/" 
                   className="p-3 bg-white rounded-lg border border-sand-dark/30 hover:border-bronze hover:text-bronze transition-colors flex items-center justify-between"
                 >
                   <span className="font-medium">Área de Atuação: Direito Imobiliário Estratégico</span>
                   <ExternalLink size={13} className="shrink-0 text-text-muted" />
                 </Link>
                 <Link 
-                  to="/servicos/direito-patrimonial-familia/" 
+                  to="/direito-patrimonial-sucessorio/" 
                   className="p-3 bg-white rounded-lg border border-sand-dark/30 hover:border-bronze hover:text-bronze transition-colors flex items-center justify-between"
                 >
                   <span className="font-medium">Área de Atuação: Planejamento Patrimonial e Sucessório</span>
@@ -792,12 +792,12 @@ const JardimGuanabaraBrenoGuimaraes106AuctionPage: React.FC<JardimGuanabaraBreno
                 </Link>
 
                 <Link 
-                  to="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/apartamento/avenida-atlantica-2690-apto-601/"
+                  to="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/apartamento/avenida-atlantica-2376/"
                   className="block p-3 rounded-lg border border-sand-dark/30 hover:border-bronze transition-colors group"
                 >
-                  <span className="text-[10px] uppercase font-bold text-bronze block">Copacabana • Av. Atlântica 2690</span>
-                  <span className="font-medium text-midnight group-hover:text-bronze transition-colors">Apto 601 • 211 m² • Frente Mar</span>
-                  <span className="text-[11px] text-text-muted block mt-1">2ª Praça: R$ 1.950.000,00</span>
+                  <span className="text-[10px] uppercase font-bold text-bronze block">Copacabana • Av. Atlântica 2376</span>
+                  <span className="font-medium text-midnight group-hover:text-bronze transition-colors">Apto 203 • 119 m² • 3 Quartos</span>
+                  <span className="text-[11px] text-text-muted block mt-1">2ª Praça: R$ 675.000,00</span>
                 </Link>
               </div>
             </div>

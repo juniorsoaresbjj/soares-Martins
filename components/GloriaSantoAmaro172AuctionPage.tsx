@@ -6,7 +6,7 @@ import {
   ShieldCheck, FileCheck, Landmark, CheckCircle2, Scale, Compass, BookOpen, Clock, Sparkles
 } from 'lucide-react';
 import SEO from './SEO';
-import buildingImage from '../src/assets/images/regenerated_image_1791295672492.png';
+import buildingImage from '../src/assets/images/optimized/regenerated_image_1791295672492.webp';
 import { useLanguage } from '../context/LanguageContext';
 import { editalCommon, editaisData } from '../translations/editais';
 
@@ -103,7 +103,7 @@ const GloriaSantoAmaro172AuctionPage: React.FC<GloriaSantoAmaro172AuctionPagePro
       "name": item.title,
       "description": item.subtitle,
       "url": canonicalUrl,
-      "image": `https://soaresmartinsadv.com/src/assets/images/regenerated_image_1791295672492.png`,
+      "image": (buildingImage.startsWith('http') ? buildingImage : `https://soaresmartinsadv.com${buildingImage}`),
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Rua Santo Amaro, 172, Apartamento 205",
@@ -132,6 +132,7 @@ const GloriaSantoAmaro172AuctionPage: React.FC<GloriaSantoAmaro172AuctionPagePro
         title={`${item.title} | Soares Martins Advogados`}
         description={item.subtitle}
         image={buildingImage}
+        canonical={canonicalUrl}
         schema={pageSchema}
       />
 

@@ -1,34 +1,58 @@
-
-import React, { createContext, useContext, useState, useEffect } from 'react';
+import React, { createContext, useContext, useEffect } from 'react';
+import { useLocation, useNavigate } from 'react-router-dom';
 import { translations, Language, TranslationKeys } from '../translations';
+import {
+  getLanguageMetadata,
+  resolveLanguageFromPath,
+} from '../utils/i18n/language';
+import {
+  resolveEffectiveLanguage,
+  resolveLanguageNavigationDecision,
+} from '../utils/i18n/routeMap';
 
 interface LanguageContextType {
   language: Language;
+  identifiedLanguage: Language;
   setLanguage: (lang: Language) => void;
   t: (key: TranslationKeys) => string;
 }
 
 const LanguageContext = createContext<LanguageContextType | undefined>(undefined);
 
+/**
+ * Provider determinístico de idioma orientado exclusivamente pelo pathname do Router.
+ *
+ * Regras desta etapa (Prompt 7.4.2.2.2):
+ * - Deve permanecer dentro de um Router (BrowserRouter no cliente; StaticRouter em SSR/SSG).
+ * - identifiedLanguage preserva a identificação pura do prefixo via resolveLanguageFromPath.
+ * - language representa o idioma EFETIVO de renderização via resolveEffectiveLanguage,
+ *   condicionado à disponibilidade explícita de renderização em ROUTE_MAP.
+ * - A chave legada 'site_lang' no localStorage NÃO é lida para decidir idioma, NÃO provoca
+ *   redirecionamentos e NÃO é excluída do armazenamento do usuário.
+ * - setLanguage delega integralmente a resolveLanguageNavigationDecision, permitindo
+ *   navegação explícita de uma URL estrangeira planejada (ex.: /en/about/) para seu destino
+ *   português equivalente (/historia/) mesmo quando o idioma efetivo já é 'pt'.
+ */
 export const LanguageProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
-  const [language, setLanguageState] = useState<Language>('pt');
+  const location = useLocation();
+  const navigate = useNavigate();
+
+  const identifiedLanguage: Language = resolveLanguageFromPath(location.pathname);
+  const language: Language = resolveEffectiveLanguage(location.pathname);
 
   useEffect(() => {
-    if (typeof window !== 'undefined') {
-      const saved = localStorage.getItem('site_lang');
-      if (saved && (saved === 'pt' || saved === 'es' || saved === 'en')) {
-        setLanguageState(saved as Language);
-      }
+    if (typeof document !== 'undefined') {
+      document.documentElement.lang = getLanguageMetadata(language).htmlLang;
     }
-  }, []);
+  }, [language]);
 
-  const setLanguage = (lang: Language) => {
-    setLanguageState(lang);
-    if (typeof window !== 'undefined') {
-      localStorage.setItem('site_lang', lang);
-      document.documentElement.lang = lang === 'pt' ? 'pt-br' : lang;
+  const setLanguage = React.useCallback((lang: Language) => {
+    const decision = resolveLanguageNavigationDecision(location.pathname, lang);
+    if (!decision.shouldNavigate || !decision.targetPath) {
+      return;
     }
-  };
+    navigate(decision.targetPath);
+  }, [location.pathname, navigate]);
 
   const t = React.useCallback((key: TranslationKeys): string => {
     const keys = (key as string).split('.');
@@ -45,7 +69,10 @@ export const LanguageProvider: React.FC<{ children: React.ReactNode }> = ({ chil
     return value;
   }, [language]);
 
-  const contextValue = React.useMemo(() => ({ language, setLanguage, t }), [language, t]);
+  const contextValue = React.useMemo(
+    () => ({ language, identifiedLanguage, setLanguage, t }),
+    [language, identifiedLanguage, setLanguage, t]
+  );
 
   return (
     <LanguageContext.Provider value={contextValue}>

@@ -6,7 +6,7 @@ import {
   ShieldCheck, FileCheck, Landmark, CheckCircle2, Scale, Compass, BookOpen, Clock, Sparkles
 } from 'lucide-react';
 import SEO from './SEO';
-import buildingImage from '../src/assets/images/regenerated_image_1791297742783.png';
+import buildingImage from '../src/assets/images/optimized/regenerated_image_1791297742783.webp';
 import { useLanguage } from '../context/LanguageContext';
 import { editalCommon, editaisData } from '../translations/editais';
 
@@ -103,7 +103,7 @@ const GaveaMarquesSaoVicente86AuctionPage: React.FC<GaveaMarquesSaoVicente86Auct
       "name": item.title,
       "description": item.subtitle,
       "url": canonicalUrl,
-      "image": `https://soaresmartinsadv.com/src/assets/images/regenerated_image_1791297742783.png`,
+      "image": (buildingImage.startsWith('http') ? buildingImage : `https://soaresmartinsadv.com${buildingImage}`),
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Rua Marquês de São Vicente, 86, Apartamento 104",
@@ -132,6 +132,7 @@ const GaveaMarquesSaoVicente86AuctionPage: React.FC<GaveaMarquesSaoVicente86Auct
         title={`${item.title} | Soares Martins Advogados`}
         description={item.subtitle}
         image={buildingImage}
+        canonical={canonicalUrl}
         schema={pageSchema}
       />
 

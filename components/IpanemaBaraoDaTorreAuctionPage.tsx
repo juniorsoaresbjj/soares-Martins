@@ -8,7 +8,7 @@ import {
   Car, Trees, Waves
 } from 'lucide-react';
 import SEO from './SEO';
-import buildingImage from '../src/assets/images/regenerated_image_1787838989908.png';
+import buildingImage from '../src/assets/images/optimized/regenerated_image_1787838989908.webp';
 import { useLanguage } from '../context/LanguageContext';
 import { editalCommon, editaisData } from '../translations/editais';
 
@@ -122,6 +122,7 @@ const IpanemaBaraoDaTorreAuctionPage: React.FC<IpanemaBaraoDaTorreAuctionPagePro
         title={`${item.title} | Soares Martins Advogados`}
         description={item.subtitle}
         image={buildingImage}
+        canonical={canonicalUrl}
         schema={pageSchema}
       />
 
@@ -482,7 +483,7 @@ const IpanemaBaraoDaTorreAuctionPage: React.FC<IpanemaBaraoDaTorreAuctionPagePro
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4 pt-2">
             <Link 
-              to="/blog/como-analisar-um-imovel-em-leilao-antes-de-dar-um-lance/"
+              to="/blog/como-analisar-imovel-em-leilao-antes-de-dar-um-lance-guia-completo/"
               className="bg-midnight/60 hover:bg-midnight border border-white/10 hover:border-bronze/40 p-5 rounded-2xl transition-all group"
             >
               <div className="text-xs text-bronze font-bold uppercase tracking-wider mb-2">Guia Prático</div>
@@ -493,7 +494,7 @@ const IpanemaBaraoDaTorreAuctionPage: React.FC<IpanemaBaraoDaTorreAuctionPagePro
             </Link>
 
             <Link 
-              to="/blog/quais-dividas-acompanham-o-imovel-em-leilao/"
+              to="/blog/quais-dividas-acompanham-imovel-adquirido-em-leilao/"
               className="bg-midnight/60 hover:bg-midnight border border-white/10 hover:border-bronze/40 p-5 rounded-2xl transition-all group"
             >
               <div className="text-xs text-bronze font-bold uppercase tracking-wider mb-2">Tributário & Condomínio</div>
@@ -504,7 +505,7 @@ const IpanemaBaraoDaTorreAuctionPage: React.FC<IpanemaBaraoDaTorreAuctionPagePro
             </Link>
 
             <Link 
-              to="/blog/e-possivel-visitar-um-imovel-de-leilao-antes-de-dar-o-lance/"
+              to="/blog/e-possivel-visitar-imovel-de-leilao-antes-de-dar-o-lance/"
               className="bg-midnight/60 hover:bg-midnight border border-white/10 hover:border-bronze/40 p-5 rounded-2xl transition-all group"
             >
               <div className="text-xs text-bronze font-bold uppercase tracking-wider mb-2">Visitação & Posse</div>

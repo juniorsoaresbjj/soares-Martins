@@ -7,7 +7,7 @@ import {
   DollarSign, Compass, Home, Award, Layers
 } from 'lucide-react';
 import SEO from './SEO';
-import buildingImage from '../src/assets/images/regenerated_image_1787599595255.png';
+import buildingImage from '../src/assets/images/optimized/regenerated_image_1787599595255.webp';
 import { useLanguage } from '../context/LanguageContext';
 import { editalCommon, editaisData } from '../translations/editais';
 
@@ -121,6 +121,7 @@ const FlamengoPraiaDoFlamengo284AuctionPage: React.FC<FlamengoPraiaDoFlamengo284
         title={`${item.title} | Soares Martins Advogados`}
         description={item.subtitle}
         image={buildingImage}
+        canonical={canonicalUrl}
         schema={pageSchema}
       />
 

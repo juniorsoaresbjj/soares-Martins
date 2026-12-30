@@ -4130,17 +4130,29 @@ const getItemNeighborhoodSlug = (item: any): string => {
     .replace(/^-|-$/g, '');
 };
 
+const AUCTIONS_PER_PAGE = 12;
+
 const ServiceDetail: React.FC = () => {
-  const { slug: paramSlug } = useParams<{ slug: string }>();
+  const { slug: paramSlug, page: pageParam } = useParams<{ slug?: string; page?: string }>();
   const location = useLocation();
   const { t, language } = useLanguage();
-  const [filterCategory, setFilterCategory] = useState<string>('todos');
+  const normalizedPathname = location.pathname.replace(/\/+$/, '');
+  const isAuctionPaginationRoute = normalizedPathname.startsWith('/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/pagina/');
+  const isArrematadosRoute = normalizedPathname === '/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/arrematados';
+  const parsedAuctionPage = pageParam && Number.isInteger(Number(pageParam)) && Number(pageParam) >= 1 ? Number(pageParam) : 1;
+  const [filterCategory, setFilterCategory] = useState<string>(isArrematadosRoute ? 'arrematados' : 'todos');
   const [selectedNeighborhood, setSelectedNeighborhood] = useState<string>('todos');
   const [isNeighborhoodOpen, setIsNeighborhoodOpen] = useState<boolean>(false);
   const neighborhoodDropdownRef = useRef<HTMLDivElement>(null);
   const [openFaq, setOpenFaq] = useState<number | null>(0);
   const [activeChecklist, setActiveChecklist] = useState<number>(0);
   const [showAllAuctions, setShowAllAuctions] = useState<boolean>(false);
+
+  useEffect(() => {
+    setFilterCategory(isArrematadosRoute ? 'arrematados' : 'todos');
+    setSelectedNeighborhood('todos');
+    setShowAllAuctions(false);
+  }, [isArrematadosRoute, parsedAuctionPage]);
 
   const rawPath = location.pathname.replace(/^\/|\/$/g, '');
   const pathParts = rawPath.split('/');
@@ -4154,9 +4166,13 @@ const ServiceDetail: React.FC = () => {
 
   const isExplicitAuctionPath = rawPath === 'assessoria-leiloes-judiciais' || 
                                 rawPath === 'assessoria-leiloes-judiciais-imoveis-rio-de-janeiro' ||
+                                isAuctionPaginationRoute ||
+                                isArrematadosRoute ||
                                 (rawPath.startsWith('assessoria-leiloes-judiciais') && pathParts.length === 1);
 
-  const detectedSlug = paramSlug || (isExplicitAuctionPath ? 'assessoria-leiloes-judiciais-imoveis-rio-de-janeiro' : lastSegment || rawPath);
+  const detectedSlug = isExplicitAuctionPath
+    ? 'assessoria-leiloes-judiciais-imoveis-rio-de-janeiro'
+    : (paramSlug || lastSegment || rawPath);
   const slug = slugAliasMap[detectedSlug] || detectedSlug;
   
   const isAuctionPage = slug === 'assessoria-leiloes-judiciais' || slug === 'assessoria-leiloes-judiciais-imoveis-rio-de-janeiro';
@@ -4269,13 +4285,22 @@ const ServiceDetail: React.FC = () => {
 
   // Generate description for SEO
   const serviceDesc = service?.descKey && !service.descKey.startsWith('service_content') ? t(service.descKey) : (content.h2 || '');
+  const auctionCanonicalUrl = isArrematadosRoute
+    ? 'https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/arrematados/'
+    : (isAuctionPaginationRoute && parsedAuctionPage > 1
+        ? `https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/pagina/${parsedAuctionPage}/`
+        : 'https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/');
   const seoTitle = isPenalCondominialPage
     ? 'Direito Penal Condominial no Rio de Janeiro | Soares Martins Advogados'
-    : content.h1;
+    : (isAuctionPage && isArrematadosRoute
+        ? `${content.h1} — Imóveis Arrematados`
+        : (isAuctionPage && isAuctionPaginationRoute && parsedAuctionPage > 1
+            ? `${content.h1} — Página ${parsedAuctionPage}`
+            : content.h1));
   const seoDescription = isPenalCondominialPage
     ? 'Assessoria jurídica em Direito Penal Condominial no Rio de Janeiro. Defesa criminal de síndicos e administradores e atuação em casos envolvendo fraudes e desvios na gestão condominial.'
     : `${content.h1} no Rio de Janeiro/RJ. ${serviceDesc}`.substring(0, 160);
-  const canonicalUrl = `https://soaresmartinsadv.com/${slug}/`;
+  const canonicalUrl = isAuctionPage ? auctionCanonicalUrl : `https://soaresmartinsadv.com/${slug}/`;
 
   // Schemas
   const breadcrumbSchema = {
@@ -4380,7 +4405,14 @@ const ServiceDetail: React.FC = () => {
     return true;
   });
 
-  const visibleAuctionItems = showAllAuctions ? filteredAuctionItems : filteredAuctionItems.slice(0, 3);
+  const isCrawlableActiveList = filterCategory === 'todos' && selectedNeighborhood === 'todos' && !isArrematadosRoute;
+  const totalAuctionPages = Math.max(1, Math.ceil(filteredAuctionItems.length / AUCTIONS_PER_PAGE));
+  const effectiveAuctionPage = Math.min(parsedAuctionPage, totalAuctionPages);
+  const visibleAuctionItems = isCrawlableActiveList
+    ? filteredAuctionItems.slice((effectiveAuctionPage - 1) * AUCTIONS_PER_PAGE, effectiveAuctionPage * AUCTIONS_PER_PAGE)
+    : (filterCategory === 'arrematados' && selectedNeighborhood === 'todos'
+        ? filteredAuctionItems
+        : (showAllAuctions ? filteredAuctionItems : filteredAuctionItems.slice(0, 3)));
 
   return (
     <div className="min-h-screen bg-midnight text-white relative overflow-hidden">
@@ -4395,6 +4427,8 @@ const ServiceDetail: React.FC = () => {
           className="w-full h-full object-cover opacity-25 grayscale contrast-125 mix-blend-luminosity"
           alt=""
           referrerPolicy="no-referrer"
+          loading="lazy"
+          decoding="async"
         />
 
         {/* Fine Architectural Grid Pattern */}
@@ -4506,6 +4540,7 @@ const ServiceDetail: React.FC = () => {
         title={seoTitle} 
         description={seoDescription}
         schema={combinedSchemas}
+        canonical={isAuctionPage ? auctionCanonicalUrl : undefined}
       />
       
       <main className="relative z-10 pt-20 sm:pt-28 pb-12 sm:pb-16 px-5 sm:px-8 md:px-[8%] lg:px-[10%]">
@@ -4809,16 +4844,25 @@ const ServiceDetail: React.FC = () => {
                             : 'bg-white/5 text-white/70 hover:bg-white/10'
                         }`}
                       >
-                        <button
-                          type="button"
-                          onClick={() => {
-                            setFilterCategory('todos');
-                            setShowAllAuctions(false);
-                          }}
-                          className="px-3.5 py-2 rounded-l-lg hover:opacity-90 transition-opacity cursor-pointer"
-                        >
-                          {tPage.filterAll}
-                        </button>
+                        {(isArrematadosRoute || isAuctionPaginationRoute) && selectedNeighborhood === 'todos' ? (
+                          <Link
+                            to="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/"
+                            className="px-3.5 py-2 rounded-l-lg hover:opacity-90 transition-opacity cursor-pointer"
+                          >
+                            {tPage.filterAll}
+                          </Link>
+                        ) : (
+                          <button
+                            type="button"
+                            onClick={() => {
+                              setFilterCategory('todos');
+                              setShowAllAuctions(false);
+                            }}
+                            className="px-3.5 py-2 rounded-l-lg hover:opacity-90 transition-opacity cursor-pointer"
+                          >
+                            {tPage.filterAll}
+                          </button>
+                        )}
                         <span
                           aria-hidden="true"
                           className={`h-4 w-px ${
@@ -4946,12 +4990,21 @@ const ServiceDetail: React.FC = () => {
                     >
                       {tPage.filterCom}
                     </button>
-                    <button 
-                      onClick={() => { setFilterCategory('arrematados'); setShowAllAuctions(false); }}
-                      className={`px-4 py-2 rounded-lg text-xs font-medium transition-all ${filterCategory === 'arrematados' ? 'bg-bronze text-midnight font-bold shadow-md' : 'bg-white/5 text-white/70 hover:bg-white/10'}`}
-                    >
-                      {tPage.filterArrematados}
-                    </button>
+                    {selectedNeighborhood === 'todos' ? (
+                      <Link
+                        to="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/arrematados/"
+                        className={`px-4 py-2 rounded-lg text-xs font-medium transition-all ${filterCategory === 'arrematados' ? 'bg-bronze text-midnight font-bold shadow-md' : 'bg-white/5 text-white/70 hover:bg-white/10'}`}
+                      >
+                        {tPage.filterArrematados}
+                      </Link>
+                    ) : (
+                      <button 
+                        onClick={() => { setFilterCategory('arrematados'); setShowAllAuctions(false); }}
+                        className={`px-4 py-2 rounded-lg text-xs font-medium transition-all ${filterCategory === 'arrematados' ? 'bg-bronze text-midnight font-bold shadow-md' : 'bg-white/5 text-white/70 hover:bg-white/10'}`}
+                      >
+                        {tPage.filterArrematados}
+                      </button>
+                    )}
                   </div>
                 </div>
 
@@ -5063,8 +5116,36 @@ const ServiceDetail: React.FC = () => {
                       );
                     })}
 
-                    {/* Botão Veja Mais / Veja Menos */}
-                    {filteredAuctionItems.length > 3 && (
+                    {/* Paginação HTML rastreável para a listagem completa de ativos */}
+                    {isCrawlableActiveList && totalAuctionPages > 1 && (
+                      <nav aria-label="Paginação de imóveis em leilão" className="pt-6 flex flex-wrap justify-center items-center gap-2.5 sm:gap-3">
+                        {[...Array(totalAuctionPages)].map((_, i) => {
+                          const pageNum = i + 1;
+                          const targetPath = pageNum === 1
+                            ? '/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/'
+                            : `/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/pagina/${pageNum}/`;
+                          const isActive = effectiveAuctionPage === pageNum;
+                          return (
+                            <Link
+                              key={pageNum}
+                              to={targetPath}
+                              aria-current={isActive ? 'page' : undefined}
+                              aria-label={`Página ${pageNum}`}
+                              className={`w-10 h-10 rounded-full border flex items-center justify-center font-bold text-xs transition-all ${
+                                isActive
+                                  ? 'bg-bronze border-bronze text-midnight shadow-md'
+                                  : 'bg-midnight/70 border-white/15 text-white/70 hover:border-bronze hover:text-bronze'
+                              }`}
+                            >
+                              {pageNum}
+                            </Link>
+                          );
+                        })}
+                      </nav>
+                    )}
+
+                    {/* Botão Veja Mais / Veja Menos (apenas filtros combinados) */}
+                    {!isCrawlableActiveList && !(filterCategory === 'arrematados' && selectedNeighborhood === 'todos') && filteredAuctionItems.length > 3 && (
                       <div className="pt-4 flex justify-center">
                         <button
                           onClick={() => setShowAllAuctions(!showAllAuctions)}

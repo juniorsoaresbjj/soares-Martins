@@ -6,7 +6,7 @@ import {
   ShieldCheck, FileCheck, Landmark, CheckCircle2, Scale, Car, Compass, BookOpen
 } from 'lucide-react';
 import SEO from './SEO';
-import buildingImage from '../src/assets/images/regenerated_image_1790777043015.png';
+import buildingImage from '../src/assets/images/optimized/regenerated_image_1790777043015.webp';
 import { useLanguage } from '../context/LanguageContext';
 import { editalCommon, editaisData } from '../translations/editais';
 
@@ -103,7 +103,7 @@ const IpanemaViscondePiraja82Loja103AuctionPage: React.FC<IpanemaViscondePiraja8
       "name": item.title,
       "description": item.subtitle,
       "url": canonicalUrl,
-      "image": `https://soaresmartinsadv.com/src/assets/images/regenerated_image_1790777043015.png`,
+      "image": (buildingImage.startsWith('http') ? buildingImage : `https://soaresmartinsadv.com${buildingImage}`),
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Rua Visconde de Pirajá, 82, Loja 103",
@@ -132,6 +132,7 @@ const IpanemaViscondePiraja82Loja103AuctionPage: React.FC<IpanemaViscondePiraja8
         title={`${item.title} | Soares Martins Advogados`}
         description={item.subtitle}
         image={buildingImage}
+        canonical={canonicalUrl}
         schema={pageSchema}
       />
 

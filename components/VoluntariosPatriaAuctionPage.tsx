@@ -6,7 +6,7 @@ import {
   MapPin, Calendar, DollarSign, ExternalLink, Info, FileSpreadsheet, ShieldAlert
 } from 'lucide-react';
 import SEO from './SEO';
-import buildingImage from '../src/assets/images/regenerated_image_1785174970963.png';
+import buildingImage from '../src/assets/images/optimized/regenerated_image_1785174970963.webp';
 import { useLanguage } from '../context/LanguageContext';
 import { editalCommon, editaisData } from '../translations/editais';
 
@@ -23,7 +23,7 @@ const VoluntariosPatriaAuctionPage: React.FC<VoluntariosPatriaAuctionPageProps> 
   const editalEntry = editaisData['botafogo-voluntarios'] || editaisData['copacabana-viveiros'];
   const item = editalEntry[language] || editalEntry.pt;
 
-  const canonicalUrl = "https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/botafogo/vaga-garagem/rua-voluntarios-da-patria-416/";
+  const canonicalUrl = "https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/botafogo/apartamento/rua-voluntarios-da-patria-381-apto-305/";
 
   const pageSchema = [
     {
@@ -46,7 +46,7 @@ const VoluntariosPatriaAuctionPage: React.FC<VoluntariosPatriaAuctionPageProps> 
           "@type": "ListItem",
           "position": 3,
           "name": tC.auctionsTitle,
-          "item": "https://soaresmartinsadv.com/assessoria-leiloes-judiciais/"
+          "item": "https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/"
         },
         {
           "@type": "ListItem",
@@ -93,6 +93,7 @@ const VoluntariosPatriaAuctionPage: React.FC<VoluntariosPatriaAuctionPageProps> 
         title={`${item.title} | Soares Martins Advogados`}
         description={item.subtitle}
         image={buildingImage}
+        canonical={canonicalUrl}
         schema={pageSchema}
       />
 
@@ -104,14 +105,14 @@ const VoluntariosPatriaAuctionPage: React.FC<VoluntariosPatriaAuctionPageProps> 
           <ChevronRight size={12} className="text-bronze shrink-0" />
           <Link to="/servicos/" className="hover:text-bronze transition-colors">{tC.practiceAreas}</Link>
           <ChevronRight size={12} className="text-bronze shrink-0" />
-          <Link to="/assessoria-leiloes-judiciais/" className="hover:text-bronze transition-colors">{tC.auctionsTitle}</Link>
+          <Link to="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/" className="hover:text-bronze transition-colors">{tC.auctionsTitle}</Link>
           <ChevronRight size={12} className="text-bronze shrink-0" />
           <span className="text-white font-medium">{item.title}</span>
         </nav>
 
         {/* Back Link */}
         <Link 
-          to="/assessoria-leiloes-judiciais/" 
+          to="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/" 
           className="inline-flex items-center gap-2 text-bronze text-xs uppercase tracking-widest font-bold hover:text-white transition-colors mb-6"
         >
           <ArrowLeft size={14} /> {tC.backToAuctions}
@@ -256,7 +257,7 @@ const VoluntariosPatriaAuctionPage: React.FC<VoluntariosPatriaAuctionPageProps> 
           </div>
           <div className="flex flex-wrap items-center gap-4 shrink-0">
             <Link 
-              to="/assessoria-leiloes-judiciais/"
+              to="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/"
               className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-bronze hover:text-white border border-bronze/30 hover:border-white px-4 py-3 rounded-xl transition-all"
             >
               {tC.auctionsTitle} <ChevronRight size={14} />

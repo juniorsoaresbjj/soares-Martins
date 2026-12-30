@@ -165,6 +165,8 @@ const ServicesPage: React.FC<ServicesPageProps> = ({ onBack }) => {
           src="https://images.unsplash.com/photo-1451976426598-a7593bd6d0b2?auto=format&fit=crop&w=1920&q=80" 
           className="w-full h-full object-cover opacity-10 grayscale"
           alt=""
+          loading="lazy"
+          decoding="async"
         />
         <div className="absolute inset-0 bg-gradient-to-r from-midnight via-midnight/90 to-transparent" />
       </div>

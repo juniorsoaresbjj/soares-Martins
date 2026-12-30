@@ -2,64 +2,62 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://soaresmartinsadv.com/</loc>
-    <lastmod>2026-08-27</lastmod>
+    <lastmod>2026-05-29</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://soaresmartinsadv.com/historia/</loc>
-    <lastmod>2026-07-24</lastmod>
+    <lastmod>2026-05-29</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://soaresmartinsadv.com/servicos/</loc>
-    <lastmod>2026-07-24</lastmod>
-    <priority>0.9</priority>
+    <lastmod>2026-05-29</lastmod>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://soaresmartinsadv.com/equipe/</loc>
-    <lastmod>2026-07-24</lastmod>
+    <lastmod>2026-05-29</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://soaresmartinsadv.com/contato/</loc>
-    <lastmod>2026-07-24</lastmod>
+    <lastmod>2026-05-29</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://soaresmartinsadv.com/blog/</loc>
-    <lastmod>2026-08-27</lastmod>
+    <lastmod>2026-05-29</lastmod>
     <priority>0.9</priority>
   </url>
-
-  <!-- Service Subpages -->
   <url>
     <loc>https://soaresmartinsadv.com/direito-condominial/</loc>
-    <lastmod>2026-07-24</lastmod>
+    <lastmod>2026-05-29</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://soaresmartinsadv.com/assessoria-juridica-para-sindicos/</loc>
-    <lastmod>2026-07-24</lastmod>
+    <lastmod>2026-05-29</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://soaresmartinsadv.com/cobranca-condominial/</loc>
-    <lastmod>2026-07-24</lastmod>
+    <lastmod>2026-05-29</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://soaresmartinsadv.com/assembleias-convencao-regimento/</loc>
-    <lastmod>2026-07-24</lastmod>
+    <lastmod>2026-05-29</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://soaresmartinsadv.com/direito-patrimonial-sucessorio/</loc>
-    <lastmod>2026-07-24</lastmod>
+    <lastmod>2026-05-29</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://soaresmartinsadv.com/direito-imobiliario/</loc>
-    <lastmod>2026-07-24</lastmod>
+    <lastmod>2026-05-29</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
@@ -70,11 +68,6 @@
   <url>
     <loc>https://soaresmartinsadv.com/compliance-condominial-penal/</loc>
     <lastmod>2026-11-16</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais/</loc>
-    <lastmod>2026-07-24</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
@@ -90,6 +83,76 @@
   <url>
     <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/apartamento/avenida-atlantica-2376/</loc>
     <lastmod>2026-07-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/urca/casa/rua-marechal-cantuaria-75/</loc>
+    <lastmod>2026-07-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/apartamento/avenida-prado-junior-298/</loc>
+    <lastmod>2026-07-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/apartamento/avenida-nossa-senhora-de-copacabana-1003/</loc>
+    <lastmod>2026-07-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/catete/apartamento/rua-silveira-martins-140/</loc>
+    <lastmod>2026-07-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/catete/apartamento/rua-silveira-martins-140-apto-503/</loc>
+    <lastmod>2026-07-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/botafogo/apartamento/rua-voluntarios-da-patria-381-apto-305/</loc>
+    <lastmod>2026-07-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/tijuca/apartamento/rua-haddock-lobo-191-apto-405/</loc>
+    <lastmod>2026-07-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/laranjeiras/apartamento/rua-das-laranjeiras-347/</loc>
+    <lastmod>2026-08-05</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/rio-comprido/apartamento/rua-haddock-lobo-117-apto-301/</loc>
+    <lastmod>2026-08-05</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/tijuca/apartamento/rua-uruguai-94-apto-104/</loc>
+    <lastmod>2026-08-08</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/cosme-velho/cobertura/praca-sao-judas-tadeu-6-apto-601/</loc>
+    <lastmod>2026-08-11</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/maracana/apartamento/rua-dona-zulmira-19-apto-101/</loc>
+    <lastmod>2026-08-11</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/cobertura/rua-silva-castro-44-apto-1001/</loc>
+    <lastmod>2026-08-11</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/apartamento/rua-marechal-mascarenhas-de-morais-190-apto-703/</loc>
+    <lastmod>2026-08-11</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -113,398 +176,60 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/urca/casa/rua-marechal-cantuaria-75/</loc>
-    <lastmod>2026-07-27</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/apartamento/avenida-prado-junior-298/</loc>
-    <lastmod>2026-07-27</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/ipanema/apartamento/rua-visconde-de-piraja-232/</loc>
-    <lastmod>2026-07-27</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/catete/apartamento/rua-silveira-martins-140/</loc>
-    <lastmod>2026-07-27</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/botafogo/apartamento/rua-sorocaba-558/</loc>
-    <lastmod>2026-07-27</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/tijuca/apartamento/rua-conde-de-bonfim-370/</loc>
-    <lastmod>2026-07-27</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/laranjeiras/apartamento/rua-das-laranjeiras-336/</loc>
-    <lastmod>2026-07-27</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/rio-comprido/apartamento/rua-do-bispo-120/</loc>
-    <lastmod>2026-07-27</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/apartamento/rua-barata-ribeiro-370/</loc>
-    <lastmod>2026-07-27</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/apartamento/rua-raposo-tavares-48/</loc>
-    <lastmod>2026-07-27</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/cosme-velho/apartamento/rua-cosme-velho-60/</loc>
-    <lastmod>2026-07-27</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/apartamento/rua-djalma-ulrich-200/</loc>
-    <lastmod>2026-07-27</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/maracana/apartamento/rua-sao-francisco-xavier-410/</loc>
-    <lastmod>2026-07-27</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/ipanema/apartamento/rua-prudente-de-morais-1000/</loc>
-    <lastmod>2026-07-27</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/barra-da-tijuca/apartamento/avenida-lucio-costa-3300/</loc>
-    <lastmod>2026-07-27</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/flamengo/apartamento/praia-do-flamengo-180/</loc>
-    <lastmod>2026-07-27</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/centro/apartamento/avenida-rio-branco-156/</loc>
-    <lastmod>2026-07-27</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/apartamento/avenida-nossa-senhora-de-copacabana-599-apto-1001/</loc>
-    <lastmod>2026-07-28</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/rio-comprido/apartamento/rua-haddock-lobo-117-apto-1003/</loc>
-    <lastmod>2026-07-28</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/centro/apartamento/rua-leandro-martins-22-apto-620/</loc>
-    <lastmod>2026-07-28</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/flamengo/apartamento/praia-do-flamengo-284-apto-301/</loc>
-    <lastmod>2026-07-28</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/apartamento/rua-silva-castro-44-apto-301/</loc>
-    <lastmod>2026-07-28</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/maracana/apartamento/rua-dona-zulmira-19-apto-102/</loc>
-    <lastmod>2026-07-28</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/santa-teresa/apartamento/rua-costa-bastos-8-apto-102/</loc>
-    <lastmod>2026-07-28</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/santa-teresa/apartamento/rua-francisco-muratori-30-apto-301/</loc>
-    <lastmod>2026-11-06</lastmod>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/apartamento/rua-djalma-ulrich-328-apto-1002/</loc>
-    <lastmod>2026-08-04</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/barra-da-tijuca/apartamento/avenida-jornalista-ricardo-marinho-300-apto-312/</loc>
-    <lastmod>2026-08-04</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/maracana/apartamento/avenida-maracana-480-apto-902/</loc>
-    <lastmod>2026-08-04</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/botafogo/apartamento/rua-lauro-muller-26-apto-1001/</loc>
-    <lastmod>2026-08-04</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/rio-comprido/apartamento/avenida-presidente-vargas-3555-bloco-e-apto-403/</loc>
-    <lastmod>2026-08-04</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/ipanema/apartamento/rua-barao-da-torre-292-apto-404/</loc>
-    <lastmod>2026-08-27</lastmod>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/apartamento/rua-sa-ferreira-154-apto-1102/</loc>
-    <lastmod>2026-08-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/apartamento/rua-marechal-mascarenhas-de-morais-190-apto-703/</loc>
-    <lastmod>2026-08-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/santa-teresa/casa/rua-julio-otoni-254/</loc>
-    <lastmod>2026-08-17</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/barra-da-tijuca/apartamento/avenida-lucio-costa-6500-apto-203/</loc>
-    <lastmod>2026-08-17</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/botafogo/apartamento/rua-guilhermina-guinle-18-apto-401/</loc>
-    <lastmod>2026-08-17</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/flamengo/apartamento/rua-honorio-de-barros-23-apto-601/</loc>
-    <lastmod>2026-08-19</lastmod>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/urca/apartamento/avenida-portugal-584-apto-501/</loc>
-    <lastmod>2026-08-19</lastmod>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/maracana/apartamento/rua-morais-e-silva-51-apto-1401/</loc>
-    <lastmod>2026-08-19</lastmod>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/botafogo/apartamento/rua-da-passagem-159-apto-803/</loc>
-    <lastmod>2026-08-21</lastmod>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/urca/apartamento/rua-candido-gaffree-166-apto-202/</loc>
-    <lastmod>2026-09-03</lastmod>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/lagoa/cobertura/rua-fonte-da-saudade-270-apto-402/</loc>
-    <lastmod>2026-09-03</lastmod>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/sao-conrado/apartamento/avenida-prefeito-mendes-de-morais-1400-bloco-2-apto-503/</loc>
-    <lastmod>2026-09-03</lastmod>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/tijuca/apartamento/rua-enes-de-souza-45-apto-204/</loc>
-    <lastmod>2026-09-03</lastmod>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/botafogo/apartamento/rua-voluntarios-da-patria-166-apto-203/</loc>
-    <lastmod>2026-09-03</lastmod>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/humaita/apartamento/rua-davi-campista-296-apto-603/</loc>
-    <lastmod>2026-09-07</lastmod>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/apartamento/rua-duvivier-50-apto-201/</loc>
-    <lastmod>2026-09-08</lastmod>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/jardim-guanabara/apartamento/rua-breno-guimaraes-106-apto-105/</loc>
-    <lastmod>2026-09-14</lastmod>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/tijuca/apartamento/rua-barao-de-itapagipe-417-bloco-a-apto-501/</loc>
-    <lastmod>2026-09-14</lastmod>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/leblon/apartamento/rua-general-urquiza-117-apto-501/</loc>
-    <lastmod>2026-09-14</lastmod>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/laranjeiras/apartamento/rua-das-laranjeiras-336-bloco-1-apto-826/</loc>
-    <lastmod>2026-09-08</lastmod>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/centro/apartamento/avenida-rio-branco-185-apto-1224/</loc>
-    <lastmod>2026-09-08</lastmod>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/apartamento/rua-barata-ribeiro-334-apto-303/</loc>
-    <lastmod>2026-09-08</lastmod>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/centro/apartamento/rua-evaristo-da-veiga-21-apto-503/</loc>
-    <lastmod>2026-09-17</lastmod>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/apartamento/rua-siqueira-campos-143-apto-740/</loc>
-    <lastmod>2026-09-17</lastmod>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/apartamento/rua-barao-de-ipanema-105-apto-604/</loc>
-    <lastmod>2026-09-17</lastmod>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/niteroi/apartamento/rua-vereador-duque-estrada-169-bloco-3-apto-402/</loc>
-    <lastmod>2026-09-17</lastmod>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/ipanema/apartamento/rua-vinicius-de-moraes-71-apto-402/</loc>
-    <lastmod>2026-09-08</lastmod>
-    <priority>0.85</priority>
-  </url>
-
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/flamengo/apartamento/praia-do-flamengo-12-apto-306/</loc>
-    <lastmod>2026-09-24</lastmod>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/botafogo/apartamento/rua-alvaro-ramos-405-bloco-1-apto-1804/</loc>
-    <lastmod>2026-09-24</lastmod>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/botafogo/apartamento/rua-lauro-muller-36-apto-109/</loc>
-    <lastmod>2026-09-24</lastmod>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/ipanema/apartamento/rua-visconde-de-piraja-188-apto-602/</loc>
     <lastmod>2026-09-25</lastmod>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/ipanema/loja/rua-visconde-de-piraja-82-loja-103/</loc>
-    <lastmod>2026-09-30</lastmod>
-    <priority>0.85</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/flamengo/apartamento/rua-marques-de-abrantes-16-apto-203/</loc>
-    <lastmod>2026-09-30</lastmod>
-    <priority>0.85</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/apartamento/rua-decio-vilares-265-apto-304/</loc>
-    <lastmod>2026-09-30</lastmod>
-    <priority>0.85</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/jardim-botanico/apartamento/rua-engenheiro-pena-chaves-36-apto-402/</loc>
-    <lastmod>2026-09-30</lastmod>
-    <priority>0.85</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/gloria/apartamento/rua-santo-amaro-172-apto-205/</loc>
-    <lastmod>2026-10-06</lastmod>
-    <priority>0.85</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/gavea/apartamento/rua-marques-de-sao-vicente-86-apto-104/</loc>
-    <lastmod>2026-10-06</lastmod>
-    <priority>0.85</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/flamengo/apartamento/rua-almirante-tamandare-21-apto-1101/</loc>
-    <lastmod>2026-10-06</lastmod>
-    <priority>0.85</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/catete/apartamento/rua-andrade-pertence-28-apto-704/</loc>
-    <lastmod>2026-10-16</lastmod>
-    <priority>0.85</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/apartamento/avenida-princesa-isabel-134-apto-801/</loc>
-    <lastmod>2026-10-16</lastmod>
-    <priority>0.85</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/icarai/apartamento/avenida-jornalista-alberto-francisco-torres-237-apto-1004/</loc>
-    <lastmod>2026-10-16</lastmod>
-    <priority>0.85</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/leblon/apartamento/rua-professor-saboya-ribeiro-60-apto-104/</loc>
-    <lastmod>2026-10-18</lastmod>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/leblon/apartamento/avenida-ataulfo-de-paiva-50-bloco-c1-apto-404/</loc>
-    <lastmod>2026-11-12</lastmod>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/apartamento/rua-marechal-mascarenhas-de-moraes-124-apto-102/</loc>
-    <lastmod>2026-10-19</lastmod>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/lagoa/apartamento/avenida-henrique-dodsworth-133-apto-206/</loc>
-    <lastmod>2026-10-19</lastmod>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/apartamento/avenida-nossa-senhora-de-copacabana-314-apto-1101/</loc>
-    <lastmod>2026-10-19</lastmod>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/icarai/apartamento/rua-domingues-de-sa-206-bloco-02-apto-1501/</loc>
-    <lastmod>2026-10-23</lastmod>
-    <priority>0.85</priority>
-  </url>
-
-  <!-- Blog Posts -->
   <url>
     <loc>https://soaresmartinsadv.com/blog/lgpd-condominios-portaria-cameras/</loc>
     <lastmod>2026-05-29</lastmod>
@@ -557,17 +282,17 @@
   </url>
   <url>
     <loc>https://soaresmartinsadv.com/blog/como-analisar-imovel-em-leilao-antes-de-dar-um-lance-guia-completo/</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-07-28</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://soaresmartinsadv.com/blog/quais-dividas-acompanham-imovel-adquirido-em-leilao/</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-07-28</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://soaresmartinsadv.com/blog/e-possivel-visitar-imovel-de-leilao-antes-de-dar-o-lance/</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-07-28</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -666,9 +391,563 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://soaresmartinsadv.com/blog/comprei-paguei-nao-consigo-escritura-imovel/</loc>
+    <loc>https://soaresmartinsadv.com/blog/problemas-enfrentados-sindicos-rio-de-janeiro/</loc>
+    <lastmod>2026-05-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/blog/problemas-juridico-administradora-condominio/</loc>
+    <lastmod>2026-05-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/blog/apartamento-leilao-debito-condominial/</loc>
+    <lastmod>2026-05-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/blog/guia-compra-venda-segura-imoveis-rj/</loc>
+    <lastmod>2026-05-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/blog/planejamento-patrimonial-sucessorio-como-proteger-patrimonio/</loc>
+    <lastmod>2026-05-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/blog/airbnb-condominio-rio-de-janeiro-proibir/</loc>
+    <lastmod>2026-05-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/blog/recebi-ordem-de-despejo-rio-de-janeiro-o-que-fazer/</loc>
+    <lastmod>2026-05-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/blog/assembleia-virtual-condominio-rio-de-janeiro-valida/</loc>
+    <lastmod>2026-05-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/blog/inventario-extrajudicial-rio-de-janeiro-como-funciona-custo/</loc>
+    <lastmod>2026-05-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/blog/reajuste-abusivo-aluguel-rio-de-janeiro-como-contestar/</loc>
+    <lastmod>2026-05-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/blog/garantia-locaticia-melhor-opcao/</loc>
+    <lastmod>2026-05-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/blog/clausulas-fundamentais-contrato-locacao/</loc>
+    <lastmod>2026-05-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/blog/isencao-multa-rescisoria-locacao/</loc>
+    <lastmod>2026-05-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/blog/entrega-chaves-vistoria-final-locacao/</loc>
+    <lastmod>2026-05-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/blog/quando-sindico-responde-prejuizos-condominio/</loc>
+    <lastmod>2026-06-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/blog/destituicao-do-sindico-motivos-legais/</loc>
+    <lastmod>2026-06-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/blog/quorum-em-assembleia-de-condominio-obrigatorio/</loc>
+    <lastmod>2026-06-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/blog/como-anular-assembleia-condominio-vicios/</loc>
+    <lastmod>2026-06-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/blog/responsabilidade-civil-do-sindico-limites-riscos/</loc>
+    <lastmod>2026-06-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/blog/horario-de-silencio-no-condominio-leis-regras/</loc>
+    <lastmod>2026-06-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/blog/reforma-em-condominio-regras-normas/</loc>
+    <lastmod>2026-06-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/blog/responsabilidade-por-obra-em-condominio-danos/</loc>
+    <lastmod>2026-06-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/blog/condominio-pode-impedir-reforma-limites/</loc>
+    <lastmod>2026-06-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/blog/multa-em-condominio-quando-valida/</loc>
+    <lastmod>2026-06-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/blog/sindico-pode-aplicar-multa-sozinho/</loc>
+    <lastmod>2026-06-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/blog/advertencia-e-multa-no-regimento-interno-regras/</loc>
+    <lastmod>2026-06-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/blog/multa-condominial-abusiva-como-recorrer/</loc>
+    <lastmod>2026-06-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/blog/quem-responde-por-furto-no-condominio-lei/</loc>
+    <lastmod>2026-06-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/jardim-guanabara/apartamento/rua-breno-guimaraes-106-apto-105/</loc>
+    <lastmod>2026-09-14</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/tijuca/apartamento/rua-barao-de-itapagipe-417-bloco-a-apto-501/</loc>
+    <lastmod>2026-09-14</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/leblon/apartamento/rua-general-urquiza-117-apto-501/</loc>
+    <lastmod>2026-09-14</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/laranjeiras/apartamento/rua-das-laranjeiras-336-bloco-1-apto-826/</loc>
+    <lastmod>2026-09-08</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/centro/apartamento/avenida-rio-branco-185-apto-1224/</loc>
+    <lastmod>2026-09-08</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/centro/apartamento/rua-evaristo-da-veiga-21-apto-503/</loc>
+    <lastmod>2026-09-17</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/apartamento/rua-barata-ribeiro-334-apto-303/</loc>
+    <lastmod>2026-09-08</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/ipanema/apartamento/rua-vinicius-de-moraes-71-apto-402/</loc>
+    <lastmod>2026-09-08</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/apartamento/rua-duvivier-50-apto-201/</loc>
+    <lastmod>2026-09-08</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/humaita/apartamento/rua-davi-campista-296-apto-603/</loc>
+    <lastmod>2026-09-07</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/botafogo/apartamento/rua-voluntarios-da-patria-166-apto-203/</loc>
+    <lastmod>2026-09-03</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/tijuca/apartamento/rua-enes-de-souza-45-apto-204/</loc>
+    <lastmod>2026-09-03</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/sao-conrado/apartamento/avenida-prefeito-mendes-de-morais-1400-bloco-2-apto-503/</loc>
+    <lastmod>2026-09-03</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/lagoa/cobertura/rua-fonte-da-saudade-270-apto-402/</loc>
+    <lastmod>2026-09-03</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/urca/apartamento/rua-candido-gaffree-166-apto-202/</loc>
+    <lastmod>2026-09-03</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/ipanema/apartamento/rua-barao-da-torre-292-apto-404/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/rio-comprido/apartamento/avenida-presidente-vargas-3555-bloco-e-apto-403/</loc>
+    <lastmod>2026-08-26</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/botafogo/apartamento/rua-lauro-muller-26-apto-1001/</loc>
+    <lastmod>2026-08-26</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/maracana/apartamento/avenida-maracana-480-apto-902/</loc>
+    <lastmod>2026-08-24</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/barra-da-tijuca/apartamento/avenida-jornalista-ricardo-marinho-300-apto-312/</loc>
+    <lastmod>2026-08-24</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/flamengo/apartamento/praia-do-flamengo-284-apto-301/</loc>
+    <lastmod>2026-08-24</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/centro/apartamento/rua-leandro-martins-22-apto-620/</loc>
+    <lastmod>2026-08-21</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/botafogo/apartamento/rua-da-passagem-159-apto-803/</loc>
+    <lastmod>2026-08-21</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/maracana/apartamento/rua-morais-e-silva-51-apto-1401/</loc>
+    <lastmod>2026-08-19</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/urca/apartamento/avenida-portugal-584-apto-501/</loc>
+    <lastmod>2026-08-19</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/flamengo/apartamento/rua-honorio-de-barros-23-apto-601/</loc>
+    <lastmod>2026-08-19</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/barra-da-tijuca/apartamento/avenida-lucio-costa-6500-apto-203/</loc>
+    <lastmod>2026-08-17</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/botafogo/apartamento/rua-guilhermina-guinle-18-apto-401/</loc>
+    <lastmod>2026-08-17</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/leblon/apartamento/rua-professor-saboya-ribeiro-60-apto-104/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/apartamento/rua-marechal-mascarenhas-de-moraes-124-apto-102/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/lagoa/apartamento/avenida-henrique-dodsworth-133-apto-206/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/apartamento/avenida-nossa-senhora-de-copacabana-314-apto-1101/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/apartamento/rua-sa-ferreira-188-apto-804/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/flamengo/apartamento/avenida-rui-barbosa-408-apto-201/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/gavea/apartamento/rua-major-rubens-vaz-97-apto-201/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/jardim-botanico/casa/rua-euclides-figueiredo-91/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/botafogo/apartamento/rua-sao-clemente-262-bloco-2-apto-1009/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/apartamento/rua-francisco-sa-38-apto-205/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/botafogo/apartamento/rua-muniz-barreto-525-apto-301/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/humaita/apartamento/rua-desembargador-burle-55-apto-302/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/laranjeiras/casa/rua-senador-correia-37/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/flamengo/apartamento/praca-jose-de-alencar-5-apto-215/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/sala/rua-figueiredo-magalhaes-286-sala-612/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/tijuca/apartamento/rua-sao-miguel-335-bloco-2-apto-205/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/leblon/apartamento/rua-capitao-cesar-de-andrade-168-apto-1104/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/flamengo/apartamento/rua-correa-dutra-99-apto-803/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/centro/apartamento/avenida-treze-de-maio-47-apto-1808/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/barra-da-tijuca/apartamento/avenida-afonso-de-taunay-631-apto-101/</loc>
+    <lastmod>2026-09-21</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/botafogo/apartamento/rua-alvaro-ramos-405-bloco-1-apto-1804/</loc>
+    <lastmod>2026-09-24</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/botafogo/apartamento/rua-general-goes-monteiro-8-bloco-f-apto-203/</loc>
+    <lastmod>2026-09-21</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/botafogo/apartamento/rua-lauro-muller-36-apto-109/</loc>
+    <lastmod>2026-09-24</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/centro/apartamento/avenida-gomes-freire-740-apto-202/</loc>
+    <lastmod>2026-10-29</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/centro/apartamento/avenida-nossa-senhora-de-fatima-60-apto-501/</loc>
+    <lastmod>2026-09-22</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/centro/apartamento/rua-riachuelo-220/</loc>
+    <lastmod>2026-08-04</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/apartamento/avenida-atlantica-3806-apto-312/</loc>
+    <lastmod>2026-08-04</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/apartamento/rua-barao-de-ipanema-105-apto-604/</loc>
+    <lastmod>2026-09-17</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/apartamento/rua-barata-ribeiro-105-apto-801/</loc>
+    <lastmod>2026-11-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/apartamento/rua-barata-ribeiro-54-apto-301/</loc>
+    <lastmod>2026-11-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/apartamento/rua-raul-pompeia-240-apto-702/</loc>
+    <lastmod>2026-09-22</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/apartamento/rua-santa-clara-431-apto-704/</loc>
+    <lastmod>2026-08-04</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/apartamento/rua-siqueira-campos-143-apto-740/</loc>
+    <lastmod>2026-09-17</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/hotel/rua-tonelero-202/</loc>
+    <lastmod>2026-08-04</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/flamengo/apartamento/praia-do-flamengo-12-apto-306/</loc>
+    <lastmod>2026-09-24</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/gavea/apartamento/rua-vice-governador-rubens-berardo-175/</loc>
+    <lastmod>2026-07-29</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/icarai/apartamento/rua-domingues-de-sa-206-bloco-02-apto-1501/</loc>
     <lastmod>2026-10-23</lastmod>
     <priority>0.85</priority>
   </url>
-
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/botafogo/apartamento/rua-lauro-muller-36/</loc>
+    <lastmod>2026-07-29</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/leblon/apartamento/avenida-ataulfo-de-paiva-50-bloco-c1-apto-404/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/leblon/apartamento/rua-general-urquiza-263/</loc>
+    <lastmod>2026-07-29</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/leme/apartamento/rua-gustavo-sampaio-723-apto-601/</loc>
+    <lastmod>2026-09-21</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/niteroi/apartamento/rua-vereador-duque-estrada-169-bloco-3-apto-402/</loc>
+    <lastmod>2026-09-17</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/botafogo/apartamento/praia-de-botafogo-356/</loc>
+    <lastmod>2026-08-03</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/santa-teresa/apartamento/rua-costa-bastos-8/</loc>
+    <lastmod>2026-08-03</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/santa-teresa/apartamento/rua-francisco-muratori-30-apto-301/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/santa-teresa/pousada-casarao/rua-joaquim-murtinho-587/</loc>
+    <lastmod>2026-08-11</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/santa-teresa/casa/rua-julio-otoni-254/</loc>
+    <lastmod>2026-08-17</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/sao-conrado/apartamento/estrada-das-canoas-722-bloco-2-apto-109/</loc>
+    <lastmod>2026-09-21</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/copacabana/apartamento/rua-siqueira-campos-43/</loc>
+    <lastmod>2026-07-29</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/tijuca/cobertura/rua-delgado-de-carvalho-75-cobertura-01/</loc>
+    <lastmod>2026-08-04</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/tijuca/apartamento/rua-sao-francisco-xavier-90-apto-503/</loc>
+    <lastmod>2026-08-04</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/urca/apartamento/rua-ramon-franco-120-apto-402/</loc>
+    <lastmod>2026-11-12</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://soaresmartinsadv.com/blog/comprei-paguei-nao-consigo-escritura-imovel/</loc>
+    <lastmod>2026-10-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>

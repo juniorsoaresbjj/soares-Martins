@@ -6,7 +6,7 @@ import {
   ShieldCheck, FileCheck, Landmark, CheckCircle2, Scale, Sun, Home, Shield
 } from 'lucide-react';
 import SEO from './SEO';
-import buildingImage from '../src/assets/images/regenerated_image_1790082376850.png';
+import buildingImage from '../src/assets/images/optimized/regenerated_image_1790082376850.webp';
 import { useLanguage } from '../context/LanguageContext';
 import { editalCommon, editaisData } from '../translations/editais';
 
@@ -122,7 +122,7 @@ const CentroNossaSenhoraFatima60AuctionPage: React.FC<CentroNossaSenhoraFatima60
       "@id": "https://soaresmartinsadv.com/#legalservice",
       "name": "Soares Martins Advogados — Assessoria Jurídica em Leilões Judiciais",
       "url": "https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/",
-      "logo": "https://soaresmartinsadv.com/logo.png",
+      "logo": "https://soaresmartinsadv.com/favicon.svg",
       "telephone": "+55-21-97954-9241",
       "email": "soaresmartinsadv@hotmail.com",
       "address": {

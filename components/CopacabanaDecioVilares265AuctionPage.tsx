@@ -6,7 +6,7 @@ import {
   ShieldCheck, FileCheck, Landmark, CheckCircle2, Scale, Compass, BookOpen, Clock, ShieldAlert, Sparkles
 } from 'lucide-react';
 import SEO from './SEO';
-import buildingImage from '../src/assets/images/regenerated_image_1790780006668.png';
+import buildingImage from '../src/assets/images/optimized/regenerated_image_1790780006668.webp';
 import { useLanguage } from '../context/LanguageContext';
 import { editalCommon, editaisData } from '../translations/editais';
 
@@ -103,7 +103,7 @@ const CopacabanaDecioVilares265AuctionPage: React.FC<CopacabanaDecioVilares265Au
       "name": item.title,
       "description": item.subtitle,
       "url": canonicalUrl,
-      "image": `https://soaresmartinsadv.com/src/assets/images/regenerated_image_1790780006668.png`,
+      "image": (buildingImage.startsWith('http') ? buildingImage : `https://soaresmartinsadv.com${buildingImage}`),
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Rua Décio Vilares, 265, Apartamento 304",
@@ -132,6 +132,7 @@ const CopacabanaDecioVilares265AuctionPage: React.FC<CopacabanaDecioVilares265Au
         title={`${item.title} | Soares Martins Advogados`}
         description={item.subtitle}
         image={buildingImage}
+        canonical={canonicalUrl}
         schema={pageSchema}
       />
 

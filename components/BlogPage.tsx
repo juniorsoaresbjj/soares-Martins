@@ -12,7 +12,7 @@ interface BlogPageProps {
 
 const BlogPage: React.FC<BlogPageProps> = ({ onBack }) => {
   const { language, t } = useLanguage();
-  const { slug } = useParams<{ slug?: string }>();
+  const { slug, page: pageParam } = useParams<{ slug?: string; page?: string }>();
   const navigate = useNavigate();
   
   // Memoize posts to prevent infinite re-renders and sort by dateIso descending
@@ -33,20 +33,31 @@ const BlogPage: React.FC<BlogPageProps> = ({ onBack }) => {
     return posts.find(p => p.slug.replace(/\/+$/, '').trim().toLowerCase() === cleanSlug) || null;
   }, [slug, posts]);
 
+  const canonicalUrl = selectedPost
+    ? `https://soaresmartinsadv.com/blog/${selectedPost.slug}/`
+    : undefined;
+
+  const normalizedArticleImage = selectedPost
+    ? (
+        typeof selectedPost.image === 'string' && selectedPost.image.startsWith('/')
+          ? new URL(selectedPost.image, 'https://soaresmartinsadv.com/').href
+          : selectedPost.image
+      )
+    : undefined;
+
   // Structured Data for BlogPosting
   const blogPostingSchema = useMemo(() => {
-    if (!selectedPost) return null;
+    if (!selectedPost || !canonicalUrl) return null;
     const siteUrl = 'https://soaresmartinsadv.com';
-    const canonicalUrl = `${siteUrl}/blog/${selectedPost.slug}/`;
     
     return JSON.stringify({
       "@context": "https://schema.org",
       "@type": "BlogPosting",
       "headline": selectedPost.title,
       "description": selectedPost.excerpt,
-      "image": selectedPost.image,
+      "image": normalizedArticleImage,
       "datePublished": selectedPost.dateIso,
-      "dateModified": selectedPost.dateIso,
+      "dateModified": selectedPost.updatedIso || selectedPost.dateIso,
       "author": {
         "@type": "Organization",
         "name": "Soares Martins Advogados"
@@ -64,12 +75,22 @@ const BlogPage: React.FC<BlogPageProps> = ({ onBack }) => {
         "@id": canonicalUrl
       }
     });
-  }, [selectedPost]);
+  }, [selectedPost, canonicalUrl, normalizedArticleImage]);
+
+  const parsedRoutePage = useMemo(() => {
+    if (!pageParam) return 1;
+    const n = Number(pageParam);
+    return Number.isInteger(n) && n >= 1 ? n : 1;
+  }, [pageParam]);
 
   const [searchQuery, setSearchQuery] = useState('');
   const [activeCategory, setActiveCategory] = useState<string>('');
-  const [currentPage, setCurrentPage] = useState(1);
+  const [currentPage, setCurrentPage] = useState(parsedRoutePage);
   const postsPerPage = 6;
+
+  useEffect(() => {
+    setCurrentPage(parsedRoutePage);
+  }, [parsedRoutePage]);
 
   const categories = useMemo(() => [
     t('blog_page.cat_all'),
@@ -121,19 +142,33 @@ const BlogPage: React.FC<BlogPageProps> = ({ onBack }) => {
   const indexOfFirstPost = indexOfLastPost - postsPerPage;
   const currentPosts = filteredPosts.slice(indexOfFirstPost, indexOfLastPost);
 
-  const handlePageChange = (newPage: number) => {
-    setCurrentPage(newPage);
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  };
+  const isFilteredList =
+    searchQuery.trim().length > 0 ||
+    (activeCategory !== '' && activeCategory !== t('blog_page.cat_all'));
 
   const handleCategoryChange = (cat: string) => {
     setActiveCategory(cat);
     setCurrentPage(1);
+    if (pageParam) {
+      navigate('/blog/');
+    }
   };
 
   useEffect(() => {
-    setCurrentPage(1);
+    if (searchQuery.trim().length > 0) {
+      setCurrentPage(1);
+    }
   }, [searchQuery]);
+
+  const effectiveCanonical =
+    !isFilteredList && currentPage > 1
+      ? `https://soaresmartinsadv.com/blog/pagina/${currentPage}/`
+      : 'https://soaresmartinsadv.com/blog/';
+
+  const blogListingTitle =
+    !isFilteredList && currentPage > 1
+      ? `Blog e Notícias Jurídicas — Página ${currentPage} | Soares Martins Advogados`
+      : 'Blog e Notícias Jurídicas | Soares Martins Advogados';
 
   if (selectedPost) {
     return (
@@ -142,7 +177,8 @@ const BlogPage: React.FC<BlogPageProps> = ({ onBack }) => {
           title={selectedPost.title} 
           description={selectedPost.excerpt.substring(0, 160)} 
           type="article"
-          image={selectedPost.image}
+          image={normalizedArticleImage}
+          canonical={canonicalUrl}
         />
         {blogPostingSchema && (
           <script type="application/ld+json">
@@ -156,6 +192,8 @@ const BlogPage: React.FC<BlogPageProps> = ({ onBack }) => {
             src={selectedPost.image} 
             className="w-full h-full object-cover opacity-5 grayscale blur-sm"
             alt=""
+            loading="lazy"
+            decoding="async"
           />
           <div className="absolute inset-0 bg-midnight/90" />
         </div>
@@ -182,6 +220,8 @@ const BlogPage: React.FC<BlogPageProps> = ({ onBack }) => {
                   className="w-full h-full object-cover" 
                   alt={selectedPost.title || ''} 
                   referrerPolicy="no-referrer"
+                  fetchPriority="high"
+                  decoding="async"
                   onError={(e) => {
                     (e.currentTarget as HTMLImageElement).src = 'https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1200&q=80';
                   }}
@@ -214,8 +254,9 @@ const BlogPage: React.FC<BlogPageProps> = ({ onBack }) => {
   return (
     <div className="relative min-h-screen pt-24 md:pt-32 pb-12 md:pb-24 px-6 md:px-[10%] animate-fade-in-up bg-midnight overflow-hidden">
       <SEO 
-        title="Blog e Notícias Jurídicas | Soares Martins Advogados" 
+        title={blogListingTitle} 
         description="Acompanhe as últimas notícias e artigos sobre Direito Condominial, LGPD e Jurisprudência no nosso blog. Informação jurídica atualizada por especialistas no RJ."
+        canonical={effectiveCanonical}
       />
       {/* Background Image Overlay */}
       <div className="absolute inset-0 z-0 pointer-events-none bg-no-repeat bg-cover bg-center">
@@ -225,6 +266,8 @@ const BlogPage: React.FC<BlogPageProps> = ({ onBack }) => {
           className="w-full h-full object-cover opacity-15 grayscale contrast-125 mix-blend-luminosity bg-no-repeat bg-center"
           alt=""
           referrerPolicy="no-referrer"
+          loading="lazy"
+          decoding="async"
         />
         <div className="absolute inset-0 bg-gradient-to-b from-midnight via-midnight/95 to-midnight" />
       </div>
@@ -267,9 +310,9 @@ const BlogPage: React.FC<BlogPageProps> = ({ onBack }) => {
         {currentPosts.length > 0 ? (
           <>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-10">
-              {currentPosts.map((post) => (
+              {currentPosts.map((post, postIdx) => (
                 <Link 
-                  key={post.id} 
+                  key={post.slug} 
                   to={`/blog/${post.slug}/`}
                   className="group cursor-pointer bg-midnight-light/60 rounded-2xl sm:rounded-3xl overflow-hidden border border-white/5 hover:border-bronze/30 transition-all flex flex-col h-full shadow-lg"
                 >
@@ -279,6 +322,8 @@ const BlogPage: React.FC<BlogPageProps> = ({ onBack }) => {
                       className="w-full h-full object-cover grayscale-[0.3] group-hover:grayscale-0 group-hover:scale-110 transition-all duration-700" 
                       alt={post.title || ''} 
                       referrerPolicy="no-referrer"
+                      loading={postIdx >= 3 ? 'lazy' : undefined}
+                      decoding="async"
                       onError={(e) => {
                         (e.currentTarget as HTMLImageElement).src = 'https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1200&q=80';
                       }}
@@ -301,23 +346,52 @@ const BlogPage: React.FC<BlogPageProps> = ({ onBack }) => {
               ))}
             </div>
 
-            {/* Paginação */}
+            {/* Paginação rastreável */}
             {totalPages > 1 && (
-              <div className="mt-12 md:mt-20 flex justify-center items-center gap-3 md:gap-4">
-                {[...Array(totalPages)].map((_, i) => (
-                  <button
-                    key={i + 1}
-                    onClick={() => handlePageChange(i + 1)}
-                    className={`w-10 h-10 md:w-12 md:h-12 rounded-full border flex items-center justify-center font-bold text-[10px] md:text-xs transition-all ${
-                      currentPage === i + 1
-                        ? 'bg-bronze border-bronze text-midnight'
-                        : 'border-white/10 text-white/50 hover:border-bronze hover:text-bronze'
-                    }`}
-                  >
-                    {i + 1}
-                  </button>
-                ))}
-              </div>
+              <nav aria-label="Paginação do blog" className="mt-12 md:mt-20 flex flex-wrap justify-center items-center gap-3 md:gap-4">
+                {[...Array(totalPages)].map((_, i) => {
+                  const pageNum = i + 1;
+                  const targetPath = pageNum === 1 ? '/blog/' : `/blog/pagina/${pageNum}/`;
+                  const isActive = currentPage === pageNum;
+                  if (isFilteredList) {
+                    return (
+                      <button
+                        key={pageNum}
+                        type="button"
+                        onClick={() => {
+                          setCurrentPage(pageNum);
+                          window.scrollTo({ top: 0, behavior: 'smooth' });
+                        }}
+                        aria-current={isActive ? 'page' : undefined}
+                        aria-label={`Página ${pageNum}`}
+                        className={`w-10 h-10 md:w-12 md:h-12 rounded-full border flex items-center justify-center font-bold text-[10px] md:text-xs transition-all ${
+                          isActive
+                            ? 'bg-bronze border-bronze text-midnight'
+                            : 'border-white/10 text-white/50 hover:border-bronze hover:text-bronze'
+                        }`}
+                      >
+                        {pageNum}
+                      </button>
+                    );
+                  }
+                  return (
+                    <Link
+                      key={pageNum}
+                      to={targetPath}
+                      onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+                      aria-current={isActive ? 'page' : undefined}
+                      aria-label={`Página ${pageNum}`}
+                      className={`w-10 h-10 md:w-12 md:h-12 rounded-full border flex items-center justify-center font-bold text-[10px] md:text-xs transition-all ${
+                        isActive
+                          ? 'bg-bronze border-bronze text-midnight'
+                          : 'border-white/10 text-white/50 hover:border-bronze hover:text-bronze'
+                      }`}
+                    >
+                      {pageNum}
+                    </Link>
+                  );
+                })}
+              </nav>
             )}
           </>
         ) : (

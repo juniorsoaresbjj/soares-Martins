@@ -35,6 +35,8 @@ const TeamPage: React.FC<TeamPageProps> = ({ onBack }) => {
           src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1920&q=80" 
           className="w-full h-full object-cover opacity-10 grayscale"
           alt=""
+          loading="lazy"
+          decoding="async"
         />
         <div className="absolute inset-0 bg-gradient-to-r from-midnight via-midnight/90 to-transparent" />
       </div>

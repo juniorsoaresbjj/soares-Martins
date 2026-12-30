@@ -70,7 +70,7 @@ export const getSeoBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] =>
                 <Link to="/equipe/" className="text-bronze hover:underline font-bold">Nossa Equipe de Especialistas</Link>: conheça nossos advogados atuantes no direito imobiliário e condominial na capital do Rio de Janeiro.
               </li>
               <li>
-                <Link to="/contact/" className="text-bronze hover:underline font-bold">Fale Conosco</Link>: agende uma reunião ou tire suas dúvidas sobre a gestão e conformidade do seu condomínio.
+                <Link to="/contato/" className="text-bronze hover:underline font-bold">Fale Conosco</Link>: agende uma reunião ou tire suas dúvidas sobre a gestão e conformidade do seu condomínio.
               </li>
             </ul>
           </div>
@@ -91,7 +91,7 @@ export const getSeoBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] =>
               <li>Assessoria em assembleias gerais complexas para garantir o cumprimento estrito da lei e evitar anulações.</li>
             </ul>
             <p className="text-bronze font-bold text-sm">
-              <Link to="/contact/" className="hover:underline">Preencha o nosso formulário de contato</Link> para agendar um atendimento ou envie uma mensagem diretamente para os nossos advogados condominiais pelo WhatsApp (21) 97954-9241.
+              <Link to="/contato/" className="hover:underline">Preencha o nosso formulário de contato</Link> para agendar um atendimento ou envie uma mensagem diretamente para os nossos advogados condominiais pelo WhatsApp (21) 97954-9241.
             </p>
           </div>
         </div>
@@ -172,7 +172,7 @@ export const getSeoBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] =>
                 <Link to="/equipe/" className="text-bronze hover:underline font-bold">Conheça Nossa Equipe de Advogados Especialistas</Link>: profissionais com sólida atuação em litígios e mediação no mercado imobiliário do RJ.
               </li>
               <li>
-                <Link to="/contact/" className="text-bronze hover:underline font-bold">Atendimento Especializado para Conselhos e Moradores</Link>: solicite uma análise jurídica do edital de convocação e da convenção do seu edifício.
+                <Link to="/contato/" className="text-bronze hover:underline font-bold">Atendimento Especializado para Conselhos e Moradores</Link>: solicite uma análise jurídica do edital de convocação e da convenção do seu edifício.
               </li>
             </ul>
           </div>
@@ -194,7 +194,7 @@ export const getSeoBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] =>
               <li>Representação judicial do condomínio em ações de prestação de contas, ressarcimento de danos ou defesa de assembleias contestadas.</li>
             </ul>
             <p className="text-bronze font-bold text-sm">
-              <Link to="/contact/" className="hover:underline text-bronze">Acesse nosso formulário de contato</Link> ou fale com nossos advogados pelo WhatsApp (21) 97954-9241.
+              <Link to="/contato/" className="hover:underline text-bronze">Acesse nosso formulário de contato</Link> ou fale com nossos advogados pelo WhatsApp (21) 97954-9241.
             </p>
           </div>
 
@@ -284,7 +284,7 @@ export const getSeoBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] =>
                 <Link to="/equipe/" className="text-bronze hover:underline font-bold">Nossa Equipe de Especialistas</Link>: conheça os advogados especializados em direito imobiliário e conformidade condominial do nosso escritório.
               </li>
               <li>
-                <Link to="/contact/" className="text-bronze hover:underline font-bold">Fale com um Advogado</Link>: entre em contato para analisar editais, atas ou orientar a sua administração sobre votações e quóruns.
+                <Link to="/contato/" className="text-bronze hover:underline font-bold">Fale com um Advogado</Link>: entre em contato para analisar editais, atas ou orientar a sua administração sobre votações e quóruns.
               </li>
             </ul>
           </div>
@@ -305,7 +305,7 @@ export const getSeoBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] =>
               <li>Defesa do condomínio e dos membros do conselho em ações de anulação de assembleia ou de cobrança de inadimplentes.</li>
             </ul>
             <p className="text-bronze font-bold text-sm">
-              <Link to="/contact/" className="hover:underline text-bronze">Entre em contato através de nosso formulário de contato</Link> ou agende um atendimento especializado falando diretamente conosco pelo WhatsApp (21) 97954-9241.
+              <Link to="/contato/" className="hover:underline text-bronze">Entre em contato através de nosso formulário de contato</Link> ou agende um atendimento especializado falando diretamente conosco pelo WhatsApp (21) 97954-9241.
             </p>
           </div>
         </div>
@@ -373,7 +373,7 @@ export const getSeoBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] =>
                 <Link to="/equipe/" className="text-bronze hover:underline font-bold">Nossos Advogados Especialistas</Link>: conheça a nossa equipe jurídica qualificada atuando em todo o estado do Rio de Janeiro.
               </li>
               <li>
-                <Link to="/contact/" className="text-bronze hover:underline font-bold">Fale Diretamente Conosco</Link>: agende uma consulta ou tire dúvidas sobre editais e atas de reuniões do seu prédio.
+                <Link to="/contato/" className="text-bronze hover:underline font-bold">Fale Diretamente Conosco</Link>: agende uma consulta ou tire dúvidas sobre editais e atas de reuniões do seu prédio.
               </li>
             </ul>
           </div>
@@ -394,7 +394,7 @@ export const getSeoBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] =>
               <li>Defesa robusta de condôminos individuais ou de comissões de moradores contra retaliações e multas indevidas aplicadas pela gestão.</li>
             </ul>
             <p className="text-bronze font-bold text-sm">
-              <Link to="/contact/" className="hover:underline text-bronze">Acesse nosso formulário de contato</Link> para relatar o caso do seu condomínio ou converse agora mesmo com a nossa equipe especializada pelo WhatsApp (21) 97954-9241.
+              <Link to="/contato/" className="hover:underline text-bronze">Acesse nosso formulário de contato</Link> para relatar o caso do seu condomínio ou converse agora mesmo com a nossa equipe especializada pelo WhatsApp (21) 97954-9241.
             </p>
           </div>
         </div>
@@ -462,7 +462,7 @@ export const getSeoBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] =>
                 <Link to="/equipe/" className="text-bronze hover:underline font-bold">Nossos Advogados Especialistas</Link>: conheça a nossa equipe jurídica qualificada atuando em todo o estado do Rio de Janeiro.
               </li>
               <li>
-                <Link to="/contact/" className="text-bronze hover:underline font-bold">Fale Diretamente Conosco</Link>: agende uma consulta ou tire dúvidas sobre editais e atas de reuniões do seu prédio.
+                <Link to="/contato/" className="text-bronze hover:underline font-bold">Fale Diretamente Conosco</Link>: agende uma consulta ou tire dúvidas sobre editais e atas de reuniões do seu prédio.
               </li>
             </ul>
           </div>
@@ -484,7 +484,7 @@ export const getSeoBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] =>
               <li>Orientação para destituição legal de gestores em casos comprovados de desvios, omissão ou abuso administrativo.</li>
             </ul>
             <p className="text-bronze font-bold text-sm">
-              <Link to="/contact/" className="hover:underline text-bronze">Acesse nosso formulário de contato</Link> para nos relatar o seu caso ou fale diretamente com um especialista através do WhatsApp (21) 97954-9241.
+              <Link to="/contato/" className="hover:underline text-bronze">Acesse nosso formulário de contato</Link> para nos relatar o seu caso ou fale diretamente com um especialista através do WhatsApp (21) 97954-9241.
             </p>
           </div>
         </div>
@@ -552,7 +552,7 @@ export const getSeoBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] =>
                 <Link to="/equipe/" className="text-bronze hover:underline font-bold">Nossos Advogados Especialistas</Link>: conheça a nossa equipe jurídica qualificada atuando em todo o estado do Rio de Janeiro.
               </li>
               <li>
-                <Link to="/contact/" className="text-bronze hover:underline font-bold">Fale Diretamente Conosco</Link>: agende uma consulta especializada ou envie suas dúvidas sobre cobranças e multas condominiais.
+                <Link to="/contato/" className="text-bronze hover:underline font-bold">Fale Diretamente Conosco</Link>: agende uma consulta especializada ou envie suas dúvidas sobre cobranças e multas condominiais.
               </li>
             </ul>
           </div>
@@ -574,7 +574,7 @@ export const getSeoBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] =>
               <li>Treinamento e orientação para porteiros e equipes de monitoramento sobre como registrar ocorrências de barulho com segurança.</li>
             </ul>
             <p className="text-bronze font-bold text-sm">
-              <Link to="/contact/" className="hover:underline text-bronze">Acesse nosso formulário de contato</Link> para relatar o caso do seu condomínio ou converse diretamente com um especialista através do WhatsApp (21) 97954-9241.
+              <Link to="/contato/" className="hover:underline text-bronze">Acesse nosso formulário de contato</Link> para relatar o caso do seu condomínio ou converse diretamente com um especialista através do WhatsApp (21) 97954-9241.
             </p>
           </div>
         </div>
@@ -622,7 +622,7 @@ export const getSeoBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] =>
                 <Link to="/equipe/" className="text-bronze hover:underline font-bold">Nossa Equipe de Especialistas</Link>: conheça os nossos advogados qualificados para atuar em disputas imobiliárias e de vizinhança no RJ.
               </li>
               <li>
-                <Link to="/contact/" className="text-bronze hover:underline font-bold">Fale com um Advogado</Link>: entre em contato direto conosco para agendar uma consulta sobre o seu caso específico.
+                <Link to="/contato/" className="text-bronze hover:underline font-bold">Fale com um Advogado</Link>: entre em contato direto conosco para agendar uma consulta sobre o seu caso específico.
               </li>
             </ul>
           </div>
@@ -644,7 +644,7 @@ export const getSeoBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] =>
               <li>Consultoria especializada para síndicos e conselhos fiscais na elaboração e atualização de regimentos internos sobre limites de obras.</li>
             </ul>
             <p className="text-bronze font-bold text-sm">
-              <Link to="/contact/" className="hover:underline text-bronze">Acesse nosso formulário de contato</Link> para relatar o caso do seu condomínio ou converse agora mesmo com a nossa equipe especializada pelo WhatsApp (21) 97954-9241.
+              <Link to="/contato/" className="hover:underline text-bronze">Acesse nosso formulário de contato</Link> para relatar o caso do seu condomínio ou converse agora mesmo com a nossa equipe especializada pelo WhatsApp (21) 97954-9241.
             </p>
           </div>
 
@@ -714,7 +714,7 @@ export const getSeoBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] =>
                 <Link to="/equipe/" className="text-bronze hover:underline font-bold">Conheça Nossos Advogados</Link>: profissionais experientes prontos para atuar na defesa de seus direitos de propriedade no RJ.
               </li>
               <li>
-                <Link to="/contact/" className="text-bronze hover:underline font-bold">Fale Conosco Diretamente</Link>: agende uma reunião para analisar o laudo técnico do seu imóvel ou esclarecer dúvidas contratuais.
+                <Link to="/contato/" className="text-bronze hover:underline font-bold">Fale Conosco Diretamente</Link>: agende uma reunião para analisar o laudo técnico do seu imóvel ou esclarecer dúvidas contratuais.
               </li>
             </ul>
           </div>
@@ -736,7 +736,7 @@ export const getSeoBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] =>
               <li>Análise de laudos técnicos e perícias hidráulicas para embasar de forma robusta ações indenizatórias perante a Justiça do RJ.</li>
             </ul>
             <p className="text-bronze font-bold text-sm">
-              <Link to="/contact/" className="hover:underline text-bronze">Envie seus dados por nosso formulário de contato</Link> ou inicie uma conversa em tempo real com um advogado especializado pelo WhatsApp (21) 97954-9241.
+              <Link to="/contato/" className="hover:underline text-bronze">Envie seus dados por nosso formulário de contato</Link> ou inicie uma conversa em tempo real com um advogado especializado pelo WhatsApp (21) 97954-9241.
             </p>
           </div>
 
@@ -806,7 +806,7 @@ export const getSeoBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] =>
                 <Link to="/equipe/" className="text-bronze hover:underline font-bold">Nossa Equipe de Advogados Especialistas</Link>: conheça os profissionais responsáveis pela atuação consultiva e judicial no Rio de Janeiro.
               </li>
               <li>
-                <Link to="/contact/" className="text-bronze hover:underline font-bold">Agende uma Consulta Jurídica</Link>: entre em contato direto conosco para analisar o caso da sua obra ou sanar dúvidas do seu condomínio.
+                <Link to="/contato/" className="text-bronze hover:underline font-bold">Agende uma Consulta Jurídica</Link>: entre em contato direto conosco para analisar o caso da sua obra ou sanar dúvidas do seu condomínio.
               </li>
             </ul>
           </div>
@@ -828,7 +828,7 @@ export const getSeoBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] =>
               <li>Ajuizamento de ações urgentes com pedido de liminar para embargar obras clandestinas e de risco no edifício.</li>
             </ul>
             <p className="text-bronze font-bold text-sm">
-              <Link to="/contact/" className="hover:underline text-bronze">Acesse nosso formulário de contato</Link> ou envie uma mensagem direta para falar com um especialista no WhatsApp pelo número (21) 97954-9241.
+              <Link to="/contato/" className="hover:underline text-bronze">Acesse nosso formulário de contato</Link> ou envie uma mensagem direta para falar com um especialista no WhatsApp pelo número (21) 97954-9241.
             </p>
           </div>
 
@@ -898,7 +898,7 @@ export const getSeoBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] =>
                 <Link to="/equipe/" className="text-bronze hover:underline font-bold">Conheça Nossa Equipe de Advogados</Link>: profissionais com vasta experiência em mediação e contencioso condominial no Estado do Rio de Janeiro.
               </li>
               <li>
-                <Link to="/contact/" className="text-bronze hover:underline font-bold">Fale Conosco e Agende uma Consulta</Link>: apresente seu caso para uma análise detalhada do boleto ou da notificação recebida.
+                <Link to="/contato/" className="text-bronze hover:underline font-bold">Fale Conosco e Agende uma Consulta</Link>: apresente seu caso para uma análise detalhada do boleto ou da notificação recebida.
               </li>
             </ul>
           </div>
@@ -920,7 +920,7 @@ export const getSeoBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] =>
               <li>Defesa do condomínio em cobranças de infrações graves decorrentes de condutas antissociais contumazes.</li>
             </ul>
             <p className="text-bronze font-bold text-sm">
-              <Link to="/contact/" className="hover:underline text-bronze">Acesse nosso formulário de contato</Link> ou fale diretamente com um especialista pelo WhatsApp (21) 97954-9241.
+              <Link to="/contato/" className="hover:underline text-bronze">Acesse nosso formulário de contato</Link> ou fale diretamente com um especialista pelo WhatsApp (21) 97954-9241.
             </p>
           </div>
 
@@ -990,7 +990,7 @@ export const getSeoBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] =>
                 <Link to="/equipe/" className="text-bronze hover:underline font-bold">Conheça Nossa Equipe de Advogados</Link>: profissionais especializados na solução de divergências de convivência e gestão predial no RJ.
               </li>
               <li>
-                <Link to="/contact/" className="text-bronze hover:underline font-bold">Atendimento Especializado em Direito Condominial</Link>: agende uma conversa com nossos especialistas para analisar notificações e regimentos internos.
+                <Link to="/contato/" className="text-bronze hover:underline font-bold">Atendimento Especializado em Direito Condominial</Link>: agende uma conversa com nossos especialistas para analisar notificações e regimentos internos.
               </li>
             </ul>
           </div>
@@ -1012,7 +1012,7 @@ export const getSeoBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] =>
               <li>Revisão e atualização de Regimentos Internos e Convenções para evitar brechas e conflitos interpretativos.</li>
             </ul>
             <p className="text-bronze font-bold text-sm">
-              <Link to="/contact/" className="hover:underline text-bronze">Acesse nosso formulário de contato</Link> ou fale com nossa equipe pelo WhatsApp (21) 97954-9241.
+              <Link to="/contato/" className="hover:underline text-bronze">Acesse nosso formulário de contato</Link> ou fale com nossa equipe pelo WhatsApp (21) 97954-9241.
             </p>
           </div>
 
@@ -1082,7 +1082,7 @@ export const getSeoBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] =>
                 <Link to="/equipe/" className="text-bronze hover:underline font-bold">Conheça Nossa Equipe de Advogados</Link>: profissionais experientes em mediação de conflitos e contencioso civil condominial no RJ.
               </li>
               <li>
-                <Link to="/contact/" className="text-bronze hover:underline font-bold">Atendimento Especializado para Condomínios e Moradores</Link>: agende uma reunião para discutir a legalidade de multas ou atualizar as regras do seu prédio.
+                <Link to="/contato/" className="text-bronze hover:underline font-bold">Atendimento Especializado para Condomínios e Moradores</Link>: agende uma reunião para discutir a legalidade de multas ou atualizar as regras do seu prédio.
               </li>
             </ul>
           </div>
@@ -1104,7 +1104,7 @@ export const getSeoBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] =>
               <li>Atuação judicial em ações de anulação de sanções abusivas e ressarcimento de valores cobrados indevidamente.</li>
             </ul>
             <p className="text-bronze font-bold text-sm">
-              <Link to="/contact/" className="hover:underline text-bronze">Acesse nosso formulário de contato</Link> ou fale com nossa equipe pelo WhatsApp (21) 97954-9241.
+              <Link to="/contato/" className="hover:underline text-bronze">Acesse nosso formulário de contato</Link> ou fale com nossa equipe pelo WhatsApp (21) 97954-9241.
             </p>
           </div>
 
@@ -1174,7 +1174,7 @@ export const getSeoBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] =>
                 <Link to="/equipe/" className="text-bronze hover:underline font-bold">Conheça Nossa Equipe de Advogados</Link>: profissionais especializados na anulação de cobranças ilegais e na mediação de conflitos de convivência.
               </li>
               <li>
-                <Link to="/contact/" className="text-bronze hover:underline font-bold">Atendimento Especializado para Defesa Condominial</Link>: entre em contato com nossa equipe para avaliar a legalidade da notificação recebida.
+                <Link to="/contato/" className="text-bronze hover:underline font-bold">Atendimento Especializado para Defesa Condominial</Link>: entre em contato com nossa equipe para avaliar a legalidade da notificação recebida.
               </li>
             </ul>
           </div>
@@ -1196,7 +1196,7 @@ export const getSeoBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] =>
               <li>Orientação preventiva a síndicos e administradoras para estruturar ritos disciplinares que evitem processos judiciais.</li>
             </ul>
             <p className="text-bronze font-bold text-sm">
-              <Link to="/contact/" className="hover:underline text-bronze">Acesse nosso formulário de contato</Link> ou envie uma mensagem direta para nossa equipe pelo WhatsApp (21) 97954-9241.
+              <Link to="/contato/" className="hover:underline text-bronze">Acesse nosso formulário de contato</Link> ou envie uma mensagem direta para nossa equipe pelo WhatsApp (21) 97954-9241.
             </p>
           </div>
 
@@ -1266,7 +1266,7 @@ export const getSeoBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] =>
                 <Link to="/equipe/" className="text-bronze hover:underline font-bold">Conheça Nossa Equipe de Advogados</Link>: especialistas com sólida experiência em contencioso cível e indenizações por falhas de segurança no RJ.
               </li>
               <li>
-                <Link to="/contact/" className="text-bronze hover:underline font-bold">Atendimento Especializado em Responsabilidade Condominial</Link>: entre em contato com nossos advogados para avaliar a viabilidade de pedido de reparação de danos.
+                <Link to="/contato/" className="text-bronze hover:underline font-bold">Atendimento Especializado em Responsabilidade Condominial</Link>: entre em contato com nossos advogados para avaliar a viabilidade de pedido de reparação de danos.
               </li>
             </ul>
           </div>
@@ -1288,7 +1288,7 @@ export const getSeoBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] =>
               <li>Ajuizamento de ações judiciais de indenização por danos materiais e morais decorrentes de falhas na vigilância.</li>
             </ul>
             <p className="text-bronze font-bold text-sm">
-              <Link to="/contact/" className="hover:underline text-bronze">Acesse nosso formulário de contato</Link> ou envie uma mensagem direta para nossa equipe pelo WhatsApp (21) 97954-9241.
+              <Link to="/contato/" className="hover:underline text-bronze">Acesse nosso formulário de contato</Link> ou envie uma mensagem direta para nossa equipe pelo WhatsApp (21) 97954-9241.
             </p>
           </div>
 
@@ -1448,7 +1448,7 @@ export const getSeoBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] =>
                 <Link to="/equipe/" className="text-bronze hover:underline font-bold">Conheça Nossos Advogados Especialistas</Link>: profissionais qualificados em arrematações judiciais e liberação de imóveis penhorados.
               </li>
               <li>
-                <Link to="/contact/" className="text-bronze hover:underline font-bold">Agende uma Consulta Jurídica Preventiva</Link>: fale com nossa equipe em Ipanema/RJ para analisar o edital do seu interesse.
+                <Link to="/contato/" className="text-bronze hover:underline font-bold">Agende uma Consulta Jurídica Preventiva</Link>: fale com nossa equipe em Ipanema/RJ para analisar o edital do seu interesse.
               </li>
             </ul>
           </div>
@@ -1476,7 +1476,7 @@ export const getSeoBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] =>
               <li>Peticionamento para expedição da Carta de Arrematação, quitação de ITBI e Mandado de Imissão na Posse.</li>
             </ul>
             <p className="text-bronze font-bold text-sm">
-              <Link to="/contact/" className="hover:underline text-bronze">Acesse nosso formulário de contato</Link> ou converse diretamente com nossos advogados pelo WhatsApp (21) 97954-9241.
+              <Link to="/contato/" className="hover:underline text-bronze">Acesse nosso formulário de contato</Link> ou converse diretamente com nossos advogados pelo WhatsApp (21) 97954-9241.
             </p>
           </div>
 
@@ -1532,177 +1532,200 @@ export const getSeoBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] =>
     {
       id: 110,
       slug: 'quais-dividas-acompanham-imovel-adquirido-em-leilao',
-      title: 'Quais dívidas acompanham o imóvel adquirido em leilão?',
-      excerpt: 'Descubra quais dívidas acompanham o imóvel adquirido em leilão judicial e extrajudicial. Entenda a regra do IPTU (art. 130 CTN), dívidas de condomínio propter rem, hipotecas e contas de consumo.',
+      title: 'Quais Dívidas Acompanham o Imóvel Arrematado em Leilão?',
+      excerpt: 'Entenda quais dívidas podem afetar imóveis adquiridos em leilão judicial ou extrajudicial, incluindo IPTU, condomínio, hipotecas e outros encargos.',
       readTime: `16 min ${t('blog_page.read_time_suffix') || 'de leitura'}`,
       category: 'Direito Imobiliário e Leilões',
       date: '28 Jul, 2026',
       dateIso: '2026-07-28',
+      updatedIso: '2026-12-29',
       image: dividasLeilaoImage,
       content: (
         <div className="space-y-6 text-justify animate-fade-in">
           <p>
-            Uma das maiores dúvidas e temores enfrentados por quem deseja arrematar imóveis em leilões judiciais ou extrajudiciais é a possibilidade de ser surpreendido por dívidas acumuladas pelo antigo proprietário. IPTU em atraso, cotas de condomínio não pagas por anos, faturas de energia elétrica e água acumuladas, hipotecas e pendências trabalhistas causam apreensão legítima em investidores e compradores.
+            Uma das maiores dúvidas enfrentadas por quem pretende arrematar imóveis em leilões judiciais ou extrajudiciais diz respeito à responsabilidade por dívidas anteriores à aquisição. IPTU em atraso, cotas de condomínio acumuladas, faturas de energia elétrica e água, hipotecas, penhoras e outras constrições exigem análise técnica cuidadosa antes de qualquer lance.
           </p>
 
           <p>
-            Afinal, quem é o responsável legal pela quitação desses débitos após a assinatura do Auto de Arrematação? O imóvel é entregue totalmente livre e desembaraçado de ônus, ou o arrematante herda os débitos fiscais e cíveis do devedor executado? A resposta jurídica exige a distinção entre a natureza das obrigações — especificamente entre obrigações <em>propter rem</em> (que acompanham a coisa) e obrigações <em>propter personam</em> (pessoais do contratante) —, além do exame minucioso do edital de leilão e da jurisprudência consolidada do Superior Tribunal de Justiça (STJ).
+            Afinal, quem responde por esses débitos após a arrematação? A resposta jurídica não admite fórmulas absolutas: depende da natureza de cada obrigação — especialmente a distinção entre obrigações <em>propter rem</em> (vinculadas ao imóvel) e obrigações pessoais (<em>propter personam</em>) —, da modalidade do leilão (judicial ou extrajudicial), da leitura integral do edital, da matrícula atualizada no Registro de Imóveis (RGI) e da jurisprudência aplicável ao caso concreto.
           </p>
 
           <h2 className="text-white text-2xl font-serif mt-6">Quais Dívidas Acompanham o Imóvel Adquirido em Leilão Judicial ou Extrajudicial?</h2>
           <p>
-            Para compreender o destino de cada modalidade de dívida na arrematação pública, é essencial analisar as regras específicas aplicáveis aos impostos municipais, às despesas condominiais, às garantias reais e aos serviços essenciais de concessionárias públicas.
+            Para avaliar adequadamente o destino de cada modalidade de passivo na arrematação, é necessário examinar separadamente os créditos tributários, as despesas condominiais, os gravames reais, as contas de consumo e as regras específicas dos leilões extrajudiciais.
           </p>
 
-          <h3 className="text-white text-xl font-serif mt-6">1. Dívidas Tributárias: IPTU e Taxa de Incêndio (Artigo 130 do Código Tributário Nacional)</h3>
+          <h3 className="text-white text-xl font-serif mt-6">1. Dívidas Tributárias: IPTU e Taxa de Incêndio (Art. 130 do CTN e Tema 1.134/STJ)</h3>
           <p>
-            Os débitos fiscais de IPTU e taxas de serviços municipais ou estaduais (como a taxa de incêndio do CBMERJ no Estado do Rio de Janeiro) possuem natureza tributária. O parágrafo único do artigo 130 do Código Tributário Nacional (CTN) estabelece uma regra de ouro para a arrematação judicial:
+            Os créditos tributários relativos a impostos cujo fato gerador seja a propriedade, o domínio útil ou a posse de bens imóveis — como o IPTU — e taxas pela prestação de serviços referentes a tais bens possuem disciplina própria no artigo 130, parágrafo único, do Código Tributário Nacional (CTN), cuja redação literal dispõe:
           </p>
           <div className="bg-white/5 p-5 rounded-2xl border border-bronze/30 font-mono text-xs sm:text-sm text-bronze my-4">
-            "No caso de arrematação em hasta pública, a sub-rogação ocorre sobre o respectivo preço, encerrando-se a responsabilidade do arrematante pelos tributos devidos até a data da arrematação."
+            "Parágrafo único. No caso de arrematação em hasta pública, a sub-rogação ocorre sobre o respectivo preço."
           </div>
           <p className="text-text-muted text-sm leading-relaxed">
-            Isso significa que, via de regra, o valor pago pelo arrematante na arrematação judicial é utilizado pelo juízo para quitar prioritariamente os débitos de IPTU acumulados. O arrematante recebe o imóvel livre de dívidas tributárias anteriores à data da arrematação. Caso o preço arrematado não seja suficiente para quitar todo o saldo de IPTU, o Município deve cobrar o restante do ex-proprietário em execução fiscal própria, sem poder penhorar novamente o bem arrematado.
+            <em>(Na grafia original da Lei nº 5.172/1966, consta "sôbre o respectivo preço".)</em>
           </p>
           <p className="text-text-muted text-sm leading-relaxed">
-            <strong className="text-white">Atenção no Leilão Extrajudicial:</strong> Em leilões extrajudiciais promovidos por bancos (Lei nº 9.514/97), o artigo 130 do CTN não se aplica da mesma forma automática. Nesses casos, o edital do leilão bancário deve ser lido com extrema atenção, pois é comum que as instituições financeiras transfiram a responsabilidade pelo IPTU em atraso diretamente para o arrematante.
+            Na arrematação judicial em hasta pública, portanto, os créditos tributários anteriores abrangidos pelo artigo 130 do CTN sub-rogam-se no preço depositado pelo arrematante. Eventual saldo remanescente que exceda o valor arrematado não deve ser automaticamente cobrado do adquirente, devendo o ente tributante buscá-lo pelos meios legais cabíveis em face do devedor originário. A distribuição do preço depositado em juízo observará as preferências legais aplicáveis ao caso concreto e as regras de concurso de credores (art. 908 do CPC e legislação especial pertinente), não existindo uma ordem única e invariável para toda e qualquer execução.
+          </p>
+          <p className="text-text-muted text-sm leading-relaxed">
+            <strong className="text-white">Tema 1.134/STJ (aplicável exclusivamente a créditos tributários):</strong> No julgamento dos recursos repetitivos REsp 1.914.902/SP, REsp 1.944.757/SP e REsp 1.961.835/SP (Primeira Seção, sessão de 09/10/2024, acórdão publicado no DJe em 24/10/2024, trânsito em julgado em 12/12/2024), o STJ fixou a tese de que, diante do art. 130, parágrafo único, do CTN, é inválida a previsão em edital de leilão judicial que atribua ao arrematante responsabilidade pelos débitos tributários já incidentes sobre o imóvel na data da alienação. Por segurança jurídica, o Tribunal <strong>modulou os efeitos</strong> da decisão: a tese aplica-se aos leilões cujos editais sejam divulgados após a publicação da ata de julgamento (outubro de 2024), ressalvadas as ações judiciais e os pedidos administrativos pendentes naquela data, aos quais o entendimento incide de imediato. Esse tema repetitivo restringe-se a créditos tributários e <strong>não trata de débitos condominiais</strong>.
+          </p>
+          <p className="text-text-muted text-sm leading-relaxed">
+            <strong className="text-white">Taxa de Incêndio no RJ (FUNESBOM):</strong> No Estado do Rio de Janeiro, a taxa de prevenção e combate a incêndios vinculada ao <strong>FUNESBOM</strong> (Fundo Especial do Corpo de Bombeiros Militar do Estado do Rio de Janeiro — CBMERJ) teve sua constitucionalidade confirmada pelo Supremo Tribunal Federal no julgamento conjunto do <strong>Tema 1.282 da Repercussão Geral (RE 1.417.155)</strong> e da <strong>ADPF 1.029/RJ</strong> (26/03/2025). Na ADPF 1.029/RJ, contudo, o STF ressalvou a inconstitucionalidade da cobrança de taxas para emissão de certidões ou atestados destinados ao exercício do direito de petição ou à defesa de direitos. Por se tratar de tributo vinculado ao imóvel, eventual débito anterior em arrematação judicial submete-se à análise da disciplina do art. 130, parágrafo único, do CTN.
+          </p>
+          <p className="text-text-muted text-sm leading-relaxed">
+            <strong className="text-white">Observação sobre o ITBI na arrematação:</strong> Além dos débitos anteriores, o adquirente deve planejar o Imposto de Transmissão de Bens Imóveis (ITBI), tributo incidente sobre a transmissão em si. No Município do Rio de Janeiro, utiliza-se a alíquota geral de <strong>3% como referência</strong>, ressalvadas as hipóteses específicas previstas em lei. Quanto à base de cálculo, devem ser considerados o <strong>Tema 1.113/STJ</strong> (que veda o arbitramento unilateral prévio sem procedimento administrativo próprio), os precedentes específicos sobre arrematação e a nova redação do <strong>art. 38 do CTN promovida pela Lei Complementar nº 227/2026</strong>, que define valor venal como o valor à vista em condições normais de mercado (§ 1º), autoriza critérios técnicos estimativos divulgados publicamente (§§ 2º e 3º) e assegura ao contribuinte o direito à avaliação contraditória. Assim, não é correto afirmar que o preço da arrematação será invariavelmente aceito como base de cálculo em qualquer município ou circunstância, sendo recomendável análise tributária individualizada.
+          </p>
+          <p className="text-text-muted text-sm leading-relaxed">
+            <strong className="text-white">Atenção no Leilão Extrajudicial:</strong> Em leilões extrajudiciais decorrentes de alienação fiduciária (Lei nº 9.514/1997), não há a mesma incidência automática da regra de sub-rogação da hasta pública judicial prevista no art. 130, parágrafo único, do CTN. Nesses certames, o edital pode disciplinar a assunção de IPTU, taxas e demais encargos pelo comprador, exigindo leitura minuciosa antes da oferta do lance.
           </p>
 
-          <h3 className="text-white text-xl font-serif mt-6">2. Dívidas de Condomínio: A Regra do STJ e a Relevância do Edital</h3>
+          <h3 className="text-white text-xl font-serif mt-6">2. Dívidas de Condomínio: Art. 1.345 do Código Civil, Art. 908, § 1º, do CPC e Jurisprudência</h3>
           <p>
-            As taxas condominiais possuem natureza <em>propter rem</em> (acompanham o imóvel), conforme prevê o artigo 1.345 do Código Civil. Contudo, na arrematação em leilão judicial, o Superior Tribunal de Justiça (STJ) pacificou um entendimento de extrema relevância em julgamentos sob o rito dos recursos repetitivos:
+            As cotas condominiais possuem natureza <em>propter rem</em>, conforme o artigo 1.345 do Código Civil, acompanhando o imóvel. Diferentemente dos créditos tributários (regidos pelo art. 130, parágrafo único, do CTN e pelo Tema 1.134/STJ), a responsabilidade do arrematante pelos débitos condominiais pretéritos em leilão judicial <strong>não possui tese vinculante em recurso repetitivo</strong> sobre a cláusula editalícia e exige exame conjunto do edital, do art. 908, § 1º, do CPC e da jurisprudência específica das Turmas do STJ:
           </p>
 
           <div className="space-y-4 my-4">
             <div className="p-4 bg-midnight rounded-xl border border-white/10">
               <h4 className="text-bronze text-sm font-bold">Cenário A: Edital de Leilão OMISSO ou SILENTE</h4>
-              <p className="text-text-muted text-xs mt-1">Se o edital de leilão não fizer menção expressa à existência de dívidas condominiais pendentes ou não atribuir a responsabilidade ao comprador, o arrematante <strong>NÃO responde pelos débitos de condomínio anteriores à arrematação</strong>. A dívida condominial deve ser quitada pelo produto da própria arrematação. Caso o saldo seja insuficiente, o condomínio deve executar o ex-proprietário.</p>
+              <p className="text-text-muted text-xs mt-1">No julgamento do <strong>REsp 1.672.508/SP</strong> (Terceira Turma, rel. Min. Paulo de Sanseverino, j. 25/06/2019, DJe 01/08/2019), o STJ afastou a responsabilidade do arrematante pelos débitos condominiais anteriores quando o edital não informa adequadamente a existência da dívida nem transfere tal encargo ao adquirente. Nessa hipótese, o condomínio pode buscar a satisfação de seu crédito sobre o produto da arrematação — observando-se o art. 908, § 1º, do CPC e as preferências legais aplicáveis ao caso concreto — ou cobrar eventual saldo pelos meios próprios em face do devedor originário.</p>
             </div>
 
             <div className="p-4 bg-midnight rounded-xl border border-white/10">
-              <h4 className="text-bronze text-sm font-bold">Cenário B: Edital de Leilão EXPRESSO ao Repassar o Débito</h4>
-              <p className="text-text-muted text-xs mt-1">Se o edital contiver previsão clara e expressa informando o valor atualizado da dívida de condomínio e estipulando que o comprador assumirá o débito, o arrematante <strong>será legalmente responsável por quitar a dívida condominial acumulada</strong>.</p>
+              <h4 className="text-bronze text-sm font-bold">Cenário B: Edital de Leilão com Previsão EXPRESSA sobre o Débito</h4>
+              <p className="text-text-muted text-xs mt-1">No <strong>REsp 2.042.756/SP</strong> (Terceira Turma, j. 12/11/2024), a corrente vencedora — inaugurada pelo voto divergente do <strong>Min. Ricardo Villas Bôas Cueva</strong> (redator para o acórdão), acompanhado pelos Mins. Humberto Martins e Antonio Carlos Ferreira (desempate), ficando vencidos o relator originário Min. Moura Ribeiro e a Min. Nancy Andrighi — reconheceu que, havendo advertência expressa no edital acerca dos débitos condominiais anteriores, o arrematante responde por tais dívidas em razão de sua natureza <em>propter rem</em>, admitindo-se inclusive sua sucessão processual no polo passivo da execução. Assim, antes de oferecer lance, é indispensável verificar o valor atualizado do passivo e as condições do edital.</p>
             </div>
           </div>
 
-          <h3 className="text-white text-xl font-serif mt-6">3. Hipotecas, Penhoras e Alienação Fiduciária</h3>
+          <h3 className="text-white text-xl font-serif mt-6">3. Hipotecas, Penhoras, Alienação Fiduciária e Taxa de Ocupação</h3>
           <p>
-            Muitos imóveis levados a leilão possuem registros prévios de hipotecas bancárias ou penhoras judiciais averbadas na matrícula do Cartório de Registro de Imóveis (RGI).
+            É frequente que imóveis levados a leilão apresentem registros anteriores de hipotecas, penhoras, alienação fiduciária ou outros gravames na matrícula do Cartório de Registro de Imóveis (RGI). Cada instituto segue requisitos legais próprios para extinção e cancelamento registral:
           </p>
           <ul className="list-disc pl-5 space-y-2 text-sm text-text-muted">
-            <li><strong className="text-white">Extinção da Hipoteca:</strong> A arrematação judicial devidamente realizada com a intimação do credor hipotecário extingue a hipoteca gravada na matrícula, nos termos do artigo 1.499, inciso VI, do Código Civil e do artigo 804 do CPC. Após a emissão da Carta de Arrematação, o juiz determina a expedição de mandado de cancelamento do gravame ao RGI.</li>
-            <li><strong className="text-white">Baixa das Penhoras:</strong> As penhoras cíveis existentes na matrícula também são baixadas por determinação do juízo do leilão após o pagamento e a distribuição do preço arrematado.</li>
-            <li><strong className="text-white">Alienação Fiduciária Pendente:</strong> Se o imóvel for leiloado em execução movida por terceiro e possuir alienação fiduciária em favor de banco, deve-se verificar se o que está sendo leiloado são os "direitos aquisitivos" do devedor fiduciante ou a propriedade plena. Na penhora de direitos, o arrematante assume a posição contratual do devedor perante a instituição financeira fiduciária.</li>
+            <li><strong className="text-white">Hipoteca:</strong> A arrematação judicial extingue a hipoteca nos termos do artigo 1.499, inciso VI, do Código Civil, mas o artigo 1.501 do mesmo Código exige que o credor hipotecário tenha sido <strong>judicialmente notificado</strong> da venda. De forma complementar, o artigo 804 do CPC trata da <em>ineficácia</em> (e não de simples cancelamento automático) da alienação de bem gravado por penhor, hipoteca ou anticrese quando o credor não tiver sido cientificado. Cumpridos os requisitos legais, o cancelamento na matrícula depende de ordem ou mandado judicial específico dirigido ao RGI.</li>
+            <li><strong className="text-white">Penhoras e Outros Gravames:</strong> A baixa de penhoras anteriores registradas na matrícula não ocorre de modo instantâneo; exige requerimento e determinação do juízo competente ao oficial do RGI após o aperfeiçoamento da arrematação, observadas eventuais constrições oriundas de outros juízos (como execuções fiscais ou trabalhistas), que podem demandar ofícios específicos para cancelamento registral.</li>
+            <li><strong className="text-white">Alienação Fiduciária:</strong> Na alienação fiduciária (Lei nº 9.514/1997), a propriedade resolúvel pertence ao credor fiduciário até a quitação integral da dívida. Se um terceiro credor (como um condomínio) levar o bem à execução, é fundamental verificar se estão sendo leiloados apenas os <em>direitos aquisitivos</em> do devedor fiduciante — caso em que o arrematante assume a obrigação de pagar o saldo perante o credor fiduciário — ou a propriedade plena, hipótese rara que pressupõe circunstâncias legais específicas.</li>
+            <li><strong className="text-white">Taxa de Ocupação na Alienação Fiduciária (art. 37-A da Lei nº 9.514/1997):</strong> Nas alienações fiduciárias regidas pela Lei nº 9.514/1997, com a redação vigente conferida pela <strong>Lei nº 14.711/2023</strong>, o devedor fiduciante deve pagar ao credor fiduciário ou ao seu sucessor (como o arrematante), a título de taxa de ocupação, o valor correspondente a <strong>1% (um por cento) por mês ou fração</strong> sobre o valor estipulado para fins de leilão (art. 24, inciso VI ou parágrafo único), computado e exigível desde a data da consolidação da propriedade fiduciária até a efetiva imissão na posse do imóvel.</li>
           </ul>
 
           <h3 className="text-white text-xl font-serif mt-6">4. Contas de Consumo: Energia Elétrica, Água e Gás Encanado (Obrigações Pessoais)</h3>
           <p>
-            Um dos abusos mais frequentes cometidos por concessionárias de serviços públicos no Estado do Rio de Janeiro (como Light, Enel, Águas do Rio, Iguá e Naturgy) é recusar a religação dos serviços ou tentar condicionar a alteração da titularidade do medidor ao pagamento de contas antigas deixadas pelo ex-proprietário.
+            No cotidiano do Rio de Janeiro, ocorrem situações em que concessionárias de serviços públicos (como energia elétrica, água e gás encanado) condicionam a religação ou a alteração de titularidade ao pagamento de faturas antigas deixadas pelo ex-proprietário ou antigo ocupante.
           </p>
 
           <p>
-            A jurisprudência do Superior Tribunal de Justiça e das Câmaras Cíveis do Tribunal de Justiça do Estado do Rio de Janeiro (TJRJ) é categórica: <strong>contas de energia elétrica, água e gás encanado possuem natureza estritamente pessoal (propter personam)</strong>. Elas vinculam o CPF ou CNPJ de quem contratou e usufruiu do serviço no período. O arrematante do imóvel em leilão não responde por faturas antigas de concessionárias, possuindo o direito de obter a abertura de novo contrato e o religamento imediato dos serviços sem qualquer cobrança retroativa.
+            Em regra, a jurisprudência do Superior Tribunal de Justiça e dos tribunais estaduais reconhece que <strong>contas de energia elétrica, água e gás encanado possuem natureza pessoal (<em>propter personam</em>)</strong>, vinculando o consumidor que contratou e usufruiu do serviço no período respectivo. Por essa razão, faturas pretéritas não devem ser transferidas automaticamente ao arrematante, embora a efetiva religação ou desconstituição de cobrança indevida possa exigir requerimento administrativo formal ou medida judicial própria caso a concessionária ofereça resistência.
           </p>
 
           <div className="bg-white/5 p-6 rounded-2xl border border-white/10 my-6">
-            <h3 className="text-white font-serif font-bold text-lg mb-3">Tabela Resumo: Destino das Dívidas na Arrematação Judicial</h3>
+            <h3 className="text-white font-serif font-bold text-lg mb-3">Tabela Resumo: Tratamento Jurídico das Dívidas na Arrematação Judicial</h3>
             <div className="overflow-x-auto">
               <table className="w-full text-left text-xs sm:text-sm text-text-muted border-collapse">
                 <thead>
                   <tr className="border-b border-white/10 text-white font-serif">
-                    <th className="py-2 px-3">Tipo de Dívida</th>
+                    <th className="py-2 px-3">Tipo de Dívida / Gravame</th>
                     <th className="py-2 px-3">Natureza Jurídica</th>
-                    <th className="py-2 px-3">Responsável Pós-Leilão</th>
-                    <th className="py-2 px-3">Fundamento Legal</th>
+                    <th className="py-2 px-3">Tratamento na Arrematação Judicial</th>
+                    <th className="py-2 px-3">Fundamento / Referência</th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-white/5">
                   <tr>
-                    <td className="py-2.5 px-3 font-semibold text-white">IPTU / Taxas Fiscais</td>
+                    <td className="py-2.5 px-3 font-semibold text-white">IPTU e Taxas Tributárias (ex.: FUNESBOM)</td>
                     <td className="py-2.5 px-3">Tributária</td>
-                    <td className="py-2.5 px-3 text-emerald-400 font-medium">Sub-roga no Preço (Livre ao Arrematante)</td>
-                    <td className="py-2.5 px-3">Art. 130, parágrafo único, CTN</td>
+                    <td className="py-2.5 px-3 text-emerald-400 font-medium">Sub-rogação no preço (observada modulação do Tema 1.134/STJ)</td>
+                    <td className="py-2.5 px-3">Art. 130, par. único, CTN; Tema 1.134/STJ; ADPF 1.029/RJ e Tema 1.282/STF</td>
                   </tr>
                   <tr>
-                    <td className="py-2.5 px-3 font-semibold text-white">Condomínio (Edital Omisso)</td>
+                    <td className="py-2.5 px-3 font-semibold text-white">Condomínio (Edital Omisso ou Silente)</td>
                     <td className="py-2.5 px-3">Propter Rem</td>
-                    <td className="py-2.5 px-3 text-emerald-400 font-medium">Preço da Arrematação (Arrematante Isento)</td>
-                    <td className="py-2.5 px-3">STJ (Recursos Repetitivos)</td>
+                    <td className="py-2.5 px-3 text-emerald-400 font-medium">Em regra, não transferido ao arrematante (crédito busca o preço)</td>
+                    <td className="py-2.5 px-3">Art. 908, § 1º, CPC; REsp 1.672.508/SP (3ª Turma STJ)</td>
                   </tr>
                   <tr>
                     <td className="py-2.5 px-3 font-semibold text-white">Condomínio (Edital Expresso)</td>
                     <td className="py-2.5 px-3">Propter Rem</td>
-                    <td className="py-2.5 px-3 text-rose-400 font-medium">Arrematante Quita</td>
-                    <td className="py-2.5 px-3">Art. 1.345 Código Civil / Edital</td>
+                    <td className="py-2.5 px-3 text-rose-400 font-medium">Arrematante pode responder conforme previsão expressa do edital</td>
+                    <td className="py-2.5 px-3">Art. 1.345 CC; Edital; REsp 2.042.756/SP (acórdão Min. Cueva)</td>
                   </tr>
                   <tr>
                     <td className="py-2.5 px-3 font-semibold text-white">Hipotecas Registradas</td>
                     <td className="py-2.5 px-3">Garantia Real</td>
-                    <td className="py-2.5 px-3 text-emerald-400 font-medium">Canceladas por Ordem Judicial</td>
-                    <td className="py-2.5 px-3">Art. 1.499, VI, CC / Art. 804 CPC</td>
+                    <td className="py-2.5 px-3 text-amber-300 font-medium">Extinção sujeita à notificação do credor e mandado de cancelamento no RGI</td>
+                    <td className="py-2.5 px-3">Arts. 1.499, VI e 1.501 CC; Art. 804 CPC</td>
+                  </tr>
+                  <tr>
+                    <td className="py-2.5 px-3 font-semibold text-white">Alienação Fiduciária</td>
+                    <td className="py-2.5 px-3">Propriedade Resolúvel</td>
+                    <td className="py-2.5 px-3 text-amber-300 font-medium">Depende do objeto leiloado (direitos aquisitivos vs. propriedade plena)</td>
+                    <td className="py-2.5 px-3">Lei nº 9.514/1997 (inclui art. 37-A, red. Lei 14.711/2023)</td>
                   </tr>
                   <tr>
                     <td className="py-2.5 px-3 font-semibold text-white">Luz, Água e Gás</td>
                     <td className="py-2.5 px-3">Propter Personam</td>
-                    <td className="py-2.5 px-3 text-emerald-400 font-medium">Ex-Ocupante (Arrematante Isento)</td>
-                    <td className="py-2.5 px-3">Jurisprudência STJ e TJRJ</td>
+                    <td className="py-2.5 px-3 text-emerald-400 font-medium">Em regra, vinculam o antigo usuário; podem exigir pedido formal de desvinculação</td>
+                    <td className="py-2.5 px-3">Jurisprudência dominante do STJ e tribunais estaduais</td>
                   </tr>
                 </tbody>
               </table>
             </div>
+            <p className="text-text-muted text-xs mt-3 italic">
+              Nota: Em leilões extrajudiciais (Lei nº 9.514/1997), a alocação de IPTU, taxas e condomínio segue prioritariamente as disposições do edital e a legislação específica, exigindo exame prévio caso a caso.
+            </p>
           </div>
 
           <div className="bg-white/5 p-6 rounded-2xl border border-bronze/30 my-6">
-            <h4 className="text-bronze font-serif font-bold text-lg mb-2">Caso Real de Proteção do Arrematante Contra Cobrança Indevida</h4>
+            <h4 className="text-bronze font-serif font-bold text-lg mb-2">Exemplo Hipotético e Didático: Cobrança de Faturas de Consumo Anteriores</h4>
             <p className="text-text-muted text-sm leading-relaxed">
-              Um cliente do Soares Martins Advogados arrematou um imóvel comercial na Barra da Tijuca em leilão promovido pela Justiça do Trabalho. Meses após a imissão na posse, a concessionária de energia elétrica negou-se a alterar o titular do medidor, exigindo o pagamento de R$ 28.000,00 em faturas não pagas pelo antigo proprietário sob ameaça de corte de energia. Nossa equipe ajuizou imediatamente Ação Obrigacional com Pedido de Tutela de Urgência no TJRJ. O juiz concedeu liminar determinando a ligação imediata da energia sob pena de multa diária de R$ 1.000,00, além de condenar a concessionária ao pagamento de indenização por danos morais pela cobrança indevida.
+              Para ilustrar como a distinção entre obrigações pessoais e <em>propter rem</em> funciona na prática, considere um <strong>exemplo meramente hipotético</strong> (sem relação com clientes ou resultados reais do escritório): imagine que um arrematante adquira uma sala comercial em leilão judicial e, ao solicitar a troca de titularidade da energia elétrica, receba a exigência administrativa de quitar faturas acumuladas em nome do antigo ocupante. Em situações semelhantes, o arrematante costuma apresentar o auto ou a carta de arrematação e o documento de posse à concessionária, solicitando a abertura de nova unidade consumidora sem cobrança retroativa; persistindo a recusa, a controvérsia pode ser submetida ao Poder Judiciário para avaliação de pedido obrigacional e eventual tutela de urgência, cujo acolhimento depende sempre das provas e da análise judicial do caso concreto.
             </p>
           </div>
 
           <div className="border-t border-white/5 my-8 pt-6">
             <h4 className="text-white font-serif font-bold text-lg mb-3">Links Úteis e Páginas de Serviços Relacionadas</h4>
             <p className="text-text-muted text-sm mb-4">
-              Para proteger seu patrimônio e garantir a arrematação de imóveis sem herdar dívidas ocultas no Estado do Rio de Janeiro, consulte nossos conteúdos e serviços especializados:
+              Para aprofundar sua análise antes de participar de leilões imobiliários no Estado do Rio de Janeiro, consulte nossos conteúdos e serviços especializados:
             </p>
             <ul className="list-disc pl-5 space-y-2 text-sm text-text-muted">
               <li>
-                <Link to="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/" className="text-bronze hover:underline font-bold">Assessoria em Leilões Judiciais de Imóveis no RJ</Link>: suporte preventivo na análise de dívidas e editais.
+                <Link to="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/" className="text-bronze hover:underline font-bold">Assessoria em Leilões Judiciais de Imóveis no RJ</Link>: suporte preventivo na análise de dívidas, matrículas e editais.
               </li>
               <li>
-                <Link to="/servicos/" className="text-bronze hover:underline font-bold">Nossos Serviços em Direito Imobiliário</Link>: defesa contra cobranças abusivas de condomínio e concessionárias públicas.
+                <Link to="/servicos/" className="text-bronze hover:underline font-bold">Nossos Serviços em Direito Imobiliário</Link>: atuação em questões de condomínio, tributos imobiliários e relações com concessionárias.
               </li>
               <li>
-                <Link to="/equipe/" className="text-bronze hover:underline font-bold">Conheça Nossa Equipe de Advogados Especialistas</Link>: atuação destacada em due diligence e contencioso imobiliário.
+                <Link to="/equipe/" className="text-bronze hover:underline font-bold">Conheça Nossa Equipe de Advogados Especialistas</Link>: experiência em due diligence e contencioso imobiliário.
               </li>
               <li>
-                <Link to="/contact/" className="text-bronze hover:underline font-bold">Solicite uma Análise de Viabilidade Jurídica</Link>: entre em contato com nossa equipe em Ipanema/RJ antes do leilão.
+                <Link to="/contato/" className="text-bronze hover:underline font-bold">Solicite uma Análise de Viabilidade Jurídica</Link>: entre em contato com nossa equipe em Ipanema/RJ antes do leilão.
               </li>
             </ul>
           </div>
 
           <h2 className="text-white text-2xl font-serif mt-6">Conclusão e Importância da Análise Preventiva de Débitos</h2>
           <p>
-            Saber com clareza quais dívidas acompanham o imóvel adquirido em leilão é a linha que divide uma arrematação de alto lucro de um grande pesadelo financeiro. Enquanto o IPTU é protegido pela sub-rogação no preço e as contas de água e energia são estritamente pessoais, os débitos de condomínio exigem cautela máxima quanto aos termos do edital de leilão.
+            Compreender quais dívidas podem acompanhar o imóvel adquirido em leilão permite precificar o investimento com maior realismo e reduzir o risco de surpresas financeiras. Nenhum leilão é integralmente livre de riscos ou proporciona isenção universal de encargos: enquanto os créditos tributários anteriores em leilão judicial submetem-se ao art. 130, parágrafo único, do CTN (observada a modulação do Tema 1.134/STJ) e as contas de consumo tendem a ter natureza pessoal, os débitos condominiais, gravames reais e leilões extrajudiciais exigem auditoria minuciosa do edital e dos autos.
           </p>
 
           <p>
-            Antes de efetuar qualquer lance em praça pública, consulte o escritório Soares Martins Advogados para obter um Parecer Técnico de Viabilidade e Garantia de Isenção de Débitos, resguardando o seu capital com total fundamentação legal e jurisprudencial.
+            Antes de apresentar qualquer lance, é recomendável submeter a matrícula, o edital e o processo à análise técnica independente, permitindo dimensionar custos totais — incluindo tributos da transmissão como o ITBI, comissão de leiloeiro, registro e eventuais encargos condominiais — de forma compatível com o perfil jurídico da operação.
           </p>
 
           <div className="bg-white/5 p-6 rounded-2xl border border-white/10 mt-8">
-            <h3 className="text-white text-lg font-serif mb-4">Como o Soares Martins Advogados Atua na Proteção do Arrematante?</h3>
+            <h3 className="text-white text-lg font-serif mb-4">Como o Soares Martins Advogados Atua na Análise de Leilões?</h3>
             <p className="text-text-muted text-sm mb-4">
-              Atuamos de forma preventiva e repressiva no Rio de Janeiro para garantir a entrega de imóveis livres de dívidas:
+              Atuamos de forma consultiva e contenciosa no Rio de Janeiro para auxiliar o arrematante na avaliação de riscos e na condução das medidas jurídicas cabíveis:
             </p>
             <ul className="list-disc pl-5 space-y-2 text-sm text-text-muted mb-6">
-              <li>Exame preventivo das certidões de débitos de IPTU, taxa de incêndio e condomínio antes do pregão;</li>
-              <li>Impugnação técnica de editais omissos ou contraditórios para garantir o enquadramento na regra da sub-rogação;</li>
-              <li>Peticionamento no processo judicial para expedição de certidão de quitação e liberação de penhoras;</li>
-              <li>Notificação e ações com pedido liminar contra concessionárias que recusem ligação de água, luz e gás;</li>
-              <li>Defesa do arrematante contra cobranças judiciais indevidas movidas por condomínios.</li>
+              <li>Exame prévio das certidões disponíveis de IPTU, FUNESBOM, condomínio e da matrícula no RGI antes do pregão;</li>
+              <li>Análise técnica de editais judiciais e extrajudiciais, com eventual impugnação de cláusulas controvertidas quando juridicamente cabível;</li>
+              <li>Requerimentos no processo judicial para apreciação de pedidos de sub-rogação e expedição de mandados de cancelamento de gravames;</li>
+              <li>Atuação administrativa ou judicial em face de cobranças contestadas por concessionárias de água, energia e gás;</li>
+              <li>Avaliação e defesa em disputas envolvendo débitos condominiais pretéritos ou posteriores à arrematação.</li>
             </ul>
             <p className="text-bronze font-bold text-sm">
-              <Link to="/contact/" className="hover:underline text-bronze">Envie uma mensagem em nosso formulário</Link> ou entre em contato direto pelo WhatsApp (21) 97954-9241 para agendar um atendimento presencial ou virtual.
+              <Link to="/contato/" className="hover:underline text-bronze">Envie uma mensagem em nosso formulário</Link> ou entre em contato direto pelo WhatsApp (21) 97954-9241 para agendar um atendimento presencial ou virtual.
             </p>
           </div>
 
@@ -1711,44 +1734,44 @@ export const getSeoBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] =>
             <h3 className="text-white text-xl font-serif mb-4">Perguntas Frequentes sobre Dívidas de Imóveis em Leilão (FAQ)</h3>
             <div className="space-y-4">
               <div>
-                <h4 className="text-white text-sm font-bold">1. Se o valor da arrematação for menor que a dívida de IPTU, o arrematante deve pagar a diferença?</h4>
-                <p className="text-text-muted text-xs mt-1">Não. Nos termos do art. 130 do CTN, a responsabilidade do arrematante se encerra com o pagamento do lance na hasta pública. Eventual saldo devedor remanescente de IPTU deve ser cobrado pela Prefeitura diretamente do antigo proprietário.</p>
+                <h4 className="text-white text-sm font-bold">1. Se o valor da arrematação judicial for menor que a dívida de IPTU, o arrematante paga a diferença?</h4>
+                <p className="text-text-muted text-xs mt-1">Em regra, não. Nos termos do art. 130, parágrafo único, do CTN e do Tema 1.134/STJ (aplicável aos leilões com editais divulgados após a publicação da ata de julgamento em outubro de 2024, bem como a ações e pedidos pendentes naquela data), os débitos tributários anteriores sub-rogam-se no preço pago na hasta pública. Eventual saldo remanescente deve ser cobrado pelo ente fiscal em face do devedor originário, ressalvadas as peculiaridades dos leilões extrajudiciais e da modulação temporal.</p>
               </div>
               <div>
-                <h4 className="text-white text-sm font-bold">2. O condomínio pode penhorar o imóvel recém-arrematado por dívidas do antigo dono se o edital era omisso?</h4>
-                <p className="text-text-muted text-xs mt-1">Não. A jurisprudência do STJ é firme no sentido de que o edital omisso desonera o arrematante das dívidas condominiais anteriores. O condomínio deve buscar o recebimento do seu crédito no produto da arrematação ou executar o devedor original.</p>
+                <h4 className="text-white text-sm font-bold">2. O condomínio pode cobrar dívidas do antigo dono se o edital do leilão judicial era omisso?</h4>
+                <p className="text-text-muted text-xs mt-1">Depende das circunstâncias concretas e do teor exato do edital. No REsp 1.672.508/SP, a Terceira Turma do STJ afastou a responsabilidade do arrematante quando o edital silenciou sobre o passivo condominial, direcionando o crédito ao produto da arrematação. Já quando há advertência expressa no edital, a corrente vencedora do REsp 2.042.756/SP reconheceu a responsabilidade do arrematante em razão da natureza <em>propter rem</em> da dívida.</p>
               </div>
               <div>
-                <h4 className="text-white text-sm font-bold">3. A concessionária de energia ou água pode cobrar faturas atrasadas do novo arrematante?</h4>
-                <p className="text-text-muted text-xs mt-1">Jamais. Débitos de água, luz e gás têm natureza pessoal (propter personam) e vinculam exclusivamente o antigo usuário registrado. O arrematante tem direito à nova ligação e alteração de titularidade sem condicionamento ao pagamento de dívida alheia.</p>
+                <h4 className="text-white text-sm font-bold">3. A concessionária de energia, água ou gás pode cobrar faturas atrasadas do novo arrematante?</h4>
+                <p className="text-text-muted text-xs mt-1">Em regra, não. Contas de consumo têm natureza pessoal (<em>propter personam</em>) e vinculam o usuário que contratou e utilizou o serviço no período correspondente. Caso haja recusa administrativa na religação ou na troca de titularidade, pode ser necessário apresentar documentação da arrematação ou submeter a questão ao Poder Judiciário.</p>
               </div>
               <div>
                 <h4 className="text-white text-sm font-bold">4. O que acontece com as hipotecas registradas na matrícula do imóvel após a arrematação?</h4>
-                <p className="text-text-muted text-xs mt-1">A arrematação pública extingue a hipoteca gravada na matrícula, desde que o credor hipotecário tenha sido intimado formalmente no processo de execução, na forma do art. 1.499, VI, do Código Civil.</p>
+                <p className="text-text-muted text-xs mt-1">Nos termos dos arts. 1.499, VI, e 1.501 do Código Civil, a arrematação judicial extingue a hipoteca desde que o credor hipotecário tenha sido formalmente notificado em juízo. Sem essa cientificação, o art. 804 do CPC trata da ineficácia da alienação em relação ao credor não intimado. Além disso, a retirada do gravame da matrícula depende de mandado ou ordem judicial de cancelamento encaminhada ao RGI.</p>
               </div>
               <div>
                 <h4 className="text-white text-sm font-bold">5. Em leilão extrajudicial da Lei nº 9.514/97, o arrematante responde pelas dívidas de IPTU e condomínio?</h4>
-                <p className="text-text-muted text-xs mt-1">Depende do edital da instituição financeira. Diferente do leilão judicial, nos leilões bancários extrajudiciais é comum que o edital estipule a responsabilidade do comprador pelos débitos acumulados. Por isso a análise do edital é crucial.</p>
+                <p className="text-text-muted text-xs mt-1">Em muitos casos, sim, a depender do edital. Diferentemente da hasta pública judicial regida pelo art. 130, parágrafo único, do CTN, os editais de leilão extrajudicial costumam atribuir ao comprador parte ou a totalidade dos encargos acumulados. Além disso, imóveis retomados podem gerar taxa de ocupação de 1% ao mês ou fração até a efetiva imissão na posse (art. 37-A da Lei nº 9.514/1997, com redação da Lei nº 14.711/2023).</p>
               </div>
               <div>
-                <h4 className="text-white text-sm font-bold">6. Quem deve pagar a taxa de incêndio (CBMERJ/Funperj) do imóvel arrematado em leilão judicial?</h4>
-                <p className="text-text-muted text-xs mt-1">Por possuir natureza tributária, a taxa de incêndio anterior à data da arrematação sub-roga-se no preço da arrematação judicial, na mesma forma que o IPTU (artigo 130 do CTN).</p>
+                <h4 className="text-white text-sm font-bold">6. Quem deve pagar a taxa de incêndio (CBMERJ/FUNESBOM) do imóvel arrematado em leilão judicial?</h4>
+                <p className="text-text-muted text-xs mt-1">A taxa vinculada ao FUNESBOM (cujo regime estadual foi validado pelo STF no Tema 1.282 e na ADPF 1.029/RJ em março de 2025, ressalvada a inconstitucionalidade de taxas para emissão de certidões ligadas ao direito de petição/defesa) possui natureza tributária. Assim, débitos anteriores à arrematação judicial submetem-se à análise de sub-rogação no preço (art. 130, parágrafo único, do CTN e Tema 1.134/STJ).</p>
               </div>
               <div>
                 <h4 className="text-white text-sm font-bold">7. Como obter a baixa das penhoras averbadas na matrícula após a expedição da Carta de Arrematação?</h4>
-                <p className="text-text-muted text-xs mt-1">O advogado do arrematante peticiona no processo do leilão requerendo a expedição de Mandado de Cancelamento de Penhoras e Gravames endereçado ao Oficial do Cartório do RGI competente.</p>
+                <p className="text-text-muted text-xs mt-1">Em regra, o advogado do arrematante requer ao juízo da execução a expedição de mandado ou ofício de cancelamento das penhoras e gravames abrangidos pela arrematação, dirigido ao Oficial do Cartório de RGI competente. Constrições oriundas de outros processos podem demandar comunicação específica aos respectivos juízos.</p>
               </div>
               <div>
-                <h4 className="text-white text-sm font-bold">8. O saldo arrematado é suficiente para quitar todas as dívidas trabalhistas e cíveis do executado?</h4>
-                <p className="text-text-muted text-xs mt-1">O produto da arrematação é depositado em juízo e distribuído aos credores segundo a ordem de preferência legal. Mesmo que o valor não pague todas as dívidas do devedor, o arrematante recebe o imóvel livre dos ônus pendentes.</p>
+                <h4 className="text-white text-sm font-bold">8. Como o preço da arrematação é distribuído quando existem vários credores e dívidas?</h4>
+                <p className="text-text-muted text-xs mt-1">O produto depositado em juízo é distribuído entre os credores habilitados segundo as preferências legais aplicáveis ao caso concreto e as regras de concurso de credores (art. 908 do CPC e legislação especial pertinente), não havendo uma ordem única e universal para todos os processos. Ainda que o preço seja insuficiente para quitar todas as dívidas do executado, o tratamento dos ônus sobre o imóvel dependerá da natureza de cada crédito e do cumprimento dos requisitos legais de cientificação.</p>
               </div>
               <div>
                 <h4 className="text-white text-sm font-bold">9. O arrematante pode abater do lance o valor de dívidas de condomínio declaradas no edital?</h4>
-                <p className="text-text-muted text-xs mt-1">Não no momento do lance. O comprador deve calcular o valor da dívida previamente e abater esse montante do seu teto de lance máximo durante a disputa no leilão.</p>
+                <p className="text-text-muted text-xs mt-1">Não após a arrematação, salvo previsão expressa no edital ou decisão judicial específica. Em regra, o interessado deve estimar o passivo informado e incorporá-lo ao seu teto financeiro máximo antes de ofertar o lance.</p>
               </div>
               <div>
-                <h4 className="text-white text-sm font-bold">10. Como a assessoria jurídica do Soares Martins Advogados protege o arrematante contra cobranças indevidas pós-leilão?</h4>
-                <p className="text-text-muted text-xs mt-1">Emitimos parecer prévio de viabilidade, peticionamos no processo para obter certidões de quitação e oficiamos concessionárias e condomínios, garantindo que o cliente assuma a posse do bem 100% desonerado.</p>
+                <h4 className="text-white text-sm font-bold">10. Como funciona o ITBI na arrematação de imóvel no Rio de Janeiro?</h4>
+                <p className="text-text-muted text-xs mt-1">No Município do Rio de Janeiro, utiliza-se a alíquota geral de 3% como referência, ressalvadas hipóteses legais específicas. A apuração da base de cálculo deve considerar o Tema 1.113/STJ, os precedentes específicos sobre arrematação e a alteração do art. 38 do CTN promovida pela Lei Complementar nº 227/2026 (que permite critérios técnicos estimativos divulgados publicamente, com direito à avaliação contraditória). Não há garantia de que o preço da arrematação será aceito automaticamente em todas as situações, devendo o arrematante verificar a legislação e a prática fiscal aplicáveis.</p>
               </div>
             </div>
           </div>
@@ -1872,7 +1895,7 @@ export const getSeoBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] =>
               </Link> - Entenda como o art. 130 do CTN e a jurisprudência protegem o arrematante.
             </li>
             <li>
-              <Link to="/services/direito-imobiliario/" className="text-bronze hover:underline font-semibold">
+              <Link to="/direito-imobiliario/" className="text-bronze hover:underline font-semibold">
                 Nossos Serviços em Direito Imobiliário e Leilões
               </Link> - Conheça a assessoria jurídica completa prestada pelo escritório Soares Martins Advogados.
             </li>
@@ -1896,7 +1919,7 @@ export const getSeoBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] =>
               <li>Negociação amigável e desocupação de imóveis ocupados no Rio de Janeiro.</li>
             </ul>
             <p className="text-bronze font-bold text-sm">
-              <Link to="/contact/" className="hover:underline text-bronze">Envie uma mensagem em nosso formulário</Link> ou entre em contato direto pelo WhatsApp (21) 97954-9241 para agendar um atendimento especializado.
+              <Link to="/contato/" className="hover:underline text-bronze">Envie uma mensagem em nosso formulário</Link> ou entre em contato direto pelo WhatsApp (21) 97954-9241 para agendar um atendimento especializado.
             </p>
           </div>
 
@@ -1969,7 +1992,7 @@ export const getSeoBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] =>
             A resposta estratégica a essa questão costuma variar conforme o perfil e o objetivo de cada arrematante — seja a busca por renda de locação (tradicional ou por temporada via plataformas digitais), revenda com margem de lucro (estratégia de <em>flipping</em>), ou a conquista da moradia própria a um custo por metro quadrado mais acessível. Cada região carioca possui particularidades jurídicas, mercadológicas e condominiais que exigem análise minuciosa das regras previstas em cada edital de <strong>leilão de imóveis no Rio de Janeiro</strong>.
           </p>
 
-          <h1 className="text-white text-3xl font-serif font-bold mt-8 mb-4">Qual Bairro do Rio de Janeiro Vale Mais a Pena para Comprar Imóvel em Leilão Judicial ou Extrajudicial?</h1>
+          <h2 className="text-white text-3xl font-serif font-bold mt-8 mb-4">Qual Bairro do Rio de Janeiro Vale Mais a Pena para Comprar Imóvel em Leilão Judicial ou Extrajudicial?</h2>
 
           <p>
             Para avaliar qual localização pode ser mais vantajosa para a arrematação de um <strong>leilão de imóveis no Rio de Janeiro</strong>, é essencial examinar o mercado além do valor de avaliação inicial. Regiões da Zona Sul, como Copacabana e Botafogo, tendem a oferecer alta liquidez de locação e revenda, enquanto bairros como a Tijuca, na Zona Norte, destacam-se pela estabilidade residencial e boas margens de desconto. Por sua vez, a Barra da Tijuca e o Recreio dos Bandeirantes reúnem imóveis de maior metragem e alto padrão, demandando contudo atenção cuidadosa quanto a potenciais débitos condominiais ou taxas associativas estipuladas nos editais.
@@ -2179,7 +2202,7 @@ export const getSeoBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] =>
               <li>Atuação para baixa judicial de penhoras e hipotecas gravadas na matrícula junto ao RGI.</li>
             </ul>
             <p className="text-bronze font-bold text-sm">
-              <Link to="/contact/" className="hover:underline text-bronze">Agende uma análise jurídica estratégica</Link> ou fale com nossos advogados especialistas via WhatsApp: (21) 97954-9241.
+              <Link to="/contato/" className="hover:underline text-bronze">Agende uma análise jurídica estratégica</Link> ou fale com nossos advogados especialistas via WhatsApp: (21) 97954-9241.
             </p>
           </div>
 
@@ -2251,7 +2274,7 @@ export const getSeoBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] =>
             Enquanto a compra direta tradicional oferece a sensação de previsibilidade e posse imediata após a escritura pública, a arrematação em leilão judicial abre acesso a deságios extraordinários que variam de 30% a 50% em relação ao valor real de avaliação de mercado. No entanto, para decidir com exatidão qual caminho se alinha ao seu perfil de capital e tolerância ao tempo, é indispensável colocar na balança três pilares determinantes: <strong>riscos jurídicos, tempo/prazos de consolidação e burocracia dos procedimentos</strong>.
           </p>
 
-          <h1 className="text-white text-3xl font-serif font-bold mt-8 mb-4">Leilão Judicial ou Compra Direta no Mercado Imobiliário: Qual Opção Vale Mais a Pena para Você?</h1>
+          <h2 className="text-white text-3xl font-serif font-bold mt-8 mb-4">Leilão Judicial ou Compra Direta no Mercado Imobiliário: Qual Opção Vale Mais a Pena para Você?</h2>
 
           <p>
             A decisão entre arrematar um imóvel judicialmente ou comprá-lo via imobiliária/proprietário direto exige uma análise fria e fundamentada. A seguir, destrinchamos detalhadamente a comparação sob o prisma jurídico, econômico e prático.
@@ -2420,7 +2443,7 @@ export const getSeoBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] =>
               <li>Atuação perante os Cartórios de Imóveis (RGI) para cancelamento imediato de penhoras e hipotecas antigas.</li>
             </ul>
             <p className="text-bronze font-bold text-sm">
-              <Link to="/contact/" className="hover:underline text-bronze">Agende uma consulta com nossos especialistas em leilões</Link> ou entre em contato pelo WhatsApp: (21) 97954-9241.
+              <Link to="/contato/" className="hover:underline text-bronze">Agende uma consulta com nossos especialistas em leilões</Link> ou entre em contato pelo WhatsApp: (21) 97954-9241.
             </p>
           </div>
         </div>
@@ -2446,7 +2469,7 @@ export const getSeoBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] =>
             A resposta jurídica a esse questionamento exige um equilíbrio refinado entre o direito do condômino de fruir de sua propriedade (conforme assegurado pelo artigo 1.335, inciso I, do Código Civil) e o dever coletivo de preservar a segurança das edificações e a salubridade das instalações (artigo 1.336, inciso IV, do mesmo diploma). A seguir, analisamos minuciosamente os aspectos para a <strong>instalação de carregador de carro elétrico em condomínio</strong>, abordando as regras aplicáveis, as exigências técnicas e a orientação dos tribunais.
           </p>
 
-          <h1 className="text-white text-3xl font-serif font-bold mt-8 mb-4">Carro Elétrico no Condomínio: O Síndico ou a Convenção Podem Proibir a Instalação do Carregador na Garagem?</h1>
+          <h2 className="text-white text-3xl font-serif font-bold mt-8 mb-4">Carro Elétrico no Condomínio: O Síndico ou a Convenção Podem Proibir a Instalação do Carregador na Garagem?</h2>
 
           <p>
             A proibição pura e simples por parte do condomínio, desprovida de parecer técnico fundamentado ou laudo de inviabilidade emitido por profissional habilitado, tende a ser considerada arbitrária e abusiva perante o Judiciário. O morador possui o direito de pleitear a <strong>instalação de ponto de recarga na garagem</strong> de sua vaga, desde que preencha os requisitos de segurança, individualização do consumo e aprovação dos órgãos competentes.
@@ -2583,7 +2606,7 @@ export const getSeoBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] =>
               <li>Defesa judicial de condôminos contra vedações abusivas ou imposição de multas indevidas.</li>
             </ul>
             <p className="text-bronze font-bold text-sm">
-              <Link to="/contact/" className="hover:underline text-bronze">Agende uma análise jurídica com nossos especialistas</Link> ou entre em contato via WhatsApp: (21) 97954-9241.
+              <Link to="/contato/" className="hover:underline text-bronze">Agende uma análise jurídica com nossos especialistas</Link> ou entre em contato via WhatsApp: (21) 97954-9241.
             </p>
           </div>
 
@@ -2655,7 +2678,7 @@ export const getSeoBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] =>
             A jurisprudência brasileira e a legislação federal são categóricas ao estabelecer que proibições genéricas impostas por convenções de condomínio não podem se sobrepor às garantias legais de pessoas com deficiência ou necessidades especiais de saúde. Compreender a diferença entre animais de estimação comuns e animais com função assistencial é essencial para resguardar direitos e promover a convivência comunitária harmoniosa.
           </p>
 
-          <h1 className="text-white text-3xl font-serif font-bold mt-8 mb-4">Cão de Serviço ou Animal de Suporte Emocional no Condomínio: O Síndico Pode Proibir a Presença ou Acesso?</h1>
+          <h2 className="text-white text-3xl font-serif font-bold mt-8 mb-4">Cão de Serviço ou Animal de Suporte Emocional no Condomínio: O Síndico Pode Proibir a Presença ou Acesso?</h2>
 
           <p>
             A resposta legal é objetiva: <strong>o condomínio não pode proibir a permanência ou o livre trânsito de cães de serviço e de suporte emocional</strong> nas dependências da edificação. Tais animais exercem papel de acompanhamento terapêutico e assistencial indispensável para a autonomia e o bem-estar do seu tutor, sendo vedada qualquer discriminação ou limitação desproporcional do seu uso.
@@ -2780,7 +2803,7 @@ export const getSeoBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] =>
               <li>Mediação jurídica de conflitos para harmonização de interesses entre condôminos.</li>
             </ul>
             <p className="text-bronze font-bold text-sm">
-              <Link to="/contact/" className="hover:underline text-bronze">Agende uma análise com nossa equipe de advogados</Link> ou entre em contato pelo WhatsApp: (21) 97954-9241.
+              <Link to="/contato/" className="hover:underline text-bronze">Agende uma análise com nossa equipe de advogados</Link> ou entre em contato pelo WhatsApp: (21) 97954-9241.
             </p>
           </div>
 
@@ -2956,7 +2979,7 @@ export const getSeoBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] =>
               <li>Assessoria prestada por <strong>advogado imobiliário no Rio de Janeiro</strong> para acompanhamento das fases processuais e retomada segura da posse.</li>
             </ul>
             <p className="text-bronze font-bold text-sm">
-              <Link to="/contact/" className="hover:underline text-bronze">Agende uma consulta com nossos advogados imobiliários</Link> ou entre em contato direto pelo WhatsApp: (21) 97954-9241.
+              <Link to="/contato/" className="hover:underline text-bronze">Agende uma consulta com nossos advogados imobiliários</Link> ou entre em contato direto pelo WhatsApp: (21) 97954-9241.
             </p>
           </div>
 
@@ -3108,7 +3131,7 @@ export const getSeoBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] =>
                 <Link to="/blog/convivencia-condominios-barulho-areas-comuns/" className="text-bronze hover:underline font-bold">Convivência e Direitos de Vizinhança</Link>: solução de impasses entre moradores em edifícios residenciais.
               </li>
               <li>
-                <Link to="/contact/" className="text-bronze hover:underline font-bold">Agende uma Consulta Jurídica</Link>: fale com nossos advogados especialistas em problemas de infiltração.
+                <Link to="/contato/" className="text-bronze hover:underline font-bold">Agende uma Consulta Jurídica</Link>: fale com nossos advogados especialistas em problemas de infiltração.
               </li>
             </ul>
           </div>
@@ -3129,7 +3152,7 @@ export const getSeoBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] =>
               <li>Busca de composições amigáveis para ressarcimento de custos de reformas e pintura.</li>
             </ul>
             <p className="text-bronze font-bold text-sm">
-              <Link to="/contact/" className="hover:underline text-bronze">Entre em contato com nossa equipe jurídica</Link> ou envie uma mensagem direta pelo WhatsApp: (21) 97954-9241.
+              <Link to="/contato/" className="hover:underline text-bronze">Entre em contato com nossa equipe jurídica</Link> ou envie uma mensagem direta pelo WhatsApp: (21) 97954-9241.
             </p>
           </div>
 
@@ -3276,7 +3299,7 @@ export const getSeoBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] =>
                 <Link to="/blog/direito-imobiliario-due-diligence-compra/" className="text-bronze hover:underline font-bold">Due Diligence Imobiliária</Link>: análise de risco financeiro e jurídico de incorporadoras.
               </li>
               <li>
-                <Link to="/contact/" className="text-bronze hover:underline font-bold">Agende uma Consulta com Advogado Imobiliário no Rio de Janeiro</Link>: obtenha análise detalhada do seu contrato na planta.
+                <Link to="/contato/" className="text-bronze hover:underline font-bold">Agende uma Consulta com Advogado Imobiliário no Rio de Janeiro</Link>: obtenha análise detalhada do seu contrato na planta.
               </li>
             </ul>
           </div>
@@ -3297,7 +3320,7 @@ export const getSeoBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] =>
               <li>Defesa técnica conduzida por <strong>advogado imobiliário no Rio de Janeiro</strong> visando à reparação por danos morais pela <strong>entrega das chaves atrasada</strong>.</li>
             </ul>
             <p className="text-bronze font-bold text-sm">
-              <Link to="/contact/" className="hover:underline text-bronze">Agende uma consulta com nossos advogados imobiliários</Link> ou envie uma mensagem direta pelo WhatsApp: (21) 97954-9241.
+              <Link to="/contato/" className="hover:underline text-bronze">Agende uma consulta com nossos advogados imobiliários</Link> ou envie uma mensagem direta pelo WhatsApp: (21) 97954-9241.
             </p>
           </div>
 
@@ -3488,7 +3511,7 @@ export const getSeoBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] =>
               <li>Auditoria jurídica preventiva em contratos de fornecedores e adequação integral à LGPD.</li>
             </ul>
             <p className="text-bronze font-bold text-sm">
-              <Link to="/contact/" className="hover:underline text-bronze">Agende uma reunião presencial ou virtual com nossos especialistas</Link> ou envie uma mensagem direta pelo WhatsApp: (21) 97954-9241.
+              <Link to="/contato/" className="hover:underline text-bronze">Agende uma reunião presencial ou virtual com nossos especialistas</Link> ou envie uma mensagem direta pelo WhatsApp: (21) 97954-9241.
             </p>
           </div>
 
@@ -3741,7 +3764,7 @@ export const getSeoBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] =>
               O escritório Soares Martins Advogados oferece consultoria completa para elaboração de editais blindados, acompanhamento presencial e virtual de assembleias gerais e ajuizamento de ações anulatórias em todo o Rio de Janeiro.
             </p>
             <p className="text-bronze font-bold text-sm">
-              <Link to="/contact/" className="hover:underline text-bronze">Agende uma consulta com nossos advogados especialistas</Link> ou contate-nos diretamente pelo WhatsApp: (21) 97954-9241.
+              <Link to="/contato/" className="hover:underline text-bronze">Agende uma consulta com nossos advogados especialistas</Link> ou contate-nos diretamente pelo WhatsApp: (21) 97954-9241.
             </p>
           </div>
 
@@ -3954,7 +3977,7 @@ export const getSeoBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] =>
               O escritório Soares Martins Advogados assessora conselhos, síndicos e comissões de condôminos na elaboração de contratos de prestação de serviços para síndicos profissionais, auditoria de contas e implementação de programas de compliance condominial no Rio de Janeiro.
             </p>
             <p className="text-bronze font-bold text-sm">
-              <Link to="/contact/" className="hover:underline text-bronze">Entre em contato conosco</Link> ou envie uma mensagem direta pelo WhatsApp: (21) 97954-9241.
+              <Link to="/contato/" className="hover:underline text-bronze">Entre em contato conosco</Link> ou envie uma mensagem direta pelo WhatsApp: (21) 97954-9241.
             </p>
           </div>
 
@@ -4148,7 +4171,7 @@ export const getSeoBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] =>
               Nossa equipe em Ipanema atua com excelência na mediação de conflitos de garagem, elaboração de regulamentos específicos de estacionamento e representação de condôminos e condomínios perante a Justiça do Rio de Janeiro.
             </p>
             <p className="text-bronze font-bold text-sm">
-              <Link to="/contact/" className="hover:underline text-bronze">Consulte nossos advogados especialistas</Link> ou envie uma mensagem direta pelo WhatsApp: (21) 97954-9241.
+              <Link to="/contato/" className="hover:underline text-bronze">Consulte nossos advogados especialistas</Link> ou envie uma mensagem direta pelo WhatsApp: (21) 97954-9241.
             </p>
           </div>
 
@@ -4357,7 +4380,7 @@ export const getSeoBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] =>
               O Soares Martins Advogados auxilia síndicos, administradoras e comissões na elaboração de regulamentos internos de micromobilidade elétrica, pareceres técnicos e condução de assembleias no Rio de Janeiro.
             </p>
             <p className="text-bronze font-bold text-sm">
-              <Link to="/contact/" className="hover:underline text-bronze">Fale com nossos advogados especialistas</Link> ou contate-nos diretamente pelo WhatsApp: (21) 97954-9241.
+              <Link to="/contato/" className="hover:underline text-bronze">Fale com nossos advogados especialistas</Link> ou contate-nos diretamente pelo WhatsApp: (21) 97954-9241.
             </p>
           </div>
 
@@ -4421,9 +4444,9 @@ export const getSeoBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] =>
       image: 'https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1200&q=80',
       content: (
         <div className="space-y-6 text-justify animate-fade-in">
-          <h1 className="text-white text-3xl md:text-4xl font-serif font-bold leading-tight">
+          <h2 className="text-white text-3xl md:text-4xl font-serif font-bold leading-tight">
             Benfeitorias no Imóvel Alugado: Quais São os Direitos do Locador e do Inquilino?
-          </h1>
+          </h2>
 
           <p>
             Ao alugar um imóvel residencial ou comercial no Rio de Janeiro, é comum que o inquilino queira ou precise realizar modificações, reparos e adequações para tornar o espaço mais confortável, funcional ou adequado à sua atividade profissional. Desde a substituição de uma tubulação antiga com vazamento até a instalação de armários planejados, pisos modernos ou ar-condicionado split, as reformas trazem valorização ao bem, mas costumam ser o estopim de acalorados conflitos jurídicos ao final da locação.
@@ -4553,7 +4576,7 @@ export const getSeoBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] =>
               O escritório Soares Martins Advogados atua em Ipanema/RJ com foco na prevenção de litígios locatícios, elaboração de aditivos contratuais, notificações extrajudiciais e resolução de disputas sobre benfeitorias.
             </p>
             <p className="text-bronze font-bold text-sm">
-              <Link to="/contact/" className="hover:underline text-bronze">Agende uma consulta com nossos advogados</Link> ou entre em contato diretamente pelo WhatsApp: (21) 97954-9241.
+              <Link to="/contato/" className="hover:underline text-bronze">Agende uma consulta com nossos advogados</Link> ou entre em contato diretamente pelo WhatsApp: (21) 97954-9241.
             </p>
           </div>
 
@@ -4608,180 +4631,191 @@ export const getSeoBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] =>
     {
       id: 131,
       slug: 'estrangeiro-pode-comprar-imovel-em-leilao-no-brasil',
-      title: 'Estrangeiro pode comprar imóvel em leilão no Brasil?',
-      excerpt: 'Descubra se estrangeiro pode comprar imóvel em leilão no Brasil. Veja documentos exigidos, regras cambiais, restrições rurais e leilões judiciais e extrajudiciais.',
+      title: 'Estrangeiro Pode Comprar Imóvel em Leilão no Brasil?',
+      excerpt: 'Saiba como estrangeiros podem adquirir imóveis em leilão no Brasil, incluindo CPF, documentação, requisitos legais, câmbio e cuidados prévios.',
       readTime: `20 min ${t('blog_page.read_time_suffix') || 'de leitura'}`,
       category: 'Direito Imobiliário',
       date: '21 Ago, 2026',
       dateIso: '2026-08-21',
+      updatedIso: '2026-12-29',
       image: 'https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=1200&q=80',
       content: (
         <div className="space-y-6 text-justify animate-fade-in">
-          <h1 className="text-white text-3xl md:text-4xl font-serif font-bold leading-tight">
+          <h2 className="text-white text-3xl md:text-4xl font-serif font-bold leading-tight">
             Estrangeiro Pode Comprar Imóvel em Leilão no Brasil? Regras, Documentos e Cuidados
-          </h1>
+          </h2>
 
           <p>
-            O mercado imobiliário brasileiro tem se consolidado como um destino altamente atrativo para investidores e cidadãos internacionais. Com a valorização de capitais como o Rio de Janeiro e a oportunidade de arrematar apartamentos, coberturas, casas e imóveis comerciais com descontos de 40% a 50% sobre o valor de avaliação de mercado, os leilões judiciais e extrajudiciais despertam grande interesse de pessoas físicas e jurídicas estrangeiras.
+            O mercado imobiliário brasileiro desperta interesse crescente de investidores e cidadãos estrangeiros, inclusive em capitais como o Rio de Janeiro. Em leilões judiciais e extrajudiciais, é possível encontrar oportunidades abaixo do valor de avaliação ou de mercado — embora não exista garantia de desconto fixo nem de rentabilidade —, exigindo avaliação jurídica, fiscal e financeira criteriosa antes de qualquer lance.
           </p>
 
           <p>
-            No entanto, investir em leilões no Brasil a partir do exterior exige o cumprimento de regras regulatórias, fiscais e cambiais específicas. Muitos investidores têm dúvidas sobre a necessidade de residir no país, os documentos exigidos pela Receita Federal, as distinções entre leilões judiciais e extrajudiciais e, principalmente, as restrições territoriais aplicáveis a imóveis rurais em comparação com imóveis urbanos. Neste guia completo, explicamos passo a passo todos os requisitos legais.
+            Participar de leilões no Brasil a partir do exterior requer observância de normas migratórias, civis, fiscais, registrais e cambiais específicas. Entre os pontos centrais estão a inscrição no CPF, a diferença entre leilões judiciais e extrajudiciais, os limites aplicáveis a imóveis rurais e regimes patrimoniais especiais, bem como o tratamento cambial e tributário da operação. Neste guia, apresentamos os principais requisitos e cuidados legais.
           </p>
 
           <h2 className="text-white text-2xl font-serif mt-6">Quem é considerado estrangeiro perante a legislação brasileira?</h2>
           <p>
-            Para fins imobiliários, cambiais e tributários, a legislação brasileira divide os adquirentes internacionais em quatro categorias principais:
+            Para fins imobiliários, cambiais e tributários, a análise jurídica costuma distinguir quatro categorias principais de adquirentes internacionais:
           </p>
 
           <ul className="list-disc pl-5 space-y-3 text-text-muted text-sm">
             <li>
-              <strong>Pessoa Física Estrangeira Não Residente:</strong> Cidadão de outra nacionalidade que reside no exterior e não possui domicílio fiscal ou visto permanente no Brasil. Pode adquirir imóveis urbanos livremente, desde que inscrito no CPF;
+              <strong>Pessoa Física Estrangeira Não Residente:</strong> Cidadão de outra nacionalidade que reside no exterior e não possui residência fiscal no Brasil. Em regra, pode adquirir imóveis urbanos (observados eventuais regimes jurídicos especiais), desde que inscrito no CPF e cumpridas as exigências do edital e dos órgãos competentes;
             </li>
             <li>
-              <strong>Pessoa Física Estrangeira Residente no Brasil:</strong> Cidadão estrangeiro que reside legalmente no território nacional, titular de Carteira de Registro Nacional Migratório (CRNM/RNM) e visto temporário ou permanente;
+              <strong>Pessoa Física Estrangeira Residente no Brasil:</strong> Cidadão estrangeiro com residência legal no território nacional, titular de Carteira de Registro Nacional Migratório (CRNM) vinculada à respectiva autorização de residência (temporária ou por prazo indeterminado);
             </li>
             <li>
-              <strong>Pessoa Jurídica Estrangeira:</strong> Sociedade ou empresa legalmente constituída, registrada e com sede social fora do território brasileiro;
+              <strong>Pessoa Jurídica Estrangeira:</strong> Sociedade ou entidade constituída e sediada fora do território brasileiro, sujeita a inscrição fiscal específica (CNPJ) e exigências societárias e de representação no país;
             </li>
             <li>
-              <strong>Pessoa Jurídica Brasileira Equiparada a Estrangeira:</strong> Empresa constituída sob as leis brasileiras, mas cujo capital social pertença, direta ou indiretamente, em sua maioria, a pessoas físicas ou jurídicas estrangeiras não residentes no país (Art. 1º, § 1º da Lei nº 5.709/1971).
+              <strong>Pessoa Jurídica Brasileira Equiparada a Estrangeira:</strong> Empresa constituída sob as leis brasileiras cujo capital social pertença, direta ou indiretamente, em sua maioria, a pessoas físicas ou jurídicas estrangeiras residentes ou sediadas no exterior (art. 1º, § 1º, da Lei nº 5.709/1971), relevante sobretudo na avaliação de imóveis rurais.
             </li>
           </ul>
 
-          <h2 className="text-white text-2xl font-serif mt-6">Quais documentos são indispensáveis para o estrangeiro participar de leilões?</h2>
+          <h2 className="text-white text-2xl font-serif mt-6">Quais documentos costumam ser exigidos para o estrangeiro participar de leilões?</h2>
           <p>
-            A participação em leilões no Brasil é aberta e democrática, mas requer a regularização documental prévia junto aos órgãos públicos e plataformas de leilão:
+            A participação em leilões no Brasil depende do atendimento prévio das exigências fiscais, documentais e de habilitação estabelecidas pela legislação e pelo edital de cada certame:
           </p>
 
           <div className="bg-white/5 p-6 rounded-2xl border border-white/10 space-y-4 my-6">
             <div>
               <h3 className="text-white font-serif font-bold text-base mb-1">1. Inscrição no CPF (Cadastro de Pessoas Físicas):</h3>
               <p className="text-text-muted text-sm">
-                O CPF é o documento fiscal <strong>obrigatório e indispensável</strong> para qualquer operação imobiliária no Brasil. Estrangeiros que residem no exterior podem emitir o CPF diretamente através da rede consular brasileira em seu país de origem ou online pelo portal oficial da Receita Federal do Brasil (RFB).
+                O CPF é indispensável para a prática de atos imobiliários no Brasil. Para estrangeiros residentes no exterior, o procedimento geral previsto pela Receita Federal (IN RFB nº 2.172/2024) e pela rede consular brasileira (como o sistema <em>e-Consular</em>) envolve o preenchimento prévio do formulário eletrônico (FCPF) e a apresentação presencial ou conferência documental junto à repartição consular competente, observadas eventuais exceções ou convênios específicos. Portanto, <strong>não se deve presumir que a inscrição será necessariamente concluída de forma inteiramente online</strong>; recomenda-se consultar o consulado brasileiro da jurisdição com antecedência.
               </p>
             </div>
             <div className="border-t border-white/10 pt-3">
               <h3 className="text-white font-serif font-bold text-base mb-1">2. Documento de Identificação e Passaporte:</h3>
               <p className="text-text-muted text-sm">
-                Apresentação de passaporte válido emitido pelo país de cidadania ou da CRNM/RNM no caso de residentes no Brasil.
+                Apresentação de passaporte válido emitido pelo país de nacionalidade ou da CRNM no caso de residentes no Brasil, além de eventuais documentos adicionais exigidos pelo leiloeiro ou cartório.
               </p>
             </div>
             <div className="border-t border-white/10 pt-3">
-              <h3 className="text-white font-serif font-bold text-base mb-1">3. Certidão de Estado Civil e Outorga Uxória:</h3>
+              <h3 className="text-white font-serif font-bold text-base mb-1">3. Certidão de Estado Civil e Eventual Anuência Conjugal:</h3>
               <p className="text-text-muted text-sm">
-                Se casado, é necessária a apresentação da certidão de casamento. Documentos estrangeiros devem conter o <strong>Apostilamento de Haia</strong> (ou legalização consular) e tradução juramentada por tradutor público juramentado no Brasil. Caso o regime de bens exija, o cônjuge também deve possuir CPF e anuir formalmente.
+                Conforme o estado civil e o regime de bens aplicável, podem ser exigidas certidão de casamento e eventual outorga ou anuência do cônjuge (que, se necessário à prática do ato no Brasil, também precisará de inscrição no CPF). Documentos emitidos no exterior, em regra, exigem <strong>Apostilamento de Haia</strong> (ou legalização consular, quando o país não for signatário), tradução por tradutor público juramentado no Brasil e registro em Cartório de Títulos e Documentos para produção de efeitos perante terceiros.
               </p>
             </div>
             <div className="border-t border-white/10 pt-3">
               <h3 className="text-white font-serif font-bold text-base mb-1">4. Procuração Pública com Poderes Específicos:</h3>
               <p className="text-text-muted text-sm">
-                Caso o investidor não esteja fisicamente no Brasil para assinar os autos ou interagir com o leiloeiro, é fundamental outorgar uma <strong>procuração pública a um advogado imobiliário brasileiro</strong> com poderes especiais para ofertar lances, assinar auto de arrematação, pagar guias judiciais e receber a posse do imóvel.
+                Quando o investidor não estiver fisicamente no Brasil para assinar documentos ou praticar atos perante o leiloeiro, juízo ou cartórios, é recomendável outorgar <strong>procuração pública com poderes específicos</strong> a representante habilitado no país — e, para atos judiciais, a advogado regularmente inscrito na OAB — prevendo poderes adequados para ofertar lances, assinar auto ou escritura, recolher guias e adotar as providências de registro e posse.
               </p>
             </div>
             <div className="border-t border-white/10 pt-3">
               <h3 className="text-white font-serif font-bold text-base mb-1">5. Cadastro e Habilitação na Plataforma do Leiloeiro:</h3>
               <p className="text-text-muted text-sm">
-                Habilitação prévia no site oficial do leiloeiro público credenciado perante a Junta Comercial (como a JUCERJA no Rio de Janeiro), enviando os documentos com antecedência mínima de 48 a 72 horas úteis antes do leilão.
+                Habilitação prévia junto ao leiloeiro público oficial matriculado na Junta Comercial competente (como a JUCERJA no Rio de Janeiro), respeitando os prazos e documentos exigidos no edital (frequentemente solicitados com antecedência de 48 a 72 horas úteis, podendo variar conforme a plataforma).
               </p>
             </div>
           </div>
 
           <h2 className="text-white text-2xl font-serif mt-6">Diferenças entre Leilão Judicial e Extrajudicial para o investidor estrangeiro</h2>
           <p>
-            O investidor internacional pode disputar oportunidades tanto na esfera judicial quanto na extrajudicial, compreendendo os ritos de cada modalidade:
+            O investidor estrangeiro pode participar tanto de leilões judiciais quanto de leilões extrajudiciais, desde que observe as regras específicas de cada procedimento:
           </p>
 
           <ul className="list-disc pl-5 space-y-3 text-text-muted text-sm">
             <li>
-              <strong>Leilão Judicial (Código de Processo Civil):</strong> Decorre de processos executivos na Justiça Estadual ou Federal (cobrança de dívidas cíveis, trabalhistas, execuções fiscais ou débitos de condomínio). O leilão é conduzido sob a fiscalização direta de um juiz togado. Após a homologação e o pagamento do preço e da comissão do leiloeiro (5%), o juízo expede a <strong>Carta de Arrematação</strong> e o <strong>Mandado de Imissão na Posse</strong>, determinando o cancelamento de penhoras e hipotecas anteriores na matrícula imobiliária;
+              <strong>Leilão Judicial (Código de Processo Civil):</strong> Resulta de processos executivos na Justiça Estadual, Federal ou do Trabalho (como cobrança de dívidas cíveis, trabalhistas, fiscais ou condominiais), sob condução do juízo competente. Nos termos do art. 884, parágrafo único, do CPC e do Decreto nº 21.981/1932, a comissão do leiloeiro é paga conforme fixado em lei, no edital ou arbitrado pelo juiz — no leilão judicial costuma observar o parâmetro de 5%, mas <strong>não se trata de percentual invariável em todas as modalidades ou hipóteses</strong>. Após o aperfeiçoamento da arrematação e o recolhimento das verbas devidas, expede-se a <strong>Carta de Arrematação</strong> (ou ordem de registro) e pode ser requerida a imissão na posse, além do cancelamento registral dos gravames abrangidos pela arrematação;
             </li>
             <li>
-              <strong>Leilão Extrajudicial (Lei nº 9.514/1997 e Dec.-Lei nº 70/1966):</strong> Ocorre fora do âmbito judicial, decorrente da inadimplência de financiamentos bancários com alienação fiduciária em garantia. A instituição financeira consolida a propriedade em cartório e leva o bem a leilão público. A formalização é feita por Escritura Pública de Compra e Venda ou Escritura de Arrematação lavrada em Cartório de Notas e registrada no Cartório de Registro de Imóveis (RGI).
+              <strong>Leilão Extrajudicial (Lei nº 9.514/1997 e Lei nº 14.711/2023):</strong> Ocorre fora do Judiciário em razão de inadimplência contratual garantida por alienação fiduciária de imóvel (Lei nº 9.514/1997, com as alterações da Lei nº 14.711/2023) ou por hipoteca executada extrajudicialmente (conforme o rito instituído pelo <strong>art. 9º da Lei nº 14.711/2023</strong>). Ressalta-se que o antigo rito extrajudicial do Capítulo III (arts. 29 a 41) do <strong>Decreto-Lei nº 70/1966 foi expressamente revogado</strong> pelo art. 18, inciso I, da Lei nº 14.711/2023, não vigorando mais como procedimento atual. Na esfera extrajudicial, a formalização se dá por instrumento ou escritura pública e registro no Cartório de Registro de Imóveis (RGI), observando-se com atenção as regras do edital quanto a comissão, encargos, débitos anteriores e desocupação.
             </li>
           </ul>
 
-          <h2 className="text-white text-2xl font-serif mt-6">Restrições para Imóveis Rurais versus Plena Liberdade para Imóveis Urbanos</h2>
+          <h2 className="text-white text-2xl font-serif mt-6">Imóveis Urbanos, Imóveis Rurais e Regimes Jurídicos Especiais</h2>
           <p>
-            É essencial esclarecer uma das maiores fontes de confusão entre investidores internacionais: a <strong>diferença de tratamento legal entre imóveis rurais e urbanos no Brasil</strong>.
+            A legislação brasileira estabelece distinções relevantes entre <strong>imóveis urbanos, imóveis rurais e áreas submetidas a regimes patrimoniais ou estratégicos especiais</strong>:
           </p>
 
           <div className="bg-white/5 p-6 rounded-2xl border border-white/10 space-y-4 my-6">
             <div>
-              <h3 className="text-bronze font-serif font-bold text-base mb-1">Imóveis Urbanos: Liberdade Plena e Irrestrita</h3>
+              <h3 className="text-bronze font-serif font-bold text-base mb-1">Imóveis Urbanos: Regra Geral de Acesso e Ressalvas Especiais</h3>
               <p className="text-text-muted text-sm">
-                Para a aquisição de <strong>imóveis situados em zonas urbanas</strong> (como apartamentos residenciais, coberturas, casas, salas comerciais, galpões e terrenos na capital do Rio de Janeiro e outras cidades), <strong>NÃO EXISTE QUALQUER RESTRIÇÃO LEGAL DE NACIONALIDADE</strong>. O estrangeiro (residente ou não) pode arrematar quantos imóveis desejar, sem limite de metragem, sem necessidade de autorização prévia de ministérios ou do INCRA.
+                Como regra geral, a aquisição de <strong>imóveis urbanos</strong> (apartamentos, casas, salas comerciais, galpões e terrenos urbanos) por estrangeiros residentes ou não residentes <strong>não se submete às restrições de área da Lei nº 5.709/1971</strong>. Ainda assim, não se trata de liberdade absoluta em qualquer circunstância: é indispensável verificar se o imóvel está submetido a <strong>regimes jurídicos especiais</strong>, como terrenos de marinha e acrescidos (sujeitos a aforamento, ocupação e administração patrimonial federal pela Secretaria do Patrimônio da União — SPU), bens públicos, áreas de segurança nacional ou imóveis localizados em <strong>faixa de fronteira</strong> (Lei nº 6.634/1979).
               </p>
             </div>
             <div className="border-t border-white/10 pt-3">
-              <h3 className="text-red-400 font-serif font-bold text-base mb-1">Imóveis Rurais: Restrições Severas (Lei nº 5.709/1971)</h3>
+              <h3 className="text-red-400 font-serif font-bold text-base mb-1">Imóveis Rurais e Faixa de Fronteira (Lei nº 5.709/1971 e Lei nº 6.634/1979)</h3>
               <p className="text-text-muted text-sm">
-                A compra ou arrematação de <strong>terras e imóveis rurais</strong> por estrangeiros sujeita-se a rigorosos limites de módulos de exploração indefinida (MEI), aprovação obrigatória do INCRA e/ou do Congresso Nacional para áreas extensas, e vedação absoluta em Faixas de Fronteira (150 km das fronteiras nacionais) sem o aval do Conselho de Defesa Nacional.
+                A aquisição ou arrematação de <strong>imóveis rurais</strong> por estrangeiros (bem como por pessoas jurídicas brasileiras equiparadas a estrangeiras) sofre restrições rigorosas relacionadas a módulos de exploração indefinida (MEI), percentuais máximos por município, exigências de residência ou aprovação do INCRA e, em determinados casos, do Congresso Nacional. Além disso, imóveis situados em <strong>faixa de fronteira</strong> (até 150 km da linha divisória terrestre nacional) demandam observância das restrições específicas da Lei nº 6.634/1979 e eventual assentimento prévio do Conselho de Defesa Nacional, inclusive em áreas urbanas quando aplicável.
               </p>
             </div>
           </div>
 
           <h2 className="text-white text-2xl font-serif mt-6">Operações de Câmbio, Envio de Recursos e Comprovação de Origem</h2>
           <p>
-            Para efetuar o pagamento da arrematação no Brasil, os recursos financeiros do exterior devem ingressar regularmente no sistema bancário nacional:
+            Para efetuar o pagamento de uma arrematação no Brasil, os recursos oriundos do exterior devem ingressar por canais formais autorizados pelo Banco Central do Brasil, observando-se as normas de prevenção à lavagem de dinheiro e comprovação de origem lícita:
           </p>
           <p>
-            A remessa internacional é processada mediante contrato de câmbio registrado junto ao <strong>Banco Central do Brasil (BACEN)</strong>, transferindo-se moeda estrangeira (Dólar, Euro, Libra etc.) para Reais (BRL). Os fundos podem ser direcionados para uma conta bancária de não residente (conta CC5) mantida no Brasil em nome do investidor ou remetidos diretamente à conta de depósito judicial vinculado ao processo de leilão, mediante a respectiva comprovação da origem lícita dos recursos.
+            Sob o marco cambial vigente (<strong>Lei nº 14.286/2021</strong> e <strong>Resolução BCB nº 277/2022</strong>), a operação é cursada por meio de instituição autorizada a operar no mercado de câmbio, com identificação da natureza da remessa e conversão da moeda estrangeira em reais (BRL). Conforme a estrutura do pagamento e as políticas da instituição financeira ou do juízo, os recursos podem transitar por <strong>conta de não residente em reais (CNR)</strong> — terminologia que substituiu a antiga referência à chamada "conta CC5" — ou ser liquidados diretamente para a conta vinculada ao pagamento da arrematação, <strong>não sendo a abertura de uma conta bancária específica no Brasil um requisito universal</strong> para toda e qualquer hipótese.
           </p>
 
+          <h2 className="text-white text-2xl font-serif mt-6">Aquisição de Imóvel, Autorização de Residência e Naturalização: Não Confunda</h2>
+          <p>
+            É fundamental diferenciar três institutos jurídicos distintos:
+          </p>
+          <ul className="list-disc pl-5 space-y-2 text-text-muted text-sm">
+            <li><strong>Aquisição imobiliária:</strong> confere direitos patrimoniais sobre o imóvel (mediante registro no RGI), mas <strong>não concede automaticamente</strong> visto, autorização de residência ou cidadania brasileira;</li>
+            <li><strong>Autorização de residência por investimento imobiliário:</strong> prevista na <strong>Resolução Normativa CNIg nº 36/2018</strong> (com a alteração/disciplina da <strong>RN CNIg/MJSP nº 46</strong>), permite requerer autorização de residência <strong>temporária</strong> (em regra por até 4 anos, passível de conversão para prazo indeterminado se atendidos os requisitos legais, incluindo manutenção do investimento e estada mínima periódica no Brasil), para aquisições de imóveis urbanos com recursos externos a partir de R$ 1.000.000,00 (ou R$ 700.000,00 nas regiões Norte e Nordeste), sujeita a análise formal e aprovação das autoridades migratórias;</li>
+            <li><strong>Naturalização (cidadania):</strong> instituto autônomo regido pela Lei de Migração (Lei nº 13.445/2017), que exige residência prévia no Brasil, capacidade civil, conhecimento da língua portuguesa e demais requisitos legais próprios.</li>
+          </ul>
+
           <div className="bg-white/5 p-6 rounded-2xl border border-white/10 my-6">
-            <h3 className="text-white text-lg font-serif font-bold mb-3">Quadro de Dicas para Estrangeiros Investirem com Segurança em Leilões</h3>
+            <h3 className="text-white text-lg font-serif font-bold mb-3">Quadro de Dicas Práticas para Estrangeiros Avaliarem Leilões no Brasil</h3>
             <ul className="list-disc pl-5 space-y-2 text-text-muted text-sm">
-              <li><strong>Obtenha o CPF com antecedência:</strong> Inicie a emissão do CPF no consulado semanas antes da data do leilão;</li>
-              <li><strong>Realize uma Due Diligence Imobiliária Completa:</strong> Contrate advogados locais para auditar a matrícula no RGI, débitos de IPTU, taxa de condomínio e processos judiciais do executado;</li>
-              <li><strong>Planeje o fluxo de fechamento de câmbio:</strong> Os prazos judiciais para depósito do valor arrematado são curtos (normalmente de 24 horas a 3 dias úteis);</li>
-              <li><strong>Constitua procurador com poderes expressos:</strong> Garanta que a procuração pública preveja representação perante tribunais, leiloeiros e cartórios de registro de imóveis;</li>
-              <li><strong>Calcule os custos tributários e cartorários:</strong> Provisione os valores de ITBI (Imposto de Transmissão de Bens Imóveis), custas judiciais/cartorárias e emolumentos de RGI.</li>
+              <li><strong>Planeje a inscrição no CPF com antecedência:</strong> Consulte as orientações da Receita Federal e do consulado brasileiro da sua jurisdição semanas antes da data do leilão;</li>
+              <li><strong>Realize Due Diligence jurídica independente:</strong> Audite a matrícula no RGI, regimes especiais (como SPU ou faixa de fronteira), edital, processos vinculados e eventuais débitos de IPTU e condomínio;</li>
+              <li><strong>Organize o cronograma cambial:</strong> Os prazos para depósito do lance e pagamento de custas costumam ser curtos (frequentemente de 24 horas a poucos dias úteis, conforme o edital);</li>
+              <li><strong>Verifique poderes de representação e apostilamento:</strong> Certifique-se de que procurações e certidões estrangeiras atendam às exigências de apostilamento/legalização e tradução juramentada;</li>
+              <li><strong>Provisione custos totais de aquisição:</strong> Considere ITBI (no Município do RJ, alíquota geral de referência de 3%, ressalvadas hipóteses específicas), comissão de leiloeiro conforme a modalidade e o edital, emolumentos de registro, eventuais encargos condominiais, reformas e custos de desocupação.</li>
             </ul>
           </div>
 
           <div className="bg-red-500/10 p-6 rounded-2xl border border-red-500/20 my-6">
             <h3 className="text-red-400 text-lg font-serif font-bold mb-3">Erros Comuns de Investidores Internacionais</h3>
             <ul className="list-disc pl-5 space-y-2 text-text-muted text-sm">
-              <li><strong>Dar lances sem ter o CPF ativo:</strong> A arrematação é sumariamente anulada se o proponente não estiver regularmente inscrito na Receita Federal;</li>
-              <li><strong>Ignorar os prazos peremptórios de pagamento:</strong> Deixar de honrar o lance no prazo judicial gera multa de 20%, perda da caução e penalidade de inidoneidade;</li>
-              <li><strong>Supor que dívidas de condomínio somem automaticamente:</strong> Não analisar o edital quanto à responsabilidade pelo passivo condominial propter rem;</li>
-              <li><strong>Usar procurações particulares sem apostilamento:</strong> Procurações do exterior sem o selo da Convenção de Haia e tradução juramentada não têm validade em tribunais brasileiros.</li>
+              <li><strong>Dar lances sem CPF regular:</strong> A ausência de documentação fiscal válida pode impedir a habilitação, a lavratura do auto ou o registro da aquisição;</li>
+              <li><strong>Confundir as penalidades por inadimplemento do lance no CPC:</strong> No leilão judicial, o não pagamento do preço pelo arrematante à vista sujeita-o à <strong>perda da caução</strong> e proibição de participar de novo leilão (<strong>art. 897 do CPC</strong>, que não prevê multa de 20%). Já no pagamento parcelado, o atraso atrai <strong>multa de 10%</strong> sobre a soma da parcela inadimplida e das parcelas vincendas, além da opção de resolução ou execução (<strong>art. 895, §§ 4º e 5º, do CPC</strong>). A multa de <strong>até 20%</strong> do valor atualizado do bem aplica-se à suscitação infundada de vícios para tentar desistir da arrematação, caracterizada como ato atentatório à dignidade da justiça (<strong>art. 903, § 6º, do CPC</strong>);</li>
+              <li><strong>Supor que débitos anteriores sempre se extinguem:</strong> É indispensável ler o edital e distinguir leilão judicial de extrajudicial, bem como créditos tributários de débitos condominiais;</li>
+              <li><strong>Utilizar procurações ou documentos estrangeiros sem formalidades legais:</strong> A falta de Apostila de Haia (ou legalização) e tradução juramentada pode obstar a aceitação documental em juízo ou no RGI.</li>
             </ul>
           </div>
 
           <div className="border-t border-white/5 my-8 pt-6">
             <h4 className="text-white font-serif font-bold text-lg mb-3">Links Úteis e Serviços Relacionados</h4>
             <p className="text-text-muted text-sm mb-4">
-              Explore nossos conteúdos e serviços especializados em assessoria de leilões imobiliários no Rio de Janeiro:
+              Explore nossos conteúdos e serviços especializados em assessoria imobiliária e leilões no Rio de Janeiro:
             </p>
             <ul className="list-disc pl-5 space-y-2 text-sm text-text-muted">
               <li>
-                <Link to="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/" className="text-bronze hover:underline font-bold">Assessoria em Leilões Judiciais de Imóveis no RJ</Link>: auditoria preventiva e suporte completo até a posse.
+                <Link to="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/" className="text-bronze hover:underline font-bold">Assessoria em Leilões Judiciais de Imóveis no RJ</Link>: auditoria preventiva e acompanhamento jurídico em arrematações.
               </li>
               <li>
-                <Link to="/blog/como-analisar-imovel-em-leilao-antes-de-dar-um-lance-guia-completo/" className="text-bronze hover:underline font-bold">Como Analisar um Imóvel em Leilão Antes do Lance</Link>: checklist prático de Due Diligence.
+                <Link to="/blog/como-analisar-imovel-em-leilao-antes-de-dar-um-lance-guia-completo/" className="text-bronze hover:underline font-bold">Como Analisar um Imóvel em Leilão Antes do Lance</Link>: roteiro prático de Due Diligence.
               </li>
               <li>
-                <Link to="/blog/quais-dividas-acompanham-imovel-adquirido-em-leilao/" className="text-bronze hover:underline font-bold">Quais Dívidas Acompanham o Imóvel de Leilão?</Link>: regras de IPTU, condomínio e hipotecas.
+                <Link to="/blog/quais-dividas-acompanham-imovel-adquirido-em-leilao/" className="text-bronze hover:underline font-bold">Quais Dívidas Acompanham o Imóvel de Leilão?</Link>: análise de IPTU, condomínio, hipotecas e contas de consumo.
               </li>
               <li>
-                <Link to="/direito-imobiliario/" className="text-bronze hover:underline font-bold">Serviços em Direito Imobiliário Internacional</Link>: representação de investidores não residentes no Brasil.
+                <Link to="/direito-imobiliario/" className="text-bronze hover:underline font-bold">Serviços em Direito Imobiliário Internacional</Link>: assessoria para investidores não residentes no Brasil.
               </li>
             </ul>
           </div>
 
           <p className="mt-6">
-            A aquisição de imóveis urbanos em leilões no Brasil por estrangeiros é um procedimento totalmente legal, seguro e altamente rentável, desde que respaldado por auditoria jurídica especializada e assessoria local qualificada.
+            Em síntese, a participação de estrangeiros em leilões de imóveis urbanos no Brasil é juridicamente viável quando observados os requisitos legais, documentais, cambiais e tributários aplicáveis — mas envolve riscos jurídicos, operacionais e de mercado que exigem avaliação individualizada e não comportam promessas de segurança absoluta ou de rentabilidade.
           </p>
 
           <div className="bg-white/5 p-6 rounded-2xl border border-white/10 mt-8">
-            <h3 className="text-white text-lg font-serif mb-4">Assessoria Jurídica Internacional para Investimento em Leilões no RJ</h3>
+            <h3 className="text-white text-lg font-serif mb-4">Assessoria Jurídica para Estrangeiros em Leilões no Rio de Janeiro</h3>
             <p className="text-text-muted text-sm mb-4">
-              O Soares Martins Advogados presta assessoria completa para investidores estrangeiros, fundos e não residentes que buscam arrematar imóveis no Rio de Janeiro: emissão de CPF, Due Diligence, representação em lances, regularização cambial e imissão na posse.
+              O Soares Martins Advogados auxilia investidores estrangeiros e não residentes na análise jurídica de leilões no Rio de Janeiro, abrangendo orientação sobre documentação e CPF, due diligence de imóveis e editais, representação contratada em atos cabíveis, acompanhamento registral e coordenação junto a instituições financeiras e despachantes quando aplicável.
             </p>
             <p className="text-bronze font-bold text-sm">
-              <Link to="/contact/" className="hover:underline text-bronze">Agende uma conferência internacional</Link> ou fale com nossa equipe via WhatsApp: (21) 97954-9241.
+              <Link to="/contato/" className="hover:underline text-bronze">Agende uma consulta</Link> ou fale com nossa equipe via WhatsApp: (21) 97954-9241.
             </p>
           </div>
 
@@ -4790,43 +4824,43 @@ export const getSeoBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] =>
             <div className="space-y-4">
               <div>
                 <h4 className="text-white text-sm font-bold">1. É obrigatório residir no Brasil para arrematar um imóvel em leilão?</h4>
-                <p className="text-text-muted text-xs mt-1">Não. O estrangeiro que reside no exterior (não residente) pode participar e arrematar imóveis urbanos em leilões no Brasil, necessitando apenas de CPF válido e de procurador constituído no país.</p>
+                <p className="text-text-muted text-xs mt-1">Não necessariamente. O estrangeiro não residente pode adquirir imóveis urbanos em leilão no Brasil desde que atenda às exigências fiscais (como CPF válido), documentais, de representação (quando aplicável) e do edital, respeitados eventuais regimes especiais como terrenos de marinha e faixa de fronteira.</p>
               </div>
               <div>
                 <h4 className="text-white text-sm font-bold">2. Como um estrangeiro pode obter o CPF brasileiro estando no exterior?</h4>
-                <p className="text-text-muted text-xs mt-1">O CPF pode ser solicitado presencialmente ou por agendamento nos consulados ou embaixadas do Brasil no exterior, ou diretamente pelo formulário online para não residentes no portal da Receita Federal.</p>
+                <p className="text-text-muted text-xs mt-1">Conforme a orientação oficial da Receita Federal (IN RFB nº 2.172/2024) e da rede consular brasileira, a regra geral para residentes no exterior envolve o preenchimento prévio do formulário eletrônico (FCPF) e a finalização/conferência documental junto ao consulado ou embaixada do Brasil, não se tratando de procedimento necessariamente concluído de forma inteiramente online.</p>
               </div>
               <div>
-                <h4 className="text-white text-sm font-bold">3. Existe limite na quantidade de apartamentos ou casas urbanas que um estrangeiro pode comprar?</h4>
-                <p className="text-text-muted text-xs mt-1">Não. Não há limite quantitativo ou de metragem para a aquisição de imóveis urbanos por estrangeiros no Brasil.</p>
+                <h4 className="text-white text-sm font-bold">3. Existe restrição para imóveis urbanos adquiridos por estrangeiros?</h4>
+                <p className="text-text-muted text-xs mt-1">Como regra geral, imóveis urbanos não estão sujeitos aos limites de área da Lei nº 5.709/1971 aplicáveis a imóveis rurais. Contudo, é indispensável verificar incidência de regimes especiais, como imóveis em faixa de fronteira (Lei nº 6.634/1979), terrenos de marinha ou outros bens sob administração patrimonial federal (SPU).</p>
               </div>
               <div>
                 <h4 className="text-white text-sm font-bold">4. Estrangeiros podem comprar imóveis rurais em leilão no Brasil?</h4>
-                <p className="text-text-muted text-xs mt-1">Apenas com severas restrições previstas na Lei nº 5.709/1971, respeitados limites de módulos fiscais (MEI) e autorização prévia do INCRA e/ou do Congresso Nacional, sendo vedado em faixas de fronteira sem autorização de defesa.</p>
+                <p className="text-text-muted text-xs mt-1">A aquisição de imóveis rurais por estrangeiros (e empresas brasileiras equiparadas) está sujeita às restrições da Lei nº 5.709/1971, incluindo limites dimensionais, requisitos de autorização do INCRA e, em certos casos, do Congresso Nacional, além de regras específicas para faixa de fronteira (Lei nº 6.634/1979).</p>
               </div>
               <div>
                 <h4 className="text-white text-sm font-bold">5. O arrematante estrangeiro precisa de um advogado no Brasil?</h4>
-                <p className="text-text-muted text-xs mt-1">Embora a habilitação técnica no leiloeiro possa ser feita pelo próprio titular, a assistência jurídica de um advogado imobiliário é indispensável para auditar o processo judicial, verificar a ausência de recursos pendentes, providenciar a transferência cambial e conduzir a desocupação do imóvel.</p>
+                <p className="text-text-muted text-xs mt-1">A simples habilitação técnica em plataforma de leiloeiro pode ser feita pelo interessado, quando permitido pelo edital. Entretanto, a assessoria jurídica especializada é altamente recomendável para auditar o processo, o edital, a matrícula e os regimes especiais, além de ser obrigatória para a prática de atos privativos da advocacia em juízo (como pedidos de imissão na posse e defesas processuais).</p>
               </div>
               <div>
                 <h4 className="text-white text-sm font-bold">6. Como é feita a transferência do dinheiro do exterior para pagar a arrematação?</h4>
-                <p className="text-text-muted text-xs mt-1">Por meio de transferência bancária internacional (SWIFT/IBAN) com fechamento de contrato de câmbio registrado no Banco Central (BACEN), convertendo os valores em Reais para a conta judicial ou bancária indicada.</p>
+                <p className="text-text-muted text-xs mt-1">Por meio de instituição autorizada a operar no mercado de câmbio sob a Lei nº 14.286/2021 e a Resolução BCB nº 277/2022, com conversão para reais e comprovação de origem lícita. O uso de conta de não residente em reais (CNR — denominação que substituiu a antiga referência à "conta CC5") pode ocorrer conforme a estrutura do pagamento, mas não constitui requisito universal para todas as operações.</p>
               </div>
               <div>
-                <h4 className="text-white text-sm font-bold">7. Quais são os impostos cobrados na arrematação de um imóvel por estrangeiro?</h4>
-                <p className="text-text-muted text-xs mt-1">O principal imposto é o ITBI (Imposto de Transmissão de Bens Imóveis), tributo municipal com alíquota que varia normalmente de 2% a 3% sobre o valor da transação, além das custas de registro no RGI e comissão do leiloeiro (5%).</p>
+                <h4 className="text-white text-sm font-bold">7. Quais tributos e custos principais incidem na arrematação?</h4>
+                <p className="text-text-muted text-xs mt-1">Além do preço do lance, deve-se considerar o ITBI (no Município do RJ, alíquota geral de referência de 3%, ressalvadas hipóteses específicas; a base de cálculo envolve o Tema 1.113/STJ, precedentes sobre arrematação e a alteração do art. 38 do CTN pela LC nº 227/2026, não havendo garantia automática de aceitação do preço arrematado em todo caso), emolumentos de registro no RGI e a comissão do leiloeiro conforme a modalidade e o edital (em leilões judiciais, em regra 5% nos termos do art. 884, par. único, do CPC e do Dec. 21.981/1932, sem ser invariável em todas as hipóteses).</p>
               </div>
               <div>
-                <h4 className="text-white text-sm font-bold">8. Comprar imóvel em leilão no Brasil concede visto permanente ou cidadania ao estrangeiro?</h4>
-                <p className="text-text-muted text-xs mt-1">Investimentos imobiliários no Brasil a partir de determinados valores fixados pelo Conselho Nacional de Imigração (Resolução Normativa CNIg nº 36/2018 - R$ 700 mil no Norte/Nordeste ou R$ 1 milhão nas demais regiões) permitem solicitar a Autorização de Residência com base em Investimento Imobiliário (Golden Visa brasileiro).</p>
+                <h4 className="text-white text-sm font-bold">8. Comprar imóvel em leilão no Brasil concede visto permanente ou cidadania automaticamente?</h4>
+                <p className="text-text-muted text-xs mt-1">Não. A compra do imóvel não concede residência nem cidadania automaticamente. Investimentos imobiliários urbanos que cumpram os requisitos e patamares mínimos da RN CNIg nº 36/2018 e da RN CNIg/MJSP nº 46 (em regra, R$ 1.000.000,00 ou R$ 700.000,00 no Norte/Nordeste) permitem <em>pleitear</em> autorização de residência temporária perante as autoridades migratórias — instituto distinto da naturalização (cidadania).</p>
               </div>
               <div>
-                <h4 className="text-white text-sm font-bold">9. O que acontece se o estrangeiro arrematar e não pagar a guia judicial no prazo?</h4>
-                <p className="text-text-muted text-xs mt-1">A arrematação é desfeita, o licitante perde o valor da caução, é multado em até 20% do valor do lance e pode ser proibido de participar de novos leilões judiciais pelo prazo legal.</p>
+                <h4 className="text-white text-sm font-bold">9. O que acontece se o arrematante não pagar o preço no prazo em leilão judicial?</h4>
+                <p className="text-text-muted text-xs mt-1">Conforme o CPC, há três hipóteses distintas: (a) no inadimplemento do lance à vista, o art. 897 prevê perda da caução em favor do exequente e impedimento de participar de novo leilão (não prevendo multa de 20%); (b) na arrematação parcelada, o atraso sujeita o comprador à multa de 10% sobre a soma da parcela inadimplida e parcelas vincendas (art. 895, § 4º), podendo o credor escolher entre resolução ou execução (§ 5º); (c) a multa de até 20% do valor atualizado do bem aplica-se à suscitação infundada de vícios para tentar desistir da arrematação (art. 903, § 6º).</p>
               </div>
               <div>
-                <h4 className="text-white text-sm font-bold">10. Como o estrangeiro assume a posse física de um imóvel arrematado que esteja ocupado?</h4>
-                <p className="text-text-muted text-xs mt-1">No leilão judicial, o juiz do processo expede o Mandado de Imissão na Posse, executado por Oficial de Justiça com auxílio de força policial, se necessário, sem a necessidade de ajuizar uma nova ação de despejo autônoma.</p>
+                <h4 className="text-white text-sm font-bold">10. Como ocorre a desocupação se o imóvel arrematado estiver ocupado?</h4>
+                <p className="text-text-muted text-xs mt-1">No leilão judicial, em regra, requer-se ao juízo competente a expedição de mandado de imissão na posse após o aperfeiçoamento da arrematação e análise de eventuais impugnações. Já no leilão extrajudicial, não havendo desocupação voluntária, pode ser necessário o ajuizamento de ação judicial própria de imissão na posse, nos termos da legislação aplicável (como a Lei nº 9.514/1997).</p>
               </div>
             </div>
           </div>
@@ -4845,9 +4879,9 @@ export const getSeoBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] =>
       image: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80',
       content: (
         <div className="space-y-6 text-justify animate-fade-in">
-          <h1 className="text-white text-3xl md:text-4xl font-serif font-bold leading-tight">
+          <h2 className="text-white text-3xl md:text-4xl font-serif font-bold leading-tight">
             Responsabilidade por Reparos no Imóvel Alugado: Quem Paga o Quê entre Locador e Inquilino?
-          </h1>
+          </h2>
 
           <p>
             A divisão de despesas e a responsabilidade pelas manutenções de um imóvel alugado são os temas que mais geram atritos, notificações extrajudiciais e processos na Justiça entre proprietários e locatários. Quando surge um vazamento na parede, o piso do quarto começa a estufar, a pintura desbota com o sol ou o ar-condicionado deixa de gelar, a dúvida imediata é sempre a mesma: de quem é a obrigação legal de pagar o conserto?
@@ -5000,7 +5034,7 @@ export const getSeoBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] =>
               O Soares Martins Advogados oferece consultoria jurídica especializada para notificação de locadores, negociação de abatimentos de aluguel, rescisão contratual sem multa e defesas de proprietários no Rio de Janeiro.
             </p>
             <p className="text-bronze font-bold text-sm">
-              <Link to="/contact/" className="hover:underline text-bronze">Entre em contato com nossa equipe</Link> ou envie uma mensagem via WhatsApp: (21) 97954-9241.
+              <Link to="/contato/" className="hover:underline text-bronze">Entre em contato com nossa equipe</Link> ou envie uma mensagem via WhatsApp: (21) 97954-9241.
             </p>
           </div>
 
@@ -5064,9 +5098,9 @@ export const getSeoBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] =>
       image: 'https://images.unsplash.com/photo-1560520653-9e0e4c89eb11?auto=format&fit=crop&w=1200&q=80',
       content: (
         <div className="space-y-6 text-justify animate-fade-in">
-          <h1 className="text-white text-3xl md:text-4xl font-serif font-bold leading-tight">
+          <h2 className="text-white text-3xl md:text-4xl font-serif font-bold leading-tight">
             Contrato de Aluguel Ativo: Quando o Proprietário Pode Pedir o Imóvel de Volta?
-          </h1>
+          </h2>
 
           <p>
             Existe um mito muito difundido no mercado imobiliário brasileiro de que o proprietário, por ser o dono do imóvel, poderia solicitar a sua devolução a qualquer momento, bastando pagar uma multa ou conceder um prazo de 30 dias para a mudança do inquilino. No entanto, perante a legislação civil brasileira, <strong>essa premissa é completamente falsa</strong>.
@@ -5225,7 +5259,7 @@ export const getSeoBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] =>
               O Soares Martins Advogados assessora locadores e locatários em todo o Rio de Janeiro na elaboração de notificações válidas, defesas contra desocupações arbitrárias, ações de despejo e mediação de conflitos locatícios.
             </p>
             <p className="text-bronze font-bold text-sm">
-              <Link to="/contact/" className="hover:underline text-bronze">Agende um atendimento com nossos especialistas</Link> ou envie uma mensagem direta pelo WhatsApp: (21) 97954-9241.
+              <Link to="/contato/" className="hover:underline text-bronze">Agende um atendimento com nossos especialistas</Link> ou envie uma mensagem direta pelo WhatsApp: (21) 97954-9241.
             </p>
           </div>
 
@@ -5289,9 +5323,9 @@ export const getSeoBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] =>
       image: 'https://images.unsplash.com/photo-1582407947304-fd86f028f716?auto=format&fit=crop&w=1200&q=80',
       content: (
         <div className="space-y-6 text-justify animate-fade-in">
-          <h1 className="text-white text-3xl md:text-4xl font-serif font-bold leading-tight">
+          <h2 className="text-white text-3xl md:text-4xl font-serif font-bold leading-tight">
             Como Funciona a Usucapião de Imóvel e Quais São os Requisitos, Prazos e Documentos Exigidos por Lei?
-          </h1>
+          </h2>
 
           <p>
             Milhões de brasileiros vivem ou investem em imóveis que se encontram em situação de irregularidade documental. São casas adquiridas por meio de antigos "contratos de gaveta", terrenos em loteamentos não desmembrados formalmente, imóveis herdados de familiares em que o inventário jamais foi concluído ou negócios em que os vendedores originais faleceram ou desapareceram antes de outorgar a escritura pública definitiva. Diante desse cenário de insegurança jurídica, surge a dúvida: <strong>como regularizar a titularidade e alcançar o registro definitivo da propriedade no Cartório de Imóveis?</strong>
@@ -5564,7 +5598,7 @@ export const getSeoBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] =>
               O escritório Soares Martins Advogados possui equipe dedicada ao Direito Imobiliário e Registral, prestando auditoria completa da cadeia possessória, levantamento técnico de certidões e condução de procedimentos de usucapião judicial e extrajudicial em toda a capital e Estado do Rio de Janeiro.
             </p>
             <p className="text-bronze font-bold text-sm">
-              <Link to="/contact/" className="hover:underline text-bronze">Agende uma análise jurídica com nossos especialistas</Link> ou entre em contato pelo WhatsApp: (21) 97954-9241.
+              <Link to="/contato/" className="hover:underline text-bronze">Agende uma análise jurídica com nossos especialistas</Link> ou entre em contato pelo WhatsApp: (21) 97954-9241.
             </p>
           </div>
 
@@ -5628,9 +5662,9 @@ export const getSeoBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] =>
       image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80',
       content: (
         <div className="space-y-6 text-justify animate-fade-in">
-          <h1 className="text-white text-3xl md:text-4xl font-serif font-bold leading-tight">
+          <h2 className="text-white text-3xl md:text-4xl font-serif font-bold leading-tight">
             Usucapião Extrajudicial em Cartório: Como Funciona, Quais São os Requisitos, Documentos e Etapas do Procedimento?
-          </h1>
+          </h2>
 
           <p>
             Historicamente, a regularização de um imóvel por meio de usucapião no Brasil costumava demandar longos períodos nos tribunais para atingir uma decisão definitiva de propriedade. A sobrecarga forense, a realização de perícias técnicas judiciais e as complexidades de citação de antigos proprietários frequentemente estendiam a tramitação por muitos anos.
@@ -5875,7 +5909,7 @@ export const getSeoBlogPosts = (language: 'pt' | 'es' | 'en', t: any): Post[] =>
               O Soares Martins Advogados possui vasta experiência na condução de usucapião extrajudicial perante todos os Ofícios de Registro de Imóveis (RGI) e Tabelionatos de Notas do Estado do Rio de Janeiro. Realizamos a auditoria completa dos documentos e elaboramos toda a instrução técnica da ata ao registro definitivo.
             </p>
             <p className="text-bronze font-bold text-sm">
-              <Link to="/contact/" className="hover:underline text-bronze">Solicite uma análise preliminar com nossos advogados especialistas</Link> ou fale conosco agora pelo WhatsApp: (21) 97954-9241.
+              <Link to="/contato/" className="hover:underline text-bronze">Solicite uma análise preliminar com nossos advogados especialistas</Link> ou fale conosco agora pelo WhatsApp: (21) 97954-9241.
             </p>
           </div>
 

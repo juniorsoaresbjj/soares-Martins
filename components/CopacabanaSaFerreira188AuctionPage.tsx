@@ -6,7 +6,7 @@ import {
   ShieldCheck, FileCheck, Landmark, CheckCircle2, Scale, Wallet, Clock
 } from 'lucide-react';
 import SEO from './SEO';
-import buildingImage from '../src/assets/images/regenerated_image_1795786239773.png';
+import buildingImage from '../src/assets/images/optimized/regenerated_image_1795786239773.webp';
 import { useLanguage } from '../context/LanguageContext';
 import { editalCommon, editaisData } from '../translations/editais';
 
@@ -471,7 +471,7 @@ const CopacabanaSaFerreira188AuctionPage: React.FC<CopacabanaSaFerreira188Auctio
                 {tC.auctionsTitle} <ChevronRight size={14} />
               </Link>
               <Link 
-                to="/assessoria-leiloes-judiciais/"
+                to="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/"
                 className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-white/80 hover:text-white border border-white/10 hover:border-white px-4 py-3 rounded-xl transition-all"
               >
                 Assessoria em Leilões <ChevronRight size={14} />

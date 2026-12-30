@@ -56,6 +56,8 @@ const ContactPage: React.FC<ContactPageProps> = ({ onBack }) => {
           className="w-full h-full object-cover opacity-20 grayscale contrast-125 mix-blend-luminosity bg-no-repeat bg-center"
           alt=""
           referrerPolicy="no-referrer"
+          loading="lazy"
+          decoding="async"
         />
         <div className="absolute inset-0 bg-gradient-to-r from-midnight via-midnight/95 to-midnight/80" />
       </div>

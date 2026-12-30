@@ -1,21 +1,29 @@
 
 import React from 'react';
 import { Link } from 'react-router-dom';
+import { Helmet } from 'react-helmet-async';
 import { useLanguage } from '../context/LanguageContext';
+
+const HERO_IMAGE_URL = "https://images.unsplash.com/photo-1479839672679-a46483c0e7c8?auto=format&fit=crop&w=1920&q=80";
 
 const Hero: React.FC = () => {
   const { t } = useLanguage();
 
   return (
     <section id="home" className="relative min-h-screen flex items-center px-6 md:px-[10%] pt-24 pb-12 overflow-hidden bg-midnight">
+      <Helmet>
+        <link rel="preload" as="image" href={HERO_IMAGE_URL} fetchPriority="high" />
+      </Helmet>
       {/* Background Architectural Style */}
       <div className="absolute inset-0 z-0">
         <div className="absolute inset-0 bg-gradient-to-t from-midnight via-midnight/40 to-midnight/80 z-10" />
         <img 
-          src="https://images.unsplash.com/photo-1479839672679-a46483c0e7c8?auto=format&fit=crop&w=1920&q=80" 
+          src={HERO_IMAGE_URL} 
           className="w-full h-full object-cover opacity-50 grayscale-0"
           alt="Advogado condominial no Rio de Janeiro - Soares Martins"
           referrerPolicy="no-referrer"
+          fetchPriority="high"
+          decoding="async"
         />
       </div>
       
@@ -30,14 +38,14 @@ const Hero: React.FC = () => {
         
         <div className="flex flex-col sm:flex-row sm:flex-wrap gap-4 md:gap-5 items-stretch sm:items-center animate-fade-in-up stagger-3">
           <Link 
-            to="/historia" 
+            to="/historia/" 
             className="bg-bronze text-midnight px-8 md:px-12 py-4 font-bold text-[10px] md:text-[11px] uppercase tracking-widest hover:bg-white transition-all duration-300 shadow-lg text-center sm:min-w-[200px] md:min-w-[240px]"
           >
             {t('hero.cta1')}
           </Link>
           
           <Link 
-            to="/servicos" 
+            to="/servicos/" 
             className="border border-white/40 text-white px-8 md:px-12 py-4 font-bold text-[10px] md:text-[11px] uppercase tracking-widest hover:bg-white/10 transition-all duration-300 text-center sm:min-w-[200px] md:min-w-[240px]"
           >
             {t('hero.cta2')}

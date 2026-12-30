@@ -6,7 +6,7 @@ import {
   ShieldCheck, FileCheck, Landmark, CheckCircle2, Scale, Sparkles, Car, Sun
 } from 'lucide-react';
 import SEO from './SEO';
-import buildingImage from '../src/assets/images/regenerated_image_1790080209781.png';
+import buildingImage from '../src/assets/images/optimized/regenerated_image_1790080209781.webp';
 import { useLanguage } from '../context/LanguageContext';
 import { editalCommon, editaisData } from '../translations/editais';
 
@@ -122,7 +122,7 @@ const CopacabanaRaulPompeia240AuctionPage: React.FC<CopacabanaRaulPompeia240Auct
       "@id": "https://soaresmartinsadv.com/#legalservice",
       "name": "Soares Martins Advogados — Assessoria Jurídica em Leilões Judiciais",
       "url": "https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/",
-      "logo": "https://soaresmartinsadv.com/logo.png",
+      "logo": "https://soaresmartinsadv.com/favicon.svg",
       "telephone": "+55-21-97954-9241",
       "email": "soaresmartinsadv@hotmail.com",
       "address": {
@@ -509,7 +509,7 @@ const CopacabanaRaulPompeia240AuctionPage: React.FC<CopacabanaRaulPompeia240Auct
             </Link>
 
             <Link 
-              to="/artigos/sub-rogacao-debitos-propter-rem-leilao-judicial/"
+              to="/blog/quais-dividas-acompanham-imovel-adquirido-em-leilao/"
               className="p-4 rounded-xl bg-midnight/50 border border-white/10 hover:border-bronze transition-all group block"
             >
               <span className="text-xs text-bronze font-semibold block mb-1">Artigo Jurídico</span>
@@ -520,7 +520,7 @@ const CopacabanaRaulPompeia240AuctionPage: React.FC<CopacabanaRaulPompeia240Auct
             </Link>
 
             <Link 
-              to="/artigos/parcelamento-judicial-art-895-cpc/"
+              to="/blog/como-analisar-imovel-em-leilao-antes-de-dar-um-lance-guia-completo/"
               className="p-4 rounded-xl bg-midnight/50 border border-white/10 hover:border-bronze transition-all group block"
             >
               <span className="text-xs text-bronze font-semibold block mb-1">Estratégia Processual</span>

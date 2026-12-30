@@ -6,7 +6,7 @@ import {
   ShieldCheck, FileCheck, Landmark, CheckCircle2, Scale, Sun, Home, Shield
 } from 'lucide-react';
 import SEO from './SEO';
-import buildingImage from '../src/assets/images/regenerated_image_1790259478148.png';
+import buildingImage from '../src/assets/images/optimized/regenerated_image_1790259478148.webp';
 import { useLanguage } from '../context/LanguageContext';
 import { editalCommon, editaisData } from '../translations/editais';
 
@@ -78,7 +78,7 @@ const BotafogoAlvaroRamos405AuctionPage: React.FC<BotafogoAlvaroRamos405AuctionP
       "name": item.title,
       "description": item.subtitle,
       "image": [
-        "https://soaresmartinsadv.com/src/assets/images/regenerated_image_1790259478148.png"
+        (buildingImage.startsWith('http') ? buildingImage : `https://soaresmartinsadv.com${buildingImage}`)
       ],
       "offers": {
         "@type": "AggregateOffer",
@@ -114,7 +114,7 @@ const BotafogoAlvaroRamos405AuctionPage: React.FC<BotafogoAlvaroRamos405AuctionP
       "name": item.title,
       "description": item.description,
       "url": canonicalUrl,
-      "image": "https://soaresmartinsadv.com/src/assets/images/regenerated_image_1790259478148.png",
+      "image": (buildingImage.startsWith('http') ? buildingImage : `https://soaresmartinsadv.com${buildingImage}`),
       "datePosted": "2026-09-24",
       "address": {
         "@type": "PostalAddress",

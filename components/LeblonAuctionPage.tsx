@@ -5,7 +5,7 @@ import {
   FileText, HelpCircle, PhoneCall, MapPin, Calendar, ExternalLink
 } from 'lucide-react';
 import SEO from './SEO';
-import buildingImage from '../src/assets/images/regenerated_image_1785337087260.png';
+import buildingImage from '../src/assets/images/optimized/regenerated_image_1785337087260.webp';
 import { useLanguage } from '../context/LanguageContext';
 import { editalCommon, editaisData } from '../translations/editais';
 
@@ -45,7 +45,7 @@ const LeblonAuctionPage: React.FC<LeblonAuctionPageProps> = () => {
           "@type": "ListItem",
           "position": 3,
           "name": tC.auctionsTitle,
-          "item": "https://soaresmartinsadv.com/assessoria-leiloes-judiciais/"
+          "item": "https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/"
         },
         {
           "@type": "ListItem",
@@ -92,6 +92,7 @@ const LeblonAuctionPage: React.FC<LeblonAuctionPageProps> = () => {
         title={`${item.title} | Soares Martins Advogados`}
         description={item.subtitle}
         image={buildingImage}
+        canonical={canonicalUrl}
         schema={pageSchema}
       />
 
@@ -103,7 +104,7 @@ const LeblonAuctionPage: React.FC<LeblonAuctionPageProps> = () => {
           <ChevronRight size={12} className="text-bronze shrink-0" />
           <Link to="/servicos/" className="hover:text-bronze transition-colors">{tC.practiceAreas}</Link>
           <ChevronRight size={12} className="text-bronze shrink-0" />
-          <Link to="/assessoria-leiloes-judiciais/" className="hover:text-bronze transition-colors">{tC.auctionsTitle}</Link>
+          <Link to="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/" className="hover:text-bronze transition-colors">{tC.auctionsTitle}</Link>
           <ChevronRight size={12} className="text-bronze shrink-0" />
           <span className="text-white font-medium">{item.title}</span>
         </nav>

@@ -15,6 +15,8 @@ const AboutSection: React.FC = () => {
             className="rounded-2xl shadow-2xl relative z-20 w-full aspect-[4/3] lg:aspect-auto lg:h-full object-cover grayscale hover:grayscale-0 transition-all duration-700"
             alt="Edifício corporativo moderno - Soares Martins Advogados"
             referrerPolicy="no-referrer"
+            loading="lazy"
+            decoding="async"
           />
           <div className="absolute -bottom-4 -right-4 sm:-bottom-6 sm:-right-6 bg-midnight p-4 sm:p-8 text-white rounded-xl shadow-xl z-20 max-w-[200px] sm:max-w-[280px]">
             <span className="text-[8px] sm:text-[10px] uppercase font-bold tracking-widest text-bronze block leading-relaxed">

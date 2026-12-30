@@ -6,7 +6,7 @@ import {
   ShieldCheck, FileCheck, Landmark, CheckCircle2, Scale
 } from 'lucide-react';
 import SEO from './SEO';
-import buildingImage from '../src/assets/images/regenerated_image_1785338049434.png';
+import buildingImage from '../src/assets/images/optimized/regenerated_image_1785338049434.webp';
 import { useLanguage } from '../context/LanguageContext';
 import { editalCommon, editaisData } from '../translations/editais';
 
@@ -46,7 +46,7 @@ const SiqueiraCamposAuctionPage: React.FC<SiqueiraCamposAuctionPageProps> = () =
           "@type": "ListItem",
           "position": 3,
           "name": tC.auctionsTitle,
-          "item": "https://soaresmartinsadv.com/assessoria-leiloes-judiciais/"
+          "item": "https://soaresmartinsadv.com/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/"
         },
         {
           "@type": "ListItem",
@@ -93,6 +93,7 @@ const SiqueiraCamposAuctionPage: React.FC<SiqueiraCamposAuctionPageProps> = () =
         title={`${item.title} | Soares Martins Advogados`}
         description={item.subtitle}
         image={buildingImage}
+        canonical={canonicalUrl}
         schema={pageSchema}
       />
 
@@ -104,7 +105,7 @@ const SiqueiraCamposAuctionPage: React.FC<SiqueiraCamposAuctionPageProps> = () =
           <ChevronRight size={12} className="text-bronze shrink-0" />
           <Link to="/servicos/" className="hover:text-bronze transition-colors">{tC.practiceAreas}</Link>
           <ChevronRight size={12} className="text-bronze shrink-0" />
-          <Link to="/assessoria-leiloes-judiciais/" className="hover:text-bronze transition-colors">{tC.auctionsTitle}</Link>
+          <Link to="/assessoria-leiloes-judiciais-imoveis-rio-de-janeiro/" className="hover:text-bronze transition-colors">{tC.auctionsTitle}</Link>
           <ChevronRight size={12} className="text-bronze shrink-0" />
           <span className="text-white font-medium">{item.title}</span>
         </nav>

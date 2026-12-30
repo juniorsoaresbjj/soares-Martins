@@ -7,7 +7,7 @@ import {
   DollarSign, Compass, Home, Award, Layers, Shield, KeyRound, Check
 } from 'lucide-react';
 import SEO from './SEO';
-import buildingImage from '../src/assets/images/regenerated_image_1787769561839.png';
+import buildingImage from '../src/assets/images/optimized/regenerated_image_1787769561839.webp';
 import { useLanguage } from '../context/LanguageContext';
 import { editalCommon, editaisData } from '../translations/editais';
 
@@ -121,6 +121,7 @@ const RioCompridoPresidenteVargas3555AuctionPage: React.FC<RioCompridoPresidente
         title={`${item.title} | Soares Martins Advogados`}
         description={item.subtitle}
         image={buildingImage}
+        canonical={canonicalUrl}
         schema={pageSchema}
       />
 

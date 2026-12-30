@@ -1,6 +1,8 @@
 import React, { useEffect } from 'react';
 import { Helmet } from 'react-helmet-async';
 import { useLocation } from 'react-router-dom';
+import { useLanguage } from '../context/LanguageContext';
+import { getLanguageMetadata } from '../utils/i18n/language';
 
 interface SeoProps {
   title: string;
@@ -29,6 +31,8 @@ const hasOwnLegalServiceEntity = (schema?: object | object[]): boolean => {
 
 const SEO: React.FC<SeoProps> = ({ title, description, type = 'website', image, schema, canonical, keywords }) => {
   const { pathname } = useLocation();
+  const { language } = useLanguage();
+  const { ogLocale } = getLanguageMetadata(language);
   
   const siteUrl = 'https://soaresmartinsadv.com';
   const defaultImage = `${siteUrl}/favicon.svg`; // Fallback image
@@ -101,7 +105,7 @@ const SEO: React.FC<SeoProps> = ({ title, description, type = 'website', image, 
       <meta property="og:description" content={description} />
       <meta property="og:url" content={canonicalUrl} />
       <meta property="og:type" content={type} />
-      <meta property="og:locale" content="pt_BR" />
+      <meta property="og:locale" content={ogLocale} />
       <meta property="og:image" content={ogImage} />
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:title" content={fullTitle} />

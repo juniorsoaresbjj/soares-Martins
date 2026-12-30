@@ -6,7 +6,7 @@ import {
   ShieldCheck, FileCheck, Landmark, CheckCircle2, Scale, Clock, Sparkles
 } from 'lucide-react';
 import SEO from './SEO';
-import buildingImage from '../src/assets/images/regenerated_image_1792440008326.png';
+import buildingImage from '../src/assets/images/optimized/regenerated_image_1792440008326.webp';
 import { useLanguage } from '../context/LanguageContext';
 import { editalCommon, editaisData } from '../translations/editais';
 
@@ -103,7 +103,7 @@ const CopacabanaNossaSenhoraCopacabana314AuctionPage: React.FC<CopacabanaNossaSe
       "name": item.title,
       "description": item.subtitle,
       "url": canonicalUrl,
-      "image": `https://soaresmartinsadv.com/src/assets/images/regenerated_image_1792440008326.png`,
+      "image": (buildingImage.startsWith('http') ? buildingImage : `https://soaresmartinsadv.com${buildingImage}`),
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Avenida Nossa Senhora de Copacabana, nº 314, Apartamento 1101",
@@ -132,6 +132,7 @@ const CopacabanaNossaSenhoraCopacabana314AuctionPage: React.FC<CopacabanaNossaSe
         title={`${item.title} | Soares Martins Advogados`}
         description={item.subtitle}
         image={buildingImage}
+        canonical={canonicalUrl}
         schema={pageSchema}
       />
 

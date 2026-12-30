@@ -1,7 +1,5 @@
 User-agent: *
 Allow: /
-Disallow: /assets/
-Disallow: /*.js$
-Disallow: /*.css$
+Disallow: /api/
 
 Sitemap: https://soaresmartinsadv.com/sitemap.xml

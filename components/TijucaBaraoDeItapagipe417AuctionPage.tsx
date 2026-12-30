@@ -6,7 +6,7 @@ import {
   ShieldCheck, FileCheck, Landmark, CheckCircle2, Scale, Sparkles, Compass
 } from 'lucide-react';
 import SEO from './SEO';
-import buildingImage from '../src/assets/images/regenerated_image_1789392658512.png';
+import buildingImage from '../src/assets/images/optimized/regenerated_image_1789392658512.webp';
 import { useLanguage } from '../context/LanguageContext';
 import { editalCommon, editaisData } from '../translations/editais';
 
@@ -79,7 +79,7 @@ const TijucaBaraoDeItapagipe417AuctionPage: React.FC<TijucaBaraoDeItapagipe417Au
       "@type": "Product",
       "name": "Leilão Judicial Apartamento Tijuca - Rua Barão de Itapagipe 417 Bloco A Apto 501",
       "description": item.description,
-      "image": "https://soaresmartinsadv.com/assets/images/regenerated_image_1789392658512.png",
+      "image": (buildingImage.startsWith('http') ? buildingImage : `https://soaresmartinsadv.com${buildingImage}`),
       "offers": {
         "@type": "AggregateOffer",
         "priceCurrency": "BRL",

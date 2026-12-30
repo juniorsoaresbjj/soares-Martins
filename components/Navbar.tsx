@@ -5,6 +5,7 @@ import { Menu, X, Globe, ChevronDown } from 'lucide-react';
 import Logo from './Logo';
 import { useLanguage } from '../context/LanguageContext';
 import { Language } from '../translations';
+import { resolveLanguageNavigationDecision } from '../utils/i18n/routeMap';
 
 interface NavbarProps {
   currentView: string;
@@ -15,7 +16,7 @@ const Navbar: React.FC<NavbarProps> = ({ currentView }) => {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [isLangOpen, setIsLangOpen] = useState(false);
   const langMenuRef = useRef<HTMLDivElement>(null);
-  const { language, setLanguage, t } = useLanguage();
+  const { language, identifiedLanguage, setLanguage, t } = useLanguage();
   const navigate = useNavigate();
   const location = useLocation();
 
@@ -66,6 +67,33 @@ const Navbar: React.FC<NavbarProps> = ({ currentView }) => {
 
   const currentLang = languages.find(l => l.code === language) || languages[0];
 
+  const getLangOptionState = (code: Language) => {
+    const isCurrent = identifiedLanguage === code && language === code;
+    const decision = resolveLanguageNavigationDecision(location.pathname, code);
+    const isNavigable = decision.shouldNavigate;
+    return {
+      isCurrent,
+      targetRoute: decision.targetPath,
+      isNavigable,
+      isDisabled: !isCurrent && !isNavigable,
+    };
+  };
+
+  const handleLanguageSelect = (code: Language, closeMobile: boolean = false) => {
+    const { isCurrent, isNavigable } = getLangOptionState(code);
+    if (isCurrent) {
+      setIsLangOpen(false);
+      if (closeMobile) setIsMobileMenuOpen(false);
+      return;
+    }
+    if (!isNavigable) {
+      return;
+    }
+    setLanguage(code);
+    setIsLangOpen(false);
+    if (closeMobile) setIsMobileMenuOpen(false);
+  };
+
   return (
     <header className={`fixed top-0 left-0 w-full z-[1000] transition-all duration-500 pl-[3%] pr-[5%] ${isMobileMenuOpen ? 'h-screen bg-midnight py-6' : isScrolled || currentView !== 'home' ? 'glass py-4' : 'bg-transparent py-6'}`}>
       <div className="max-w-7xl mx-auto flex justify-between items-center relative z-[101]">
@@ -101,19 +129,23 @@ const Navbar: React.FC<NavbarProps> = ({ currentView }) => {
             
             {isLangOpen && (
               <div className="absolute top-full right-0 mt-2 w-40 glass rounded-xl overflow-hidden shadow-2xl animate-fade-in-up">
-                {languages.map((lang) => (
-                  <button
-                    key={lang.code}
-                    onClick={() => {
-                      setLanguage(lang.code);
-                      setIsLangOpen(false);
-                    }}
-                    className={`w-full flex items-center gap-3 px-4 py-3 text-[10px] font-bold uppercase tracking-widest text-left transition-colors hover:bg-bronze hover:text-midnight ${language === lang.code ? 'text-bronze bg-white/5' : 'text-white/80'}`}
-                  >
-                    <span>{lang.flag}</span>
-                    {lang.label}
-                  </button>
-                ))}
+                {languages.map((lang) => {
+                  const option = getLangOptionState(lang.code);
+                  return (
+                    <button
+                      type="button"
+                      key={lang.code}
+                      disabled={option.isDisabled}
+                      aria-disabled={option.isDisabled ? 'true' : undefined}
+                      aria-current={option.isCurrent ? 'true' : undefined}
+                      onClick={() => handleLanguageSelect(lang.code)}
+                      className={`w-full flex items-center gap-3 px-4 py-3 text-[10px] font-bold uppercase tracking-widest text-left transition-colors hover:bg-bronze hover:text-midnight ${language === lang.code ? 'text-bronze bg-white/5' : 'text-white/80'}`}
+                    >
+                      <span>{lang.flag}</span>
+                      {lang.label}
+                    </button>
+                  );
+                })}
               </div>
             )}
           </div>
@@ -142,19 +174,23 @@ const Navbar: React.FC<NavbarProps> = ({ currentView }) => {
             
             {isLangOpen && (
               <div className="absolute top-full right-0 mt-2 w-40 glass rounded-xl overflow-hidden shadow-2xl animate-fade-in-up">
-                {languages.map((lang) => (
-                  <button
-                    key={lang.code}
-                    onClick={() => {
-                      setLanguage(lang.code);
-                      setIsLangOpen(false);
-                    }}
-                    className={`w-full flex items-center gap-3 px-4 py-4 text-[10px] font-bold uppercase tracking-widest text-left transition-colors hover:bg-bronze hover:text-midnight ${language === lang.code ? 'text-bronze bg-white/5' : 'text-white/80'}`}
-                  >
-                    <span>{lang.flag}</span>
-                    {lang.label}
-                  </button>
-                ))}
+                {languages.map((lang) => {
+                  const option = getLangOptionState(lang.code);
+                  return (
+                    <button
+                      type="button"
+                      key={lang.code}
+                      disabled={option.isDisabled}
+                      aria-disabled={option.isDisabled ? 'true' : undefined}
+                      aria-current={option.isCurrent ? 'true' : undefined}
+                      onClick={() => handleLanguageSelect(lang.code)}
+                      className={`w-full flex items-center gap-3 px-4 py-4 text-[10px] font-bold uppercase tracking-widest text-left transition-colors hover:bg-bronze hover:text-midnight ${language === lang.code ? 'text-bronze bg-white/5' : 'text-white/80'}`}
+                    >
+                      <span>{lang.flag}</span>
+                      {lang.label}
+                    </button>
+                  );
+                })}
               </div>
             )}
           </div>
@@ -190,19 +226,23 @@ const Navbar: React.FC<NavbarProps> = ({ currentView }) => {
           <div className="w-full pt-8 space-y-4">
             <p className="text-bronze text-[10px] font-bold uppercase tracking-[0.2em] text-center mb-4">{t('nav.language') || 'Idioma'}</p>
             <div className="grid grid-cols-3 gap-3">
-              {languages.map((lang) => (
-                <button
-                  key={lang.code}
-                  onClick={() => {
-                    setLanguage(lang.code);
-                    setIsMobileMenuOpen(false);
-                  }}
-                  className={`flex flex-col items-center justify-center p-4 rounded-xl border transition-all ${language === lang.code ? 'bg-bronze/10 border-bronze text-bronze' : 'bg-white/5 border-white/10 text-white/60'}`}
-                >
-                  <span className="text-2xl mb-2">{lang.flag}</span>
-                  <span className="text-[9px] font-bold uppercase tracking-tighter">{lang.code}</span>
-                </button>
-              ))}
+              {languages.map((lang) => {
+                const option = getLangOptionState(lang.code);
+                return (
+                  <button
+                    type="button"
+                    key={lang.code}
+                    disabled={option.isDisabled}
+                    aria-disabled={option.isDisabled ? 'true' : undefined}
+                    aria-current={option.isCurrent ? 'true' : undefined}
+                    onClick={() => handleLanguageSelect(lang.code, true)}
+                    className={`flex flex-col items-center justify-center p-4 rounded-xl border transition-all ${language === lang.code ? 'bg-bronze/10 border-bronze text-bronze' : 'bg-white/5 border-white/10 text-white/60'}`}
+                  >
+                    <span className="text-2xl mb-2">{lang.flag}</span>
+                    <span className="text-[9px] font-bold uppercase tracking-tighter">{lang.code}</span>
+                  </button>
+                );
+              })}
             </div>
           </div>
 

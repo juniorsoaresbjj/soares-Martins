@@ -6,7 +6,7 @@ import {
   ShieldCheck, FileCheck, Landmark, CheckCircle2, Scale
 } from 'lucide-react';
 import SEO from './SEO';
-import buildingImage from '../src/assets/images/regenerated_image_1792765869930.png';
+import buildingImage from '../src/assets/images/optimized/regenerated_image_1792765869930.webp';
 import { useLanguage } from '../context/LanguageContext';
 import { editalCommon, editaisData } from '../translations/editais';
 
@@ -103,7 +103,7 @@ const IcaraiDominguesDeSa206AuctionPage: React.FC<IcaraiDominguesDeSa206AuctionP
       "name": item.title,
       "description": item.subtitle,
       "url": canonicalUrl,
-      "image": "https://soaresmartinsadv.com/src/assets/images/regenerated_image_1792765869930.png",
+      "image": (buildingImage.startsWith('http') ? buildingImage : `https://soaresmartinsadv.com${buildingImage}`),
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Rua Domingues de Sá, nº 206, Bloco 02, Apartamento 1501",
@@ -126,7 +126,7 @@ const IcaraiDominguesDeSa206AuctionPage: React.FC<IcaraiDominguesDeSa206AuctionP
       "@type": "Product",
       "name": item.title,
       "description": item.description,
-      "image": "https://soaresmartinsadv.com/src/assets/images/regenerated_image_1792765869930.png",
+      "image": (buildingImage.startsWith('http') ? buildingImage : `https://soaresmartinsadv.com${buildingImage}`),
       "offers": {
         "@type": "AggregateOffer",
         "priceCurrency": "BRL",
@@ -160,6 +160,7 @@ const IcaraiDominguesDeSa206AuctionPage: React.FC<IcaraiDominguesDeSa206AuctionP
         title={`${item.title} | Soares Martins Advogados`}
         description={item.subtitle}
         image={buildingImage}
+        canonical={canonicalUrl}
         schema={pageSchema}
       />
 

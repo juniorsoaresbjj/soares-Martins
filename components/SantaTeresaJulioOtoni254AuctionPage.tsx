@@ -6,7 +6,7 @@ import {
   ShieldCheck, FileCheck, Landmark, CheckCircle2, Scale, Trees, Sparkles, Eye, Waves, Utensils
 } from 'lucide-react';
 import SEO from './SEO';
-import buildingImage from '../src/assets/images/regenerated_image_1786989195524.png';
+import buildingImage from '../src/assets/images/optimized/regenerated_image_1786989195524.webp';
 import { useLanguage } from '../context/LanguageContext';
 import { editalCommon, editaisData } from '../translations/editais';
 
@@ -120,6 +120,7 @@ const SantaTeresaJulioOtoni254AuctionPage: React.FC<SantaTeresaJulioOtoni254Auct
         title={`${item.title} | Soares Martins Advogados`}
         description={item.subtitle}
         image={buildingImage}
+        canonical={canonicalUrl}
         schema={pageSchema}
       />
 

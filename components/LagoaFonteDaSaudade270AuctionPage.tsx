@@ -6,7 +6,7 @@ import {
   ShieldCheck, FileCheck, Landmark, CheckCircle2, Scale, Store, Sparkles, Waves, Compass
 } from 'lucide-react';
 import SEO from './SEO';
-import buildingImage from '../src/assets/images/regenerated_image_1788437740700.png';
+import buildingImage from '../src/assets/images/optimized/regenerated_image_1788437740700.webp';
 import { useLanguage } from '../context/LanguageContext';
 import { editalCommon, editaisData } from '../translations/editais';
 
@@ -120,6 +120,7 @@ const LagoaFonteDaSaudade270AuctionPage: React.FC<LagoaFonteDaSaudade270AuctionP
         title={`${item.title} | Soares Martins Advogados`}
         description={item.subtitle}
         image={buildingImage}
+        canonical={canonicalUrl}
         schema={pageSchema}
       />
 
@@ -467,7 +468,7 @@ const LagoaFonteDaSaudade270AuctionPage: React.FC<LagoaFonteDaSaudade270AuctionP
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 pt-2">
             <Link 
-              to="/blog/leilao-judicial-imoveis-guia-completo/" 
+              to="/blog/como-analisar-imovel-em-leilao-antes-de-dar-um-lance-guia-completo/" 
               className="p-6 rounded-2xl bg-midnight/60 border border-white/10 hover:border-bronze/50 transition-all group flex flex-col justify-between"
             >
               <div className="space-y-2">
